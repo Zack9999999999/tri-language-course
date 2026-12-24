@@ -1,0 +1,451 @@
+# en1|1|打招呼|見面、道別、道謝與道歉
+v hello|həˈloʊ|你好|{Hello}, I'm Amy.|你好，我是 Amy。
+v morning|ˈmɔrnɪŋ|早上|Good {morning}! How are you?|早安！你好嗎？
+v fine|faɪn|很好、沒問題|I'm {fine}, thank you.|我很好，謝謝。
+v nice|naɪs|好的、令人愉快的|{Nice} to meet you.|很高興認識你。
+v thanks|θæŋks|謝謝|{Thanks} for your help.|謝謝你幫忙。
+v sorry|ˈsɑri|抱歉、難過|I'm {sorry} I'm late.|抱歉我遲到了。
+v please|pliz|請|One coffee, {please}.|請給我一杯咖啡。
+v goodbye|ˌɡʊdˈbaɪ|再見|She said {goodbye} and left.|她說了再見就離開了。
+g How are you? 怎麼回|多半只是打招呼，簡短回答再反問就好：Good, and you? 不必詳細報告近況，也不一定要說 I'm fine, thank you, and you?
+g Excuse me 和 Sorry|要引起注意、借過用 Excuse me；做錯事、撞到人用 Sorry。沒聽清楚時說 Sorry? 或 Pardon?，語調上揚。
+d A|Hi, I'm Leo. Nice to meet you.||嗨，我是 Leo，很高興認識你。
+d B|Nice to meet you too. I'm Mei.||我也很高興認識你，我是 Mei。
+d A|How's your day going?||你今天過得如何？
+d B|Pretty good, thanks. How about you?||還不錯，謝謝。你呢？
+q 想請陌生人讓一讓，先說？|Excuse me.|I'm fine.|Goodbye.|Nice to meet you.|借過或引起注意用 Excuse me。
+q 對方說 Nice to meet you，你回？|Nice to meet you too.|I'm sorry.|Yes, please.|Good night.|加 too 表示「我也是」。
+q Good night 通常什麼時候說？|晚上道別或睡前|晚上剛見面|下午見面|任何時候|晚上見面打招呼用 Good evening。
+# en2|1|我是誰|用 be 動詞介紹自己和別人
+v student|ˈstudnt|學生|My brother is a {student}.|我弟弟是學生。
+v teacher|ˈtitʃər|老師|She is our English {teacher}.|她是我們的英文老師。
+v from|frʌm|從、來自|I'm {from} Taiwan.|我來自台灣。
+v live|lɪv|居住|We {live} in Taichung.|我們住在台中。
+v name|neɪm|名字|What's your {name}?|你叫什麼名字？
+v friend|frɛnd|朋友|This is my {friend}, Ken.|這是我朋友 Ken。
+v job|dʒɑb|工作|I love my {job}.|我很喜歡我的工作。
+v married|ˈmærid|已婚的|They are {married} with two kids.|他們已婚，有兩個小孩。
+g am、is、are|I am、you/we/they are、he/she/it is。否定加 not：I'm not、he isn't、they aren't。問句把 be 動詞移到前面：Are you a student?
+g 職業前要加 a 或 an|中文說「我是老師」，英文要說 I'm a teacher。母音發音開頭用 an：an engineer、an hour（h 不發音）。
+g 一句話只要一個主要動詞|不說 I am live in Taipei，說 I live in Taipei。有一般動詞就不加 be 動詞。
+d A|Are you from Japan?||你來自日本嗎？
+d B|No, I'm not. I'm from Taiwan.||不是，我來自台灣。
+d A|Oh, cool. What do you do?||喔，真好。你從事什麼工作？
+d B|I'm an engineer. I work in Hsinchu.||我是工程師，在新竹上班。
+q 哪一句正確？|I'm an engineer.|I'm engineer.|I'm a engineer.|I engineer.|engineer 是母音開頭，用 an。
+q What do you do? 通常在問什麼？|你的工作|你正在做什麼|你怎麼了|你的興趣|問「正在做什麼」是 What are you doing?
+q 「我住在台中」是？|I live in Taichung.|I am live in Taichung.|I living in Taichung.|I lives in Taichung.|live 是一般動詞，不加 be。
+# en3|1|數字與價錢|問價錢、聽懂數字
+v how much|ˌhaʊ ˈmʌtʃ|多少錢|{How much} is this bag?|這個包包多少錢？
+v cheap|tʃip|便宜的|This T-shirt is really {cheap}.|這件 T 恤真便宜。
+v expensive|ɪkˈspɛnsɪv|貴的|That hotel is too {expensive}.|那間飯店太貴了。
+v cash|kæʃ|現金|Can I pay in {cash}?|我可以付現嗎？
+v change|tʃeɪndʒ|找零、零錢|Here's your {change}.|這是找您的零錢。
+v receipt|rɪˈsit|收據|Can I have a {receipt}, please?|可以給我收據嗎？
+v size|saɪz|尺寸|Do you have a smaller {size}?|有小一點的尺寸嗎？
+v try on|traɪ ɑn|試穿|Can I {try on} these shoes?|我可以試穿這雙鞋嗎？
+g 十幾和幾十|thirteen 的重音在後，thirty 的重音在前，而且尾音沒有 n。聽不清楚就確認：One three or three zero?
+g 價錢的念法|$12.50 念 twelve fifty 或 twelve dollars and fifty cents。$300 是 three hundred dollars，hundred 不加 s。
+g this、that、these、those|近的單數 this、複數 these；遠的單數 that、複數 those。鞋子、褲子是複數：these shoes。
+d A|Excuse me, how much are these shoes?||請問這雙鞋多少錢？
+d B|They're forty-five dollars.||四十五美元。
+d A|Can I try them on? I'm a size seven.||我可以試穿嗎？我穿七號。
+d B|Sure, I'll be right back.||當然，我馬上回來。
+q receipt 裡哪個字母不發音？|p|c|t|r|念 rɪˈsit，p 不發音。
+q 「這些鞋子多少錢」是？|How much are these shoes?|How much is this shoes?|How many are these shoes?|How much these shoes?|shoes 是複數，用 are 和 these。
+q 店員說 Here's your change，是在？|找你零錢|請你換衣服|說你變了|要你換座位|change 在此是找零。
+# en4|1|家人與物品|說家人、擁有什麼、東西在哪裡
+v parents|ˈpɛrənts|父母|My {parents} live in Tainan.|我父母住在台南。
+v daughter|ˈdɔtər|女兒|Their {daughter} is five years old.|他們的女兒五歲。
+v cousin|ˈkʌzn|堂／表兄弟姊妹|My {cousin} has three cats.|我表妹養三隻貓。
+v key|ki|鑰匙|Where are my {keys}?|我的鑰匙在哪裡？
+v wallet|ˈwɑlɪt|錢包、皮夾|Your {wallet} is on the table.|你的錢包在桌上。
+v under|ˈʌndər|在……下面|The cat is {under} the bed.|貓在床底下。
+v next to|ˈnɛkst tə|在……旁邊|The bank is {next to} the park.|銀行在公園旁邊。
+v there is|ðɛr ɪz|（某處）有|{There is} a dog in the yard.|院子裡有一隻狗。
+g have 和 there is|某人擁有用 have/has：I have two sisters. 某處存在用 there is/are：There are two parks here. 不說 Here have two parks.
+g 複數的 s|兩個以上要加 s：two brothers。不規則：child→children、person→people、man→men。
+g 英文的親戚比較籠統|cousin 包括所有堂表兄弟姊妹，uncle 包括伯伯、叔叔、舅舅、姑丈、姨丈，不必硬翻出細節。
+d A|Do you have any brothers or sisters?||你有兄弟姊妹嗎？
+d B|Yes, I have an older sister. She has two kids.||有，我有一個姊姊，她有兩個小孩。
+d A|Are your parents nearby?||你父母住附近嗎？
+d B|Yes, they live next to us.||對，他們住我們隔壁。
+q 「這附近有兩家咖啡店」是？|There are two cafés near here.|Here have two cafés.|Near here has two cafés.|There is two cafés near here.|某處有東西用 there is/are，複數用 are。
+q 姑姑的女兒英文是？|cousin|niece|sister|aunt|niece 是姪女、外甥女。
+q She ＿ two kids.|has|have|is|there are|第三人稱單數用 has。
+# en5|2|日常作息|用現在式說習慣
+v usually|ˈjuʒuəli|通常|I {usually} get up at seven.|我通常七點起床。
+v commute|kəˈmjut|通勤|I {commute} by train every day.|我每天搭火車通勤。
+v breakfast|ˈbrɛkfəst|早餐|She never skips {breakfast}.|她從不跳過早餐。
+v weekend|ˈwikˌɛnd|週末|What do you do on {weekends}?|你週末都做什麼？
+v laundry|ˈlɔndri|洗衣|He does the {laundry} on Sundays.|他星期天洗衣服。
+v tired|ˈtaɪərd|疲倦的|I'm always {tired} after work.|我下班後總是很累。
+v exercise|ˈɛksərˌsaɪz|運動|My father {exercises} three times a week.|我爸爸一週運動三次。
+v go to bed|ˌɡoʊ tə ˈbɛd|上床睡覺|I {go to bed} around midnight.|我大約午夜睡覺。
+g 第三人稱單數加 s|I work → she works；go→goes；study→studies；have→has。否定和問句用 does，動詞回到原形：She doesn't work here.
+g 頻率副詞的位置|放在一般動詞前、be 動詞後：I often cook. He is always late. 由多到少：always、usually、often、sometimes、rarely、never。
+g 時間介系詞|at 接時刻（at seven），on 接星期和日期（on Monday），in 接月份、年份和上下午（in May、in the morning）。
+d A|What time do you usually start work?||你通常幾點開始上班？
+d B|At nine, but I leave home at eight.||九點，不過我八點就出門。
+d A|How do you get there?||你怎麼去？
+d B|I take the MRT. It takes about forty minutes.||搭捷運，大約四十分鐘。
+q She ＿ coffee every morning.|drinks|drink|drinking|is drink|第三人稱單數現在式加 s。
+q 哪一句的副詞位置正確？|He is always late.|He always is late.|Always he late.|He late is always.|頻率副詞放在 be 動詞後。
+q ＿ Monday 該用？|on|in|at|by|星期前用 on。
+# en6|2|餐廳點餐|訂位、點餐、說明忌口
+v order|ˈɔrdər|點餐；訂購|Are you ready to {order}?|您準備好點餐了嗎？
+v menu|ˈmɛnju|菜單|Could we see the {menu}, please?|可以看一下菜單嗎？
+v recommend|ˌrɛkəˈmɛnd|推薦|What do you {recommend}?|你推薦什麼？
+v allergic|əˈlɜrdʒɪk|過敏的|I'm {allergic} to peanuts.|我對花生過敏。
+v spicy|ˈspaɪsi|辣的|Is this soup {spicy}?|這湯會辣嗎？
+v check|tʃɛk|帳單（美式）|Can we get the {check}, please?|麻煩結帳。
+v leftovers|ˈlɛftˌoʊvərz|剩菜|Can I take the {leftovers} home?|剩菜可以帶回家嗎？
+v reservation|ˌrɛzərˈveɪʃn|訂位|I have a {reservation} for two.|我有訂兩位。
+g 點餐的客氣說法|I'd like the salmon, please. 或 Can I get the salmon? 比 I want 或 Give me 有禮貌。
+g for here or to go|內用或外帶：For here or to go? 英式說 Eat in or take away? 外帶 take out 也常見。
+g 小費|美國餐廳內用一般會給小費，常見約 15% 到 20%。帳單上已列 service charge 或 gratuity 時，先確認是否還要另外給。
+d A|Hi, are you ready to order?||您好，可以點餐了嗎？
+d B|Yes, I'd like the grilled chicken. Is it spicy?||好，我要烤雞。會辣嗎？
+d A|Just a little. Anything to drink?||一點點。要喝什麼嗎？
+d B|Just water, please.||水就好，謝謝。
+q 哪一句點餐最有禮貌？|I'd like the pasta, please.|Give me pasta.|I want pasta.|Pasta, now.|I'd like 是客氣說法。
+q For here or to go? 在問什麼？|內用還是外帶|要去哪裡|幾個人|要不要續杯|to go 是外帶。
+q I'm allergic ＿ shrimp.|to|with|for|about|allergic 固定搭配 to。
+# en7|2|問路|問路、指路、搭車
+v straight|streɪt|直直地|Go {straight} for two blocks.|直走兩個街區。
+v corner|ˈkɔrnər|轉角|The shop is on the {corner}.|那家店在轉角。
+v across from|əˈkrɔs frəm|在……對面|It's {across from} the library.|它在圖書館對面。
+v subway|ˈsʌbˌweɪ|地鐵|Is there a {subway} station near here?|這附近有地鐵站嗎？
+v transfer|trænsˈfɜr|轉乘|You need to {transfer} at Central Station.|你要在中央車站轉車。
+v get off|ɡɛt ˈɔf|下車（公車、火車）|{Get off} at the next stop.|下一站下車。
+v miss|mɪs|錯過；想念|Hurry, or we'll {miss} the bus!|快點，不然會錯過公車！
+v lost|lɔst|迷路的|I think we're {lost}.|我想我們迷路了。
+g 間接問句的語序|Where is the station? 是直接問。Could you tell me where the station is? 比較禮貌，但後半是主詞在前，不倒裝。
+g get on 和 get in|公車、火車、飛機用 get on/off；汽車、計程車用 get in/out of。
+g 方位介系詞|on the left（在左邊）、at the corner（在轉角處）、between A and B（A 和 B 之間）、across from（對面）。
+d A|Excuse me, could you tell me where the museum is?||請問博物館在哪裡？
+d B|Go straight and turn left at the light.||直走，在紅綠燈左轉。
+d A|Is it far from here?||離這裡遠嗎？
+d B|No, it's about a five-minute walk.||不遠，走路約五分鐘。
+q 哪一句語序正確？|Could you tell me where the station is?|Could you tell me where is the station?|Could you tell me the station where is?|Could you tell where me the station is?|間接問句不倒裝。
+q 「上計程車」是？|get in the taxi|get on the taxi|get off the taxi|get at the taxi|小型車用 get in。
+q a five-minute walk 裡 minute 為什麼沒加 s？|當形容詞用|不可數|印錯了|五是單數|數字加名詞當形容詞時用單數。
+# en8|2|計畫與邀約|約時間、答應與婉拒
+v free|fri|有空的；免費的|Are you {free} this Friday?|你這星期五有空嗎？
+v plan|plæn|計畫|Do you have any {plans} for tonight?|你今晚有安排嗎？
+v appointment|əˈpɔɪntmənt|（看診、正式）預約|I have a dentist {appointment} at three.|我三點約了看牙醫。
+v available|əˈveɪləbl|有空的；可取得的|I'm not {available} on Monday.|我星期一沒空。
+v join|dʒɔɪn|加入|Would you like to {join} us for dinner?|要不要和我們一起吃晚餐？
+v reschedule|ˌriˈskɛdʒul|改期|Can we {reschedule} the meeting?|會議可以改期嗎？
+v pick up|ˌpɪk ˈʌp|接（人）；拿|I'll {pick} you {up} at six.|我六點去接你。
+v sounds good|ˌsaʊndz ˈɡʊd|聽起來不錯|Dinner at seven? {Sounds good}!|七點吃晚餐？聽起來不錯！
+g be going to 和 will|事先決定的計畫用 be going to：I'm going to visit my aunt. 當下決定或承諾用 will：I'll help you.
+g 現在進行式說未來|已經安排好的事常用進行式：I'm meeting Tom tomorrow.
+g 婉拒的三步驟|感謝＋理由＋下次再約：Thanks for asking, but I have plans. Maybe next time? 只說 No 會顯得冷淡。
+d A|Are you free on Saturday? We're going hiking.||你星期六有空嗎？我們要去健行。
+d B|I'd love to, but I'm visiting my parents.||我很想去，但我要去看父母。
+d A|No problem. How about next weekend?||沒關係。下週末呢？
+d B|Next weekend works for me!||下週末我可以！
+q I'd love to, but... 是什麼意思？|婉拒|答應|表白|抱怨|先表示意願再說明不能去。
+q 看牙醫的預約用哪個字？|appointment|reservation|plan|promise|餐廳、飯店訂位用 reservation。
+q 電話響了，你當下決定去接，說？|I'll get it.|I'm going to get it yesterday.|I get it.|I got it going.|當下決定用 will。
+# en9|3|說過去的事|用過去式講一段經歷
+v happen|ˈhæpən|發生|What {happened} to your leg?|你的腿怎麼了？
+v forget|fərˈɡɛt|忘記|I {forgot} my passport at home.|我把護照忘在家裡了。
+v decide|dɪˈsaɪd|決定|We {decided} to take a taxi.|我們決定搭計程車。
+v suddenly|ˈsʌdnli|突然|{Suddenly}, it started to rain.|突然下起雨來。
+v finally|ˈfaɪnəli|終於|We {finally} found the hotel.|我們終於找到飯店。
+v used to|ˈjus tə|過去常常、以前是|I {used to} live in London.|我以前住在倫敦。
+v embarrassed|ɪmˈbærəst|尷尬的|I was so {embarrassed}!|我超尷尬的！
+v trip|trɪp|旅行|How was your {trip} to Korea?|你的韓國之旅怎麼樣？
+g 過去式|規則動詞加 ed，不規則要記：go→went、buy→bought、see→saw、take→took。問句和否定用 did，動詞回原形：Did you go? I didn't go.
+g 過去進行式當背景|I was taking a shower when the phone rang. 背景用 was/were + ing，突然發生的用過去式。
+g ed 和 ing 形容詞|人的感受用 ed：I'm bored. 事物的特質用 ing：The movie is boring. 說 I'm boring 就變成「我很無趣」。
+d A|How was your weekend?||你週末過得如何？
+d B|A disaster! I missed my flight.||慘透了！我錯過了班機。
+d A|Oh no! What happened?||天啊！怎麼回事？
+d B|I was looking for my passport, and it was in my pocket.||我一直在找護照，結果它就在我口袋裡。
+q Did you ＿ the movie?|see|saw|seen|seeing|did 後面接原形。
+q 「我覺得很無聊」是？|I'm bored.|I'm boring.|I bore.|I'm bore.|人的感受用 ed 形容詞。
+q I used to smoke. 表示？|以前抽，現在不抽了|習慣抽菸|用過菸|正要抽菸|be used to 才是「習慣於」。
+# en10|3|機場與飯店|報到、入境、入住、反映問題
+v boarding pass|ˈbɔrdɪŋ ˌpæs|登機證|May I see your {boarding pass}?|可以看一下您的登機證嗎？
+v luggage|ˈlʌɡɪdʒ|行李（不可數）|My {luggage} didn't arrive.|我的行李沒有到。
+v aisle|aɪl|走道|Can I have an {aisle} seat?|我可以坐靠走道的位子嗎？
+v delay|dɪˈleɪ|延誤|Our flight was {delayed} by two hours.|我們的班機延誤兩小時。
+v customs|ˈkʌstəmz|海關|It took an hour to get through {customs}.|過海關花了一個小時。
+v check in|ˌtʃɛk ˈɪn|報到、入住|What time can we {check in}?|我們幾點可以入住？
+v deposit|dɪˈpɑzɪt|押金、訂金|You need to pay a {deposit}.|您需要付押金。
+v towel|ˈtaʊəl|毛巾|Could we have two more {towels}?|可以再給我們兩條毛巾嗎？
+g 入境常見問答|What's the purpose of your visit? 答 I'm here on vacation / on business. How long will you be staying? 答 Five days. 簡短誠實就好。
+g luggage 不可數|不說 two luggages，說 two pieces of luggage 或 two bags。advice、information、furniture 也不可數。
+g 有禮貌地反映問題|I'm afraid the air conditioner isn't working. Could someone take a look? 用 I'm afraid 緩和語氣。
+d A|Hi, I have a reservation under Chen.||您好，我有訂房，姓陳。
+d B|Welcome! Could I see your passport, please?||歡迎！可以看一下您的護照嗎？
+d A|Here you are. Is breakfast included?||在這裡。有包含早餐嗎？
+d B|Yes, it's served from seven to ten.||有，七點到十點供應。
+q 「兩件行李」是？|two pieces of luggage|two luggages|two luggage|two piece luggage|luggage 不可數。
+q aisle 的 s 發音嗎？|不發音|發 s 的音|發 z 的音|發 sh 的音|念 aɪl，和 I'll 同音。
+q 海關問 What's the purpose of your visit? 觀光客答？|I'm here on vacation.|I'm fine, thank you.|Five days.|Yes, please.|purpose 是目的。
+# en11|3|身體不舒服|說症狀、看醫生、買藥
+v headache|ˈhɛdˌeɪk|頭痛|I have a terrible {headache}.|我頭痛得很厲害。
+v fever|ˈfivər|發燒|She has a high {fever}.|她發高燒。
+v sore throat|ˌsɔr ˈθroʊt|喉嚨痛|A {sore throat} can be a sign of a cold.|喉嚨痛可能是感冒的徵兆。
+v prescription|prɪˈskrɪpʃn|處方箋|You need a {prescription} for this medicine.|這種藥需要處方箋。
+v symptom|ˈsɪmptəm|症狀|When did your {symptoms} start?|你的症狀什麼時候開始的？
+v dizzy|ˈdɪzi|頭暈的|I feel {dizzy} when I stand up.|我站起來時會頭暈。
+v hurt|hɜrt|疼痛；受傷|My back {hurts}.|我背痛。
+v insurance|ɪnˈʃʊrəns|保險|Do you have travel {insurance}?|你有旅遊保險嗎？
+g 說哪裡痛|固定名詞：headache、stomachache、toothache。其他用 My ... hurts：My knee hurts.
+g should 和 had better|You should see a doctor 是建議；You'd better see a doctor 帶有「不然會有麻煩」的警告，對長輩或客戶少用。
+g 吃藥用 take|take medicine、take a pill，不說 eat medicine。
+d A|You don't look well. What's wrong?||你看起來不太舒服，怎麼了？
+d B|I've had a fever since last night.||我從昨晚開始發燒。
+d A|You should see a doctor.||你應該去看醫生。
+d B|I will. Could you tell our boss I'm out sick?||我會去。你可以跟老闆說我請病假嗎？
+q 「吃藥」是？|take medicine|eat medicine|drink medicine|do medicine|藥搭配 take。
+q 「我膝蓋痛」是？|My knee hurts.|I am knee hurt.|I have a knee.|My knee is hurts.|hurt 當動詞，第三人稱加 s。
+q You'd better... 聽起來如何？|帶有警告意味|非常客氣|是在請求允許|是稱讚|暗示不照做會有不好的後果。
+# en12|3|比較與選擇|比較商品、說明喜好
+v better|ˈbɛtər|更好的|This one looks {better} on you.|這件你穿比較好看。
+v quality|ˈkwɑləti|品質|The {quality} is worth the price.|品質值得這個價錢。
+v refund|ˈriˌfʌnd|退款|I'd like a {refund}, please.|我想要退款。
+v exchange|ɪksˈtʃeɪndʒ|更換；交換|Can I {exchange} this for a larger one?|我可以換大一點的嗎？
+v prefer|prɪˈfɜr|比較喜歡|I {prefer} tea to coffee.|比起咖啡我更喜歡茶。
+v discount|ˈdɪsˌkaʊnt|折扣|Is there a student {discount}?|有學生折扣嗎？
+v broken|ˈbroʊkən|壞掉的|The zipper is {broken}.|拉鍊壞了。
+v worth|wɜrθ|值得|It's {worth} trying.|值得一試。
+g 比較級和最高級|短字加 er/est：cheap→cheaper→cheapest；長字用 more/most：more expensive。不規則：good→better→best、bad→worse→worst。
+g 不要重複比較|不說 more cheaper。要加強用 much 或 a lot：much cheaper。
+g as...as|This one is as good as that one（一樣好）。否定 not as expensive as（沒有那麼貴）是客氣又好用的說法。
+d A|Which laptop do you think is better?||你覺得哪台筆電比較好？
+d B|This one is lighter, but it's much more expensive.||這台比較輕，但貴很多。
+d A|I travel a lot, so weight matters.||我常出差，所以重量很重要。
+d B|Then I think it's worth the money.||那我覺得這錢花得值得。
+q 哪一句正確？|This is much cheaper.|This is more cheaper.|This is very cheaper.|This is most cheap.|加強比較級用 much。
+q I prefer tea ＿ coffee.|to|than|from|over than|prefer A to B。
+q 想把衣服換成大一號，用哪個動詞？|exchange|refund|prefer|discount|refund 是退款。
+# en13|4|現在完成式|連接過去和現在
+v already|ɔlˈrɛdi|已經|I've {already} finished the report.|我已經完成報告了。
+v yet|jɛt|還（沒）；已經（問句）|Have you eaten {yet}?|你吃過了嗎？
+v ever|ˈɛvər|曾經|Have you {ever} been to Iceland?|你去過冰島嗎？
+v since|sɪns|自從|I've worked here {since} 2019.|我從 2019 年起就在這裡工作。
+v recently|ˈrisntli|最近|Have you seen any good movies {recently}?|你最近有看什麼好電影嗎？
+v improve|ɪmˈpruv|改善、進步|Your English has {improved} a lot.|你的英文進步很多。
+v experience|ɪkˈspɪriəns|經驗|She has five years of {experience}.|她有五年經驗。
+v so far|ˌsoʊ ˈfɑr|到目前為止|{So far}, everything has gone well.|到目前為止一切順利。
+g 完成式和過去式|有明確過去時間用過去式：I saw it yesterday. 沒說時間、強調經驗或影響用完成式：I've seen it. 不說 I have seen it yesterday.
+g for 和 since|for 接一段時間（for three years），since 接起點（since 2020、since I was a child）。
+g been to 和 gone to|She has been to Paris 是去過、已經回來；She has gone to Paris 是去了、還沒回來。
+d A|Have you ever tried scuba diving?||你試過水肺潛水嗎？
+d B|Yes, I have. I tried it in Green Island last year.||有，我去年在綠島試過。
+d A|I've always wanted to do that.||我一直很想試試。
+d B|You should! I've never seen water that clear.||你該去！我從沒看過那麼清澈的海水。
+q 哪一句正確？|I saw him yesterday.|I have seen him yesterday.|I have saw him.|I seen him yesterday.|有 yesterday 就用過去式。
+q I've lived here ＿ ten years.|for|since|from|during|一段時間用 for。
+q Tom has gone to Tokyo. 表示？|他現在不在這裡|他去過，已回來|他打算去|他沒去過|gone to 表示去了還沒回來。
+# en14|4|工作郵件|寫出清楚又有禮貌的信
+v attach|əˈtætʃ|附上（檔案）|I've {attached} the file for your review.|附上檔案供您審閱。
+v deadline|ˈdɛdˌlaɪn|截止期限|The {deadline} is this Friday.|截止日是這個星期五。
+v confirm|kənˈfɜrm|確認|Could you {confirm} the meeting time?|可以確認一下會議時間嗎？
+v follow up|ˌfɑloʊ ˈʌp|後續追蹤|I'm writing to {follow up} on my last email.|來信是想追蹤上一封郵件。
+v regarding|rɪˈɡɑrdɪŋ|關於|I have a question {regarding} the invoice.|我對發票有個問題。
+v appreciate|əˈpriʃiˌeɪt|感謝|I'd {appreciate} your quick reply.|若能盡快回覆，我會很感激。
+v convenience|kənˈviniəns|方便|Please reply at your earliest {convenience}.|請在您方便時儘早回覆。
+v apologize|əˈpɑləˌdʒaɪz|道歉|We {apologize} for the delay.|我們為延誤致歉。
+g 一封好信的結構|第一句說目的（I'm writing to...），中間給必要資訊，最後說清楚要對方做什麼和期限。
+g 讓請求更客氣|Send me the file → Could you send me the file? → Would you mind sending me the file? mind 後面接 ing。
+g 結尾用語|正式：Sincerely、Best regards。一般：Best、Thanks。看到 Please advise 表示請對方給指示。
+d 信|Hi Dana, I'm writing to follow up on our meeting last week.||Dana 您好，來信是想追蹤上週的會議。
+d 信|I've attached the updated schedule. Could you confirm it by Thursday?||附上更新後的時程，能否在星期四前確認？
+d 信|Please let me know if you have any questions. Best, Wei||有任何問題請告訴我。Wei 敬上
+q Would you mind ＿ the window?|closing|to close|close|closed|mind 後面接 ing。
+q 哪個結尾最適合正式信件？|Best regards|See ya|XOXO|Later|其他都太隨意。
+q by Thursday 的意思是？|最晚星期四|星期四之後|整個星期四|大約星期四|by 表示不晚於。
+# en15|4|如果當初|用條件句談可能、假設和遺憾
+v if|ɪf|如果|{If} it rains, we'll stay home.|如果下雨，我們就待在家。
+v unless|ənˈlɛs|除非|You won't pass {unless} you study.|除非你讀書，不然不會及格。
+v wish|wɪʃ|但願|I {wish} I had more time.|真希望我有更多時間。
+v regret|rɪˈɡrɛt|後悔|I {regret} not calling her.|我後悔沒打電話給她。
+v chance|tʃæns|機會；可能性|If I had the {chance}, I'd study abroad.|如果有機會，我會出國念書。
+v instead|ɪnˈstɛd|反而、改為|Let's take the train {instead}.|我們改搭火車吧。
+v otherwise|ˈʌðərˌwaɪz|否則|Leave now; {otherwise}, you'll be late.|現在就走，否則會遲到。
+v in case|ɪn ˈkeɪs|以防萬一|Take an umbrella {in case} it rains.|帶把傘以防下雨。
+g 三種條件句|可能發生：If it rains, I'll stay. 與現在事實相反：If I were rich, I'd travel. 與過去事實相反：If I had known, I would have called.
+g if 子句不放 will|表示未來條件時用現在式：If you see him（不是 will see）, tell him.
+g wish 往過去退一步|對現在不滿用過去式：I wish I were taller. 對過去遺憾用過去完成式：I wish I had studied.
+d A|I failed the test. I wish I had studied harder.||我沒考過。真希望當初更用功。
+d B|If I were you, I'd talk to the teacher.||如果我是你，我會去找老師談。
+d A|What if she says no?||萬一她拒絕呢？
+d B|You won't know unless you ask.||不問就不會知道。
+q If I ＿ you, I would apologize.|were|am|will be|have been|與現在事實相反用 were。
+q 「早知道我就打給你了」是？|If I had known, I would have called you.|If I knew, I will call you.|If I know, I called you.|If I have known, I call you.|與過去事實相反。
+q in case it rains 是什麼意思？|以防下雨|如果下雨的話才|因為下雨|不管下雨|事先預防。
+# en16|4|常用片語動詞|聽懂母語人士天天用的說法
+v run out of|rʌn ˈaʊt əv|用完|We've {run out of} milk.|我們的牛奶用完了。
+v put off|pʊt ˈɔf|拖延、延後|Don't {put off} your homework.|別拖延功課。
+v figure out|ˌfɪɡjər ˈaʊt|弄懂、想出|I can't {figure out} this problem.|我想不出這題怎麼解。
+v give up|ɡɪv ˈʌp|放棄|Never {give up} on your dreams.|永遠別放棄夢想。
+v look forward to|lʊk ˈfɔrwərd tə|期待|I {look forward to} seeing you.|我期待見到你。
+v get along with|ɡɛt əˈlɔŋ wɪð|與……相處|She {gets along with} everyone.|她和每個人都處得來。
+v turn down|tɜrn ˈdaʊn|拒絕；轉小聲|He {turned down} the job offer.|他拒絕了那份工作。
+v come up with|kʌm ˈʌp wɪð|想出（點子）|Who {came up with} this idea?|這點子是誰想出來的？
+g 受詞放哪裡|可分開的：turn down the offer 或 turn the offer down。受詞是代名詞一定要放中間：turn it down，不說 turn down it。
+g look forward to 接 ing|這裡的 to 是介系詞：looking forward to meeting you。be used to、object to 也一樣。
+g 用整句記|同一個片語常有多個意思，turn down 可以是拒絕，也可以是把音量調小。連例句一起記才不會混淆。
+d A|We've run out of time. Let's put off the rest until Monday.||我們沒時間了，剩下的延到星期一吧。
+d B|OK. Did anyone come up with a name for the project?||好。有人想出專案名稱了嗎？
+d A|Not yet, but we'll figure it out.||還沒，不過我們會想出來的。
+d B|Great. I'm looking forward to hearing it.||太好了，很期待聽到。
+q 哪一句正確？|I turned it down.|I turned down it.|I it turned down.|I down turned it.|代名詞受詞放中間。
+q I look forward to ＿ you.|meeting|meet|met|be meeting|to 是介系詞，接 ing。
+q put off 最接近哪個字？|postpone|cancel|finish|begin|postpone 是延後。
+# en17|5|會議與意見|提出看法、打斷、確認共識
+v suggest|səˈdʒɛst|建議|I {suggest} that we start with the budget.|我建議先從預算開始。
+v agenda|əˈdʒɛndə|議程|What's next on the {agenda}?|議程的下一項是什麼？
+v concern|kənˈsɜrn|顧慮|My main {concern} is the cost.|我主要的顧慮是成本。
+v agree|əˈɡri|同意|I {agree} with you on that point.|那一點我同意你。
+v clarify|ˈklɛrəˌfaɪ|澄清|Could you {clarify} what you mean?|可以說明一下你的意思嗎？
+v feasible|ˈfizəbl|可行的|Is this plan {feasible} in two weeks?|這個計畫兩週內可行嗎？
+v priority|praɪˈɔrəti|優先事項|Safety is our top {priority}.|安全是我們的首要考量。
+v consensus|kənˈsɛnsəs|共識|We finally reached a {consensus}.|我們終於達成共識。
+g suggest 的句型|suggest doing 或 suggest that we (should) do。不說 suggest me to do。
+g agree 本身就是動詞|I agree，不說 I am agree。同意人用 with，同意提案用 to，對議題意見一致用 on。
+g 有禮貌地打斷|Sorry to interrupt, but...；Can I jump in here?；If I could just add something...
+d A|I suggest we launch in March.||我建議三月推出。
+d B|I see your point, but I'm concerned about testing.||我懂你的意思，但我擔心測試。
+d A|Fair enough. What would you propose?||有道理。你會怎麼提議？
+d B|How about a small trial in March and a full launch in April?||三月先小規模試行，四月正式推出如何？
+q 哪一句正確？|I suggest going by train.|I suggest you to go by train.|I suggest to going by train.|I am suggest a train.|suggest 接 ing 或 that 子句。
+q I see your point, but... 的作用是？|先認同再提出不同意見|完全同意|表示沒看見|要求重說|先肯定讓反對更容易被接受。
+q Fair enough 在對話中表示？|你說得有道理|很公平地分配|已經夠了|不公平|接受對方的說法。
+# en18|5|委婉與分寸|讓語氣更圓滑
+v slightly|ˈslaɪtli|稍微|The numbers are {slightly} off.|數字稍微有點不對。
+v tend to|ˈtɛnd tə|傾向、往往|People {tend to} skip the instructions.|人們往往會略過說明。
+v appear|əˈpɪr|似乎|There {appears} to be a mistake.|似乎有個錯誤。
+v perhaps|pərˈhæps|或許|{Perhaps} we could try another approach.|或許我們可以試試別的方法。
+v unfortunately|ʌnˈfɔrtʃənətli|很遺憾|{Unfortunately}, we can't offer a refund.|很遺憾，我們無法退款。
+v reluctant|rɪˈlʌktənt|不情願的|He was {reluctant} to share the news.|他不太願意透露消息。
+v to be honest|tə bi ˈɑnɪst|老實說|{To be honest}, I didn't enjoy the film.|老實說，我不喜歡那部電影。
+v with all due respect|wɪð ɔl ˌdu rɪˈspɛkt|恕我直言|{With all due respect}, I disagree.|恕我直言，我不同意。
+g 拉開距離就是禮貌|過去式和進行式會變客氣：I was wondering if you could help. 比 I want you to help 柔和得多。
+g 把「你錯了」變成「有個問題」|You made a mistake → There seems to be a mistake here. 主詞換成事情，減少指責感。
+g 聽懂英式含蓄|Quite good 可能只是「還可以」；That's an interesting idea 可能是保留。要配合語氣和情境判斷。
+d A|I was wondering if you had a moment.||不知道您有沒有一點時間。
+d B|Sure, what's up?||當然，怎麼了？
+d A|There seems to be a small issue with the invoice.||發票似乎有點小問題。
+d B|Oh, thanks for catching that. I'll fix it right away.||喔，謝謝你發現，我馬上改。
+q 哪一句最委婉？|There seems to be an error here.|You made an error.|This is wrong.|Fix your error.|不直接指責對方。
+q With all due respect 後面通常接？|不同的意見|感謝|稱讚|道別|恕我直言，準備表達反對。
+q I was wondering if you could help 說的是？|現在的請求|過去的疑問|驚訝的心情|拒絕|過去式只是讓語氣更客氣。
+# en19|5|描述與補充|用關係子句說得更清楚
+v which|wɪtʃ|（關係代名詞）指事物|The hotel, {which} was built in 1920, is still open.|那間建於 1920 年的飯店至今仍在營業。
+v whose|huz|（某人）的|I met a writer {whose} books I love.|我遇到一位作家，我很喜歡他的書。
+v atmosphere|ˈætməsˌfɪr|氣氛|The café has a relaxed {atmosphere}.|那家咖啡館氣氛輕鬆。
+v remarkable|rɪˈmɑrkəbl|非凡的|She has a {remarkable} memory.|她的記憶力驚人。
+v crowded|ˈkraʊdɪd|擁擠的|The market gets {crowded} on weekends.|市場週末會很擠。
+v remind|rɪˈmaɪnd|使想起；提醒|This song {reminds} me of my childhood.|這首歌讓我想起童年。
+v consist of|kənˈsɪst əv|由……組成|The team {consists of} five members.|團隊由五個人組成。
+v stand out|ˌstænd ˈaʊt|突出|Her work really {stands out}.|她的作品非常突出。
+g who、which、that|人用 who，事物用 which，限定用法中兩者都可換成 that。受格可省略：the book (that) I bought。
+g 逗號改變意思|My brother who lives in Osaka 暗示有好幾個兄弟；My brother, who lives in Osaka, 表示只有一個，逗號內只是補充，不能用 that。
+g remind 的搭配|remind A of B（使 A 想起 B）；remind A to do（提醒 A 去做）。
+d A|What's the place you went to last week like?||你上週去的那個地方怎麼樣？
+d B|It's a small town whose streets are full of old shops.||是個小鎮，街上都是老店。
+d A|Sounds lovely. Was it crowded?||聽起來很棒。人多嗎？
+d B|Not at all, which surprised me.||一點也不多，這讓我很意外。
+q My sister, ＿ lives in Paris, is visiting us.|who|that|which|whose|逗號後的補充子句不能用 that。
+q This photo reminds me ＿ my trip.|of|to|about to|with|remind A of B。
+q 「一位名字我忘了的作家」是 a writer ＿ name I forgot。|whose|who|which|who's|whose 表示所屬；who's 是 who is。
+# en20|5|新聞與數據|描述趨勢、引用來源
+v increase|ɪnˈkris|增加|Sales {increased} by ten percent.|銷售額增加了一成。
+v decline|dɪˈklaɪn|下降；婉拒|The birth rate continues to {decline}.|出生率持續下降。
+v approximately|əˈprɑksəmətli|大約|{Approximately} half of the staff work remotely.|約有一半的員工遠端工作。
+v according to|əˈkɔrdɪŋ tə|根據|{According to} the report, prices are rising.|根據報告，物價正在上漲。
+v significant|sɪɡˈnɪfɪkənt|顯著的、重要的|There was a {significant} drop in traffic.|車流量顯著減少。
+v survey|ˈsɜrˌveɪ|調查|The {survey} covered 2,000 people.|這項調查涵蓋兩千人。
+v cause|kɔz|造成；原因|Heavy rain {caused} the delay.|大雨造成延誤。
+v estimate|ˈɛstəˌmeɪt|估計|Experts {estimate} that costs will double.|專家估計成本會加倍。
+g by 和 to 差很多|increased by 10% 是增加了 10%；increased to 10% 是增加到 10%。
+g 百分點|從 20% 升到 25% 是上升五個百分點（five percentage points），但增幅是 25%。
+g 相關不等於因果|is linked to、is associated with 只說有關聯；causes、leads to 才主張因果。讀新聞時要分清楚。
+d 報導|According to a new survey, more people are working from home.||根據一項新調查，愈來愈多人在家工作。
+d 報導|The share rose from 20 to 30 percent, an increase of ten percentage points.||比例從 20% 上升到 30%，增加十個百分點。
+d 報導|However, the report does not show what caused the change.||不過，報告並未說明變化的原因。
+q 從 100 增加到 150，是 increased ＿ 50。|by|to|at|in|by 接變化的幅度。
+q is linked to 表示？|有關聯|一定造成|完全無關|被連上網路|關聯不等於因果。
+q 比例從 20% 升到 30%，正確說法是？|增加十個百分點|增加 10%|增加 30%|增加三倍|相對增幅是 50%，差距是十個百分點。
+# en21|6|道地慣用語|聽懂也用對常見的慣用語
+v hit the nail on the head|hɪt ðə ˌneɪl ɑn ðə ˈhɛd|一針見血|You {hit the nail on the head}.|你說得一針見血。
+v a blessing in disguise|ə ˌblɛsɪŋ ɪn dɪsˈɡaɪz|因禍得福|Losing that job was {a blessing in disguise}.|丟了那份工作反而是因禍得福。
+v cut corners|ˌkʌt ˈkɔrnərz|偷工減料、貪圖省事|Never {cut corners} on safety.|安全絕不能馬虎。
+v the elephant in the room|ði ˌɛləfənt ɪn ðə ˈrum|大家避談的明顯問題|Let's address {the elephant in the room}.|我們來談談大家都在迴避的問題。
+v on the fence|ˌɑn ðə ˈfɛns|猶豫不決|I'm still {on the fence} about moving.|我還在猶豫要不要搬家。
+v bite the bullet|ˌbaɪt ðə ˈbʊlɪt|咬牙面對|I finally {bit the bullet} and saw the dentist.|我終於咬牙去看了牙醫。
+v once in a blue moon|ˌwʌns ɪn ə ˌblu ˈmun|極少、千載難逢|He calls {once in a blue moon}.|他難得才打一次電話。
+v get the ball rolling|ˌɡɛt ðə bɔl ˈroʊlɪŋ|開始進行|Let's {get the ball rolling}.|我們開始動起來吧。
+g 能不能改|多數慣用語用字固定，但動詞時態可以變：bite→bit the bullet。不要自行替換名詞。
+g 少用比用錯好|慣用語一段話用一個就夠。對非母語的聽眾，直接說 start 比 get the ball rolling 更清楚。
+d A|Have you decided about the new job?||新工作你決定了嗎？
+d B|I'm on the fence. The pay is great, but it's far.||還在猶豫。薪水很好，但很遠。
+d A|You might have to bite the bullet and choose soon.||你可能得咬牙趕快選了。
+d B|You hit the nail on the head.||你說到重點了。
+q 大家都知道卻沒人提的問題叫？|the elephant in the room|a blue moon|a blessing in disguise|the bullet|像房間裡的大象，明顯卻被忽視。
+q cut corners 是正面還是負面？|負面|正面|中性的數學用語|稱讚人聰明|為了省事而犧牲品質。
+q 「我還沒決定」可以說？|I'm on the fence.|I cut corners.|I bit the bullet.|It's a blue moon.|騎在牆上，兩邊都沒選。
+# en22|6|論證與學術寫作|把論點、證據、讓步寫清楚
+v furthermore|ˈfɜrðərˌmɔr|此外|{Furthermore}, the method is inexpensive.|此外，這個方法成本低廉。
+v nevertheless|ˌnɛvərðəˈlɛs|儘管如此|The task was hard; {nevertheless}, she succeeded.|任務困難，儘管如此她還是成功了。
+v whereas|ˌwɛrˈæz|然而（對比）|He likes cities, {whereas} I prefer the coast.|他喜歡城市，而我偏好海邊。
+v evidence|ˈɛvɪdəns|證據（不可數）|There is little {evidence} to support this claim.|幾乎沒有證據支持這個主張。
+v assume|əˈsum|假設、認定|We cannot {assume} that the trend will continue.|我們不能認定趨勢會持續。
+v imply|ɪmˈplaɪ|暗示、意味著|The results {imply} a need for change.|結果意味著需要改變。
+v thus|ðʌs|因此|The sample was small; {thus}, more research is needed.|樣本很小，因此需要更多研究。
+v undermine|ˌʌndərˈmaɪn|削弱、損害|Poor data can {undermine} a strong argument.|糟糕的數據會削弱有力的論點。
+g 連接副詞的標點|however、therefore、nevertheless 是副詞，不能只用逗號連接兩個句子。用分號或句號：It rained; however, we went.
+g 先讓步再反駁|While it is true that..., ... 或 Admittedly, ... However, ... 先承認對方有理的部分，論證更可信。
+g imply 和 infer|說話者或資料暗示用 imply，聽者或讀者推論用 infer。
+d 短文|Remote work is often praised for its flexibility.||遠端工作常因彈性而受到稱讚。
+d 短文|Admittedly, it saves commuting time; however, it may weaken teamwork.||誠然，它節省通勤時間，但可能削弱團隊合作。
+d 短文|Thus, a balanced approach may serve most companies best.||因此，折衷做法或許最適合多數公司。
+q 哪個標點正確？|It was late; however, we continued.|It was late, however, we continued.|It was late however we continued.|It was late, however we, continued.|兩個完整句子要用分號或句號隔開。
+q 短文作者的立場是？|支持折衷做法|完全支持遠端|完全反對遠端|沒有立場|最後一句 a balanced approach。
+q 讀者從資料得出結論，用哪個動詞？|infer|imply|assure|undermine|imply 是資料或說話者暗示。
+# en23|6|語感與搭配詞|選出母語人士會用的字
+v make a decision|ˌmeɪk ə dɪˈsɪʒn|做決定|We need to {make a decision} today.|我們今天必須做決定。
+v heavy traffic|ˌhɛvi ˈtræfɪk|車流壅塞|We got stuck in {heavy traffic}.|我們塞在車陣裡。
+v strong coffee|ˌstrɔŋ ˈkɔfi|濃咖啡|I need a cup of {strong coffee}.|我需要一杯濃咖啡。
+v highly unlikely|ˌhaɪli ʌnˈlaɪkli|極不可能|It's {highly unlikely} that he'll come.|他極不可能來。
+v subtle|ˈsʌtl|細微的、微妙的|There's a {subtle} difference between the two.|兩者有細微的差別。
+v frugal|ˈfruɡl|節儉的（正面）|My grandmother was {frugal} but generous.|我奶奶節儉但慷慨。
+v nostalgic|nəˈstældʒɪk|懷舊的|Old photos make me feel {nostalgic}.|老照片讓我感到懷舊。
+v take for granted|ˌteɪk fər ˈɡræntɪd|視為理所當然|Don't {take} your health {for granted}.|別把健康視為理所當然。
+g make 和 do|make 偏產生結果：make a decision、make a mistake、make an effort。do 偏執行活動：do homework、do business、do the dishes。
+g 同義詞的褒貶|frugal（節儉，正面）、thrifty（精打細算，正面）、cheap 和 stingy（小氣，負面）。查字典時要看例句的語氣。
+g 強調詞也有搭配|highly successful、deeply sorry、strongly recommend、bitterly cold。都用 very 也對，但少了味道。
+d A|My uncle still uses his phone from ten years ago.||我叔叔還在用十年前的手機。
+d B|Is he cheap or just frugal?||他是小氣還是只是節儉？
+d A|Frugal. He's actually very generous with his family.||節儉。他對家人其實很大方。
+d B|That's a subtle but important difference.||這差別很細微，卻很重要。
+q 「犯錯」是？|make a mistake|do a mistake|take a mistake|have mistake|mistake 搭配 make。
+q 想稱讚人節儉，哪個字合適？|frugal|stingy|cheap|mean|其他都帶貶意。
+q 「我強烈推薦」是？|I strongly recommend it.|I heavily recommend it.|I deeply recommend it.|I bigly recommend it.|recommend 常配 strongly 或 highly。
+# en24|6|談判與修辭|用高階句型說服別人
+v compromise|ˈkɑmprəˌmaɪz|妥協、折衷|Both sides agreed to {compromise}.|雙方同意妥協。
+v leverage|ˈlɛvərɪdʒ|籌碼、影響力|A second offer gives you {leverage}.|有第二個報價會讓你有籌碼。
+v bottom line|ˌbɑtəm ˈlaɪn|底線；重點|What's your {bottom line}?|你的底線是什麼？
+v mutually beneficial|ˌmjutʃuəli ˌbɛnəˈfɪʃl|互利的|We want a {mutually beneficial} agreement.|我們想要互利的協議。
+v concession|kənˈsɛʃn|讓步|They made a small {concession} on price.|他們在價格上小幅讓步。
+v provided that|prəˈvaɪdɪd ðət|只要、以……為條件|We'll sign, {provided that} you deliver by June.|只要你們六月前交貨，我們就簽約。
+v rarely|ˈrɛrli|很少|{Rarely} do we see such commitment.|我們很少見到這樣的投入。
+v persuade|pərˈsweɪd|說服|She {persuaded} them to extend the deadline.|她說服他們延長期限。
+g 否定詞開頭要倒裝|Never have I seen...、Not only did he call, but he also visited. 用來強調，正式演講和寫作較常見。
+g 有條件地讓步|不要白白讓步，用 If you..., we could...：If you ordered 500 units, we could lower the price.
+g 三個一組與對比|三項並列最好記：clear, fair, and fast。對比句型 not X but Y 能凸顯重點：This is not a cost but an investment.
+d A|We'd like a fifteen percent discount.||我們希望有 15% 的折扣。
+d B|That would be difficult. If you signed for two years, we could offer ten.||這有困難。如果您簽兩年，我們可以給 10%。
+d A|Could you include free support as well?||能否也包含免費技術支援？
+d B|We could, provided that payment is made within thirty days.||可以，只要在三十天內付款。
+q Never ＿ such a beautiful view.|have I seen|I have seen|I saw|seen I have|否定詞開頭，助動詞和主詞倒裝。
+q B 用什麼換取折扣？|兩年合約|免費支援|更多產品|提早交貨|If you signed for two years。
+q provided that 最接近？|只要（條件）|因為|雖然|提供了|表示附帶條件。

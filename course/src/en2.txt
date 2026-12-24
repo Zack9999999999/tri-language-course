@@ -1,0 +1,462 @@
+# en25|1|字母與拼名字|拼出名字、留下聯絡方式
+v spell|spɛl|拼字|How do you {spell} your name?|你的名字怎麼拼？
+v letter|ˈlɛtɚ|字母；信|The first {letter} is B.|第一個字母是 B。
+v nickname|ˈnɪkˌneɪm|暱稱|My {nickname} is Ace.|我的暱稱是 Ace。
+v phone|foʊn|電話|What's your {phone} number?|你的電話號碼是多少？
+v email|ˈimeɪl|電子郵件|Please send me an {email}.|請寄電子郵件給我。
+v address|ˈædrɛs|地址|Write your {address} here.|請在這裡寫下你的地址。
+v again|əˈɡɛn|再一次|Can you say that {again}?|你可以再說一次嗎？
+v slowly|ˈsloʊli|慢慢地|Please speak more {slowly}.|請說慢一點。
+g first name 和 last name|first name 是名，last name 或 family name 是姓。英文順序是名在前、姓在後，和中文相反。
+g 說電子郵件地址|@ 讀 at，. 讀 dot，_ 讀 underscore，- 讀 hyphen 或 dash。例：amy.chen@example.com 讀 amy dot chen at example dot com。
+g 拼字怕聽錯|用單字輔助：B as in boy（boy 的 B）、V as in Victor。
+d A|Can I have your name, please?||請問您貴姓大名？
+d B|It's Mei Chen. C-H-E-N.||我是陳玫，C-H-E-N。
+d A|Sorry, was that T or C?||不好意思，是 T 還是 C？
+d B|C, as in cat.||C，cat 的 C。
+q 表格上的 last name 要填？|姓|名|暱稱|上一個名字|last name 是姓。
+q 電子郵件裡的「.」怎麼讀？|dot|point|period|spot|網址和信箱用 dot，小數點才用 point。
+q 沒聽清楚字母，對方說 "B as in boy" 是什麼意思？|是 boy 的那個 B|他是男孩|他叫 Boy|不是 B|用常見單字確認字母。
+# en26|1|星期、月份與日期|說出日期、約時間
+v today|təˈdeɪ|今天|{Today} is Monday.|今天是星期一。
+v tomorrow|təˈmɑroʊ|明天|See you {tomorrow}!|明天見！
+v yesterday|ˈjɛstɚˌdeɪ|昨天|{Yesterday} was a holiday.|昨天是假日。
+v week|wik|星期、週|There are seven days in a {week}.|一週有七天。
+v month|mʌnθ|月|My birthday is next {month}.|我的生日在下個月。
+v year|jɪr|年|Happy New {Year}!|新年快樂！
+v birthday|ˈbɝθˌdeɪ|生日|When is your {birthday}?|你的生日是什麼時候？
+v holiday|ˈhɑləˌdeɪ|假日、節日|Friday is a national {holiday}.|星期五是國定假日。
+g in、on、at 說時間|範圍由大到小：in 2027、in May（年、月），on Monday、on May 3rd（星期、日期），at 7:30（時刻）。
+g 日期用序數|May 3rd 讀 May third。1st first、2nd second、3rd third，其他多半加 th：4th、10th、20th；但 21st、22nd、23rd。
+g 星期和月份大寫|Monday、January 這類字的第一個字母一定大寫，season 名稱如 summer 則不用。
+d A|What's the date today?||今天幾號？
+d B|It's December 25th.||十二月二十五日。
+d A|Oh, it's Christmas! What day is it?||喔，聖誕節！今天星期幾？
+d B|It's Friday.||星期五。
+q 「在星期一」是？|on Monday|in Monday|at Monday|by the Monday|星期和日期用 on。
+q "What day is it?" 通常在問？|星期幾|幾號|幾點|什麼節日|問日期用 What's the date?
+q 「22 日」的序數寫法是？|22nd|22th|22st|22rd|twenty-second。
+# en27|1|顏色、大小與形狀|描述物品的樣子
+v color|ˈkʌlɚ|顏色|What {color} is your bag?|你的包包是什麼顏色？
+v blue|blu|藍色的|I like the {blue} one.|我喜歡藍色那個。
+v small|smɔl|小的|This shirt is too {small}.|這件襯衫太小了。
+v large|lɑrdʒ|大的|One {large} coffee, please.|請給我一杯大杯咖啡。
+v round|raʊnd|圓的|We have a {round} table.|我們有一張圓桌。
+v long|lɔŋ|長的|She has {long} black hair.|她有一頭黑色長髮。
+v heavy|ˈhɛvi|重的|This box is very {heavy}.|這個箱子很重。
+v same|seɪm|相同的|We have the {same} phone.|我們的手機一樣。
+g 形容詞的位置|放在名詞前：a red car；或放在 be 動詞後：The car is red。英文形容詞不隨複數變化：two red cars。
+g 多個形容詞的順序|大小在顏色前：a small blue bag，不說 a blue small bag。
+g one 代替名詞|the blue one（藍色那個）、the big ones（大的那些），避免重複同一個名詞。
+d A|I lost my bag.||我的包包不見了。
+d B|What does it look like?||長什麼樣子？
+d A|It's small and black, with a long strap.||小小的、黑色，有長背帶。
+d B|Is it this one?||是這個嗎？
+q 哪個順序自然？|a small blue bag|a blue small bag|small a blue bag|a bag small blue|大小在顏色之前。
+q "What does it look like?" 在問什麼？|外觀如何|喜歡什麼|像不像你|在看什麼|問人或物的外觀。
+q 「兩輛紅色的車」是？|two red cars|two reds cars|two cars red|two red car|形容詞不加 s，名詞要用複數。
+# en28|1|東西在哪裡|用介系詞說位置
+v where|wɛr|哪裡|{Where} is my phone?|我的手機在哪裡？
+v opposite|ˈɑpəzɪt|在……對面；相反的|The café is {opposite} the station.|咖啡廳在車站對面。
+v behind|bɪˈhaɪnd|在……後面|The park is {behind} the school.|公園在學校後面。
+v between|bɪˈtwin|在……之間|The bank is {between} the two shops.|銀行在兩家店中間。
+v kitchen|ˈkɪtʃən|廚房|Mom is in the {kitchen}.|媽媽在廚房。
+v table|ˈteɪbəl|桌子|Your keys are on the {table}.|你的鑰匙在桌上。
+v door|dɔr|門|Please close the {door}.|請關門。
+v upstairs|ʌpˈstɛrz|在樓上、往樓上|The bathroom is {upstairs}.|浴室在樓上。
+g in、on、at 說地點|in 在裡面（in the box），on 在表面上（on the wall），at 在某個點（at the bus stop）。
+g There is 和 There are|「某處有某物」：There is a book on the desk. / There are two books. 不說 Desk has a book。
+g home 不加 to|go home、come home。upstairs、here、there 前面也不加 to。
+d A|Where are my glasses?||我的眼鏡在哪裡？
+d B|Are they on the table?||在桌上嗎？
+d A|No, there's only a cup.||沒有，只有一個杯子。
+d B|Look! They're on your head.||你看！在你頭上。
+q 「牆上的畫」用哪個介系詞？|on the wall|in the wall|at the wall|above of the wall|貼附在表面用 on。
+q 「桌上有兩本書」是？|There are two books on the desk.|The desk has on two books.|There is two books on the desk.|It has two books in the desk.|複數用 There are。
+q 哪一句正確？|I'm going home.|I'm going to home.|I'm going at home.|I'm go home.|home 在此是副詞，不加 to。
+# en29|2|天氣與季節|聊天氣、給建議
+v weather|ˈwɛðɚ|天氣|How's the {weather} today?|今天天氣如何？
+v sunny|ˈsʌni|晴朗的|It's warm and {sunny}.|天氣溫暖晴朗。
+v rain|reɪn|下雨；雨|It's going to {rain} tonight.|今晚會下雨。
+v umbrella|ʌmˈbrɛlə|雨傘|Take an {umbrella} with you.|帶把傘吧。
+v cloudy|ˈklaʊdi|多雲的|It was {cloudy} all day.|一整天都是陰天。
+v humid|ˈhjumɪd|潮濕的|Summer here is hot and {humid}.|這裡的夏天又熱又濕。
+v typhoon|taɪˈfun|颱風|A {typhoon} is coming this weekend.|這個週末有颱風要來。
+v season|ˈsizən|季節|Fall is my favorite {season}.|秋天是我最喜歡的季節。
+g 天氣用 it 當主詞|It's hot. It's raining. It rained yesterday. 這個 it 沒有實際意思，但不能省略。
+g rain、rainy、raining|rain 是名詞或動詞；rainy 是形容詞（a rainy day）；It's raining 是正在下。
+g 華氏和攝氏|美國用華氏：32°F 是 0°C，77°F 是 25°C，86°F 是 30°C。
+d A|It's so humid today!||今天好潮濕！
+d B|I know. They say it's going to rain.||對啊，聽說會下雨。
+d A|Should I bring an umbrella?||我該帶傘嗎？
+d B|Yes, you should. It rains a lot in June.||該帶。六月常下雨。
+q 「現在正在下雨」是？|It's raining.|It's rain.|Is raining.|It rains now yesterday.|現在進行式，而且要有 it。
+q 美國人說 86 degrees，大約是攝氏幾度？|30 度|86 度|46 度|10 度|86°F 等於 30°C。
+q 哪個是形容詞？|cloudy|rain|umbrella|typhoon|cloud 加 y 變成形容詞。
+# en30|2|買衣服|試穿、換尺寸、退貨
+v medium|ˈmidiəm|中號；中等的|Do you have this in {medium}?|這件有中號嗎？
+v sleeve|sliv|袖子|The {sleeves} are too long.|袖子太長了。
+v fitting room|ˈfɪtɪŋ rum|試衣間|Where is the {fitting room}?|試衣間在哪裡？
+v tight|taɪt|緊的|The shoes are a little {tight}.|鞋子有點緊。
+v on sale|ɑn seɪl|特價中|These shoes are {on sale} today.|這雙鞋今天特價。
+v loose|lus|寬鬆的|The waist is a bit {loose}.|腰圍有點鬆。
+v cashier|kæˈʃɪr|收銀員|Please pay the {cashier} over there.|請到那邊向收銀員付款。
+v return|rɪˈtɝn|退還；返回|I'd like to {return} this jacket.|我想退這件外套。
+g fit 和 suit|fit 指尺寸合身：It fits me。suit 或 look good on 指適合、好看：That color looks good on you.
+g 成雙的衣物用複數|jeans、pants、shoes、glasses 都是複數：These jeans are nice。一件說 a pair of jeans。
+g 只是看看|店員問 Can I help you? 時，可以說 I'm just looking, thanks。
+g 折扣的說法|20% off 是便宜兩成，也就是打八折，不是兩折。
+d A|How does it fit?||合身嗎？
+d B|It's a bit tight. Do you have a medium?||有點緊，有中號嗎？
+d A|Sure. That color looks great on you.||有的。那個顏色很適合你。
+d B|Thanks. I'll take it.||謝謝，我要買這件。
+q "30% off" 是打幾折？|七折|三折|三三折|九七折|減去三成。
+q 「我買了」在店裡最自然的說法？|I'll take it.|I bring it.|I will catch it.|I'm buying you.|決定購買時常說 I'll take it.
+q 褲子合不合身，用哪個動詞？|fit|suit up|match to|agree|fit 指尺寸。
+# en31|2|興趣與頻率|談嗜好、多久做一次
+v hobby|ˈhɑbi|嗜好|My {hobby} is baking bread.|我的嗜好是烤麵包。
+v enjoy|ɪnˈdʒɔɪ|享受、喜歡|I {enjoy} hiking in the mountains.|我喜歡在山裡健行。
+v guitar|ɡɪˈtɑr|吉他|He plays the {guitar} every night.|他每晚彈吉他。
+v jog|dʒɑɡ|慢跑|I {jog} three times a week.|我一週慢跑三次。
+v regularly|ˈrɛɡjələrli|定期地|She {regularly} visits her grandparents.|她定期探望祖父母。
+v sometimes|ˈsʌmˌtaɪmz|有時候|We {sometimes} watch movies together.|我們有時候一起看電影。
+v never|ˈnɛvɚ|從不|I {never} drink coffee at night.|我晚上從不喝咖啡。
+v favorite|ˈfeɪvərɪt|最喜歡的|Who is your {favorite} singer?|你最喜歡的歌手是誰？
+g like、enjoy 後面接什麼|enjoy 只能接 V-ing：enjoy reading。like 可接 V-ing 或 to V，意思差不多。
+g 頻率副詞的位置|放在一般動詞前、be 動詞後：I often cook. / She is often late.
+g play 和 go、do|球類 play tennis；樂器 play the piano；V-ing 運動 go swimming；瑜伽、武術 do yoga。
+d A|What do you do in your free time?||你有空都做什麼？
+d B|I usually play badminton. How about you?||我通常打羽球，你呢？
+d A|I enjoy cooking, but I never clean up!||我喜歡做菜，但從不收拾！
+d B|Ha! You need a roommate like me.||哈！你需要像我這樣的室友。
+q 哪一句正確？|I enjoy cooking.|I enjoy to cook.|I enjoy cook.|I am enjoy cooking.|enjoy 後接 V-ing。
+q 「她常常遲到」是？|She is often late.|She often is lates.|She late often.|Often she late is.|頻率副詞放 be 動詞後。
+q 「去游泳」是？|go swimming|play swimming|do swim|go to swimming play|V-ing 活動搭配 go。
+# en32|2|打電話與留言|接電話、找人、留話
+v call|kɔl|打電話；叫|I'll {call} you back later.|我晚點回電給你。
+v speak|spik|說話|May I {speak} to Mr. Lin?|請問林先生在嗎？
+v message|ˈmɛsɪdʒ|留言、訊息|Can I take a {message}?|要留言嗎？
+v busy|ˈbɪzi|忙碌的|The line is {busy} right now.|現在電話忙線中。
+v hold on|hoʊld ɑn|稍等|{Hold on}, please. I'll get her.|請稍等，我去叫她。
+v wrong|rɔŋ|錯誤的|Sorry, you have the {wrong} number.|抱歉，您打錯了。
+v battery|ˈbætəri|電池、電量|My {battery} is almost dead.|我快沒電了。
+v text|tɛkst|傳簡訊；簡訊|{Text} me when you arrive.|到了傳訊息給我。
+g 電話裡的自稱|說 This is Mei，不說 I am Mei。問對方是誰用 Who's calling, please?，不說 Who are you?
+g 找的人就是我|對方問 May I speak to Mei? 可以答 This is she 或較口語的 Speaking。
+g 訊號不好|You're breaking up（聽起來斷斷續續）、I can't hear you（聽不到）、Let me call you back（我再回撥）。
+d A|Hello, may I speak to Anna?||你好，請問 Anna 在嗎？
+d B|She's not here. Who's calling, please?||她不在，請問哪裡找？
+d A|This is Tom. Can you ask her to call me back?||我是 Tom，可以請她回電嗎？
+d B|Sure. I'll give her the message.||好的，我會轉告她。
+q 電話中問對方是誰，禮貌的說法？|Who's calling, please?|Who are you?|What's your body?|You are who?|直接問 Who are you? 顯得不客氣。
+q "You're breaking up." 在電話裡是？|你的聲音斷斷續續|你們分手了|你遲到了|你該掛電話了|談感情時才是分手。
+q "Hold on" 是什麼意思？|請稍等|掛斷|握手|繼續努力|電話中請對方等一下。
+# en33|3|描述人的外表與個性|介紹朋友、說印象
+v friendly|ˈfrɛndli|友善的|Our new neighbor is very {friendly}.|我們的新鄰居很友善。
+v shy|ʃaɪ|害羞的|He was {shy} as a child.|他小時候很害羞。
+v honest|ˈɑnɪst|誠實的|To be {honest}, I don't like it.|老實說，我不喜歡。
+v patient|ˈpeɪʃənt|有耐心的；病人|Good teachers are {patient} with students.|好老師對學生有耐心。
+v curly|ˈkɝli|捲的|She has {curly} brown hair.|她有一頭棕色捲髮。
+v reliable|rɪˈlaɪəbəl|可靠的|You need a {reliable} partner.|你需要一個可靠的夥伴。
+v stubborn|ˈstʌbɚn|固執的|My dad is as {stubborn} as I am.|我爸和我一樣固執。
+v get along|ɡɛt əˈlɔŋ|相處融洽|Do you {get along} with your roommate?|你和室友處得來嗎？
+g 問外表和問個性|What does he look like? 問外表；What is he like? 問個性；What does he like? 問喜歡什麼。三句只差一兩個字。
+g friendly 是形容詞|字尾有 -ly 但不是副詞：a friendly person。lovely、lonely 也是。
+g 委婉的說法|He's not very patient 比 He's impatient 柔和。形容別人時，a bit、not very 能緩和語氣。
+d A|What's your new boss like?||你的新主管人怎麼樣？
+d B|She's strict, but fair and really patient.||她很嚴格，但公正又很有耐心。
+d A|What does she look like?||她長什麼樣子？
+d B|Tall, with short curly hair and glasses.||高個子，短捲髮，戴眼鏡。
+q "What is he like?" 問的是？|他的個性如何|他喜歡什麼|他像誰|他長多高|問外表則用 look like。
+q 「我和同事處得很好」是？|I get along with my coworkers.|I get along my coworkers.|I get on along coworkers.|I along with coworkers get.|get along with 加人。
+q 哪個是形容詞？|friendly|slowly|quickly|honestly|friendly 雖以 ly 結尾，卻是形容詞。
+# en34|3|租房子與室友|看房、談條件、處理問題
+v rent|rɛnt|租金；租|How much is the {rent}?|租金多少？
+v apartment|əˈpɑrtmənt|公寓|I'm looking for a quiet {apartment}.|我在找安靜的公寓。
+v lease|lis|租約|The {lease} is for one year.|租約是一年。
+v landlord|ˈlændˌlɔrd|房東|The {landlord} lives downstairs.|房東住在樓下。
+v furnished|ˈfɝnɪʃt|附家具的|Is the room fully {furnished}?|房間附全套家具嗎？
+v include|ɪnˈklud|包含|Does the price {include} utilities?|價格包含水電嗎？
+v leak|lik|漏水|The kitchen sink is {leaking} again.|廚房水槽又漏水了。
+v move in|muv ɪn|搬進|When can I {move in}?|我什麼時候可以搬進去？
+g 必問的問題|Are utilities included?（含水電嗎）、How long is the lease?（租約多長）、Are pets allowed?（可以養寵物嗎）
+g 報修的句型|There's something wrong with the heater.（暖氣有問題）The toilet won't flush.（馬桶不能沖水）用 won't 表示東西不肯動。
+g 請求處理|Could you have someone look at it?（可以請人來看看嗎）have 加人加原形動詞，表示請某人做。
+d A|Hi, I'm calling about the apartment on Oak Street.||您好，我打來詢問 Oak 街的公寓。
+d B|Sure. It's nine hundred a month, utilities included.||好的，每月九百，含水電。
+d A|Great. Is it furnished, and are pets allowed?||太好了。有附家具嗎？可以養寵物嗎？
+d B|It's partly furnished, but no pets, I'm afraid.||附部分家具，但恐怕不能養寵物。
+q "The window won't open." 是什麼意思？|窗戶打不開|窗戶不會開口|窗戶不該開|窗戶將不開放|won't 表示東西不聽使喚。
+q utilities 指什麼？|水電瓦斯等費用|家具|工具箱|大眾運輸|租屋時常問是否包含。
+q 句尾的 "I'm afraid" 在這裡是？|委婉說明壞消息|表示害怕|表示威脅|表示道別|讓拒絕聽起來較客氣。
+# en35|3|規則、義務與建議|分清 must、have to、should、can't
+v rule|rul|規則|Every game has its own {rules}.|每種遊戲都有自己的規則。
+v allow|əˈlaʊ|允許|Smoking is not {allowed} here.|這裡禁止吸菸。
+v must|mʌst|必須|You {must} wear a seat belt.|你必須繫安全帶。
+v should|ʃʊd|應該|You {should} see a doctor.|你應該看醫生。
+v illegal|ɪˈliɡəl|違法的|It is {illegal} to park here.|在這裡停車是違法的。
+v avoid|əˈvɔɪd|避免|Try to {avoid} driving at rush hour.|盡量避免在尖峰時間開車。
+v permission|pɚˈmɪʃən|許可|You need {permission} to take photos.|拍照需要許可。
+v necessary|ˈnɛsəˌsɛri|必要的|Is it {necessary} to book ahead?|有必要先預約嗎？
+g mustn't 和 don't have to|mustn't 是不可以；don't have to 是不必。You don't have to come 是「可以不來」，不是「不准來」。
+g have to 比 must 常用|口語多用 have to，常讀成 hafta。過去式只能用 had to。
+g avoid 接 V-ing|avoid、finish、keep、mind、suggest 後面都接 V-ing，不接 to V。
+d A|Do I have to pay to get in?||進去要付費嗎？
+d B|No, you don't have to. It's free on Sundays.||不用，星期日免費。
+d A|Am I allowed to take photos?||可以拍照嗎？
+d B|Yes, but you mustn't use a flash.||可以，但不能用閃光燈。
+q "You don't have to pay." 是什麼意思？|你不必付錢|你不可以付錢|你還沒付錢|你沒有錢付|don't have to 是不必。
+q 「避免犯錯」是？|avoid making mistakes|avoid to make mistakes|avoid make mistakes|avoid from make mistakes|avoid 接 V-ing。
+q 「我昨天必須加班」是？|I had to work late yesterday.|I must work late yesterday.|I have to worked late yesterday.|I musted work late yesterday.|must 沒有一般過去式，改用 had to。
+# en36|3|當時正在做什麼|用過去進行式說故事
+v while|waɪl|當……的時候|She called {while} I was cooking.|我在做菜時她打來。
+v slip|slɪp|滑倒|I {slipped} on the wet floor.|我在濕地板上滑倒了。
+v crash|kræʃ|撞上、撞毀；車禍|The car {crashed} into a tree.|車子撞上了樹。
+v notice|ˈnoʊtɪs|注意到|I didn't {notice} the time.|我沒注意時間。
+v drop|drɑp|掉落、弄掉|He {dropped} his phone in the water.|他把手機掉進水裡。
+v scared|skɛrd|害怕的|I was too {scared} to move.|我嚇到不敢動。
+v realize|ˈriəˌlaɪz|意識到|Then I {realized} my mistake.|然後我發現自己弄錯了。
+v luckily|ˈlʌkəli|幸運地|{Luckily}, nobody was hurt.|幸好沒有人受傷。
+g 背景和事件|過去進行式（was/were V-ing）鋪陳背景，過去簡單式說突然發生的事：I was walking home when it started to rain.
+g when 和 while|when 常接短暫事件，while 常接持續動作：While I was sleeping, someone knocked.
+g 故事的骨架|One day（有一天）、Suddenly（突然）、Then（然後）、Luckily（幸好）、In the end（最後）。
+d A|What happened to your phone?||你的手機怎麼了？
+d B|I was texting while I was walking, and I dropped it.||我邊走邊傳訊息，就掉了。
+d A|Oh no! Is it broken?||糟糕！壞了嗎？
+d B|Luckily, it still works. Only the screen cracked.||幸好還能用，只有螢幕裂了。
+q "I ＿ when the phone rang." 填？|was sleeping|slept on|am sleeping|have slept|電話響時動作正在進行。
+q too scared to move 是什麼意思？|嚇到動不了|太怕所以搬走|不怕移動|動得太快|too … to … 表示太……而不能。
+q "What happened to you?" 是什麼意思？|你怎麼了？|你碰巧在嗎？|你開心嗎？|你發現了什麼？|happen to 加人，表示某人發生了事。
+# en37|4|被動語態|不說誰做，只說發生了什麼
+v be made of|bi meɪd ʌv|由……製成|This bag {is made of} recycled plastic.|這個包包是用回收塑膠做的。
+v invent|ɪnˈvɛnt|發明|The telephone was {invented} in the 1870s.|電話是在 1870 年代發明的。
+v deliver|dɪˈlɪvɚ|遞送|Your order will be {delivered} tomorrow.|您的訂單明天會送達。
+v damage|ˈdæmɪdʒ|損壞|The roof was {damaged} by the storm.|屋頂被暴風雨損壞了。
+v repair|rɪˈpɛr|修理|My laptop is being {repaired}.|我的筆電正在送修。
+v publish|ˈpʌblɪʃ|出版、發表|Her first novel was {published} last year.|她的第一本小說去年出版。
+v require|rɪˈkwaɪr|要求、需要|A password is {required} to log in.|登入需要密碼。
+v steal|stil|偷|My bike was {stolen} last night.|我的腳踏車昨晚被偷了。
+g 被動的形式|be 加過去分詞。時態看 be：is made、was made、will be made、is being made、has been made。
+g 什麼時候用|不知道是誰做的、誰做的不重要，或想把焦點放在受影響的事物。日常對話多用主動，否則聽起來生硬。
+g 英文被動，中文常不說「被」|The meeting was cancelled 中文說「會議取消了」就好。反過來寫英文時，別忘了補上 be。
+g get 的口語被動|get paid（領到錢）、get fired（被炒魷魚）、get hurt（受傷），語氣較口語。
+d A|Hi, my package hasn't been delivered yet.||你好，我的包裹還沒送到。
+d B|Let me check. It was sent on Monday.||我查一下。星期一寄出了。
+d A|Is it being held somewhere?||是卡在哪裡了嗎？
+d B|Yes, a signature is required. It'll be redelivered today.||對，需要簽收，今天會再送一次。
+q 「會議取消了」是？|The meeting was cancelled.|The meeting cancelled.|The meeting has cancel.|The meeting was cancelling.|會議是被取消的一方。
+q "My car is being repaired." 表示？|車正在修|車已經修好|車需要修|車會自己修|is being 加過去分詞是進行中的被動。
+q 「她被炒魷魚了」較口語的是？|She got fired.|She got firing.|She fired.|She was fire.|She fired 會變成她開除別人。
+# en38|4|轉述別人的話|用 said、told、asked 傳話
+v mention|ˈmɛnʃən|提到|He didn't {mention} the price.|他沒提到價格。
+v explain|ɪkˈspleɪn|解釋|She {explained} the problem to me.|她向我解釋了那個問題。
+v promise|ˈprɑmɪs|承諾|You {promised} to be on time.|你答應會準時的。
+v deny|dɪˈnaɪ|否認|She {denied} breaking the window.|她否認打破窗戶。
+v complain|kəmˈpleɪn|抱怨|The guests {complained} about the noise.|客人抱怨太吵。
+v admit|ədˈmɪt|承認|He {admitted} that he was wrong.|他承認自己錯了。
+v warn|wɔrn|警告|They {warned} us about the storm.|他們警告我們暴風雨要來。
+v wonder|ˈwʌndɚ|想知道|I {wonder} where she went.|不知道她去哪了。
+g 時態往過去退一步|"I'm tired." → She said she was tired. "I'll come." → He said he would come. 事情現在仍成立時可以不退。
+g say 和 tell|say 後面不直接接人：She said (that)… tell 一定要接人：She told me (that)…
+g 轉述問句用直述語序|"Where do you live?" → He asked me where I lived. 不說 where did I live。是非問句用 if：He asked if I was ready.
+g explain 和 suggest 的陷阱|explain it to me，不說 explain me it。suggest 接 V-ing 或 that 子句，不說 suggest me to go。
+d A|Did you talk to Kate? What did she say?||你跟 Kate 談了嗎？她怎麼說？
+d B|She said she was sorry and that she'd fix it.||她說很抱歉，會處理好。
+d A|Did you ask when it would be ready?||你有問什麼時候會好嗎？
+d B|I did. She told me it would be done by Friday.||有，她跟我說星期五前會完成。
+q 哪一句正確？|She told me she was busy.|She said me she was busy.|She told she was busy.|She said to busy.|tell 接人，say 不直接接人。
+q 「他問我住哪裡」是？|He asked me where I lived.|He asked me where did I live.|He asked me where I do live.|He asked to me where lived I.|間接問句用直述語序。
+q 「我建議你早點去」是？|I suggest that you go early.|I suggest you to go early.|I suggest to you going early you.|I suggest you going to early.|suggest 後用 that 子句加原形動詞。
+# en39|4|求職與面試|談經歷、優勢和期待
+v apply|əˈplaɪ|申請、應徵|I'd like to {apply} for the job.|我想應徵這份工作。
+v resume|ˈrɛzəˌmeɪ|履歷|Please send us your {resume}.|請把履歷寄給我們。
+v strength|strɛŋkθ|優勢、長處|What is your greatest {strength}?|你最大的優勢是什麼？
+v responsible|rɪˈspɑnsəbəl|負責的|I was {responsible} for training new staff.|我負責訓練新員工。
+v achieve|əˈtʃiv|達成|We {achieved} our goal in six months.|我們六個月就達成目標。
+v salary|ˈsæləri|薪水|May I ask about the {salary} range?|請問薪資範圍是？
+v challenge|ˈtʃælɪndʒ|挑戰|I'm looking for a new {challenge}.|我在尋找新的挑戰。
+v hire|ˈhaɪɚ|僱用|They {hired} three engineers last month.|他們上個月僱了三名工程師。
+g 用 STAR 回答經驗題|Situation 情境、Task 任務、Action 行動、Result 結果。結果盡量用數字：cut costs by 15%。
+g 談缺點|說一個真實但不致命的缺點，再說你怎麼改善：I used to … so I started …
+g experience 可數不可數|工作經驗整體不可數：a lot of experience。一次次的經歷可數：interesting experiences。
+g 最後一定要問問題|What does success look like in this role?（這個職位怎樣算做得好）比只問薪水更能展現興趣。
+d A|Tell me about a problem you solved.||請說一個你解決過的問題。
+d B|Our deliveries were often late, so I redesigned the schedule.||我們常延遲交貨，所以我重新設計了排程。
+d A|And what was the result?||結果如何？
+d B|Late orders dropped by thirty percent in three months.||三個月內延遲的訂單減少了三成。
+q 「我負責預算」是？|I'm responsible for the budget.|I'm responsible the budget.|I'm responsible to the budget of.|I responsible for the budget.|be responsible for 加事物。
+q STAR 的 R 指什麼？|結果|原因|風險|角色|Result，最好能量化。
+q 「我有很多經驗」是？|I have a lot of experience.|I have many experience.|I have a lot of experiences job.|I am many experienced.|整體經驗不可數。
+# en40|4|感受與人際關係|表達情緒、安慰、化解衝突
+v upset|ʌpˈsɛt|難過、不高興的|Are you {upset} with me?|你在生我的氣嗎？
+v disappointed|ˌdɪsəˈpɔɪntɪd|失望的|I was {disappointed} with the result.|我對結果很失望。
+v jealous|ˈdʒɛləs|嫉妒的、吃醋的|Are you {jealous} of your brother?|你在嫉妒你弟弟嗎？
+v forgive|fɚˈɡɪv|原諒|Can you ever {forgive} me?|你能原諒我嗎？
+v misunderstand|ˌmɪsʌndɚˈstænd|誤會|I think you {misunderstood} me.|我想你誤會我了。
+v trust|trʌst|信任|It takes time to build {trust}.|建立信任需要時間。
+v support|səˈpɔrt|支持|My friends always {support} me.|朋友總是支持我。
+v let down|lɛt daʊn|使失望|I won't {let} you {down}.|我不會讓你失望。
+g -ed 和 -ing 形容詞|人的感受用 -ed：I'm bored。事物的性質用 -ing：The movie is boring。I'm boring 是說自己很無趣。
+g 用 I 開頭說感受|I felt hurt when you left early 比 You always leave early 不容易引起爭吵。
+g 安慰的說法|That must be hard（一定很難受）、I'm here for you（我陪你）、Do you want to talk about it?（想聊聊嗎）先別急著給建議。
+d A|You seem upset. Do you want to talk about it?||你看起來不開心，想聊聊嗎？
+d B|I felt hurt when you forgot my birthday.||你忘了我的生日，我很受傷。
+d A|You're right. I'm really sorry. I should have remembered.||你說得對，真的很抱歉，我應該記得的。
+d B|Thanks for saying that. Let's just have cake now.||謝謝你這麼說。現在去吃蛋糕吧。
+q 「這堂課很無聊」是？|This class is boring.|This class is bored.|This class bores.|This class is bore.|事物的性質用 -ing。
+q "I should have remembered." 表示？|我當時應該記得卻沒記得|我必須記得|我記得很清楚|我以後會記得|should have 加過去分詞表示後悔。
+q 朋友難過時，哪句最適合先說？|That must be hard.|You should have known.|It's not a big deal.|Calm down.|先同理，再談解決。
+# en41|5|簡報與提案|開場、轉場、解說圖表、收尾
+v overview|ˈoʊvɚˌvju|概覽|Let me start with a quick {overview}.|我先快速說明概況。
+v highlight|ˈhaɪˌlaɪt|強調；重點|I'd like to {highlight} two points.|我想強調兩點。
+v outline|ˈaʊtˌlaɪn|概述；大綱|This slide {outlines} our three-year plan.|這張投影片概述三年計畫。
+v milestone|ˈmaɪlˌstoʊn|里程碑|We hit our first {milestone} in June.|我們六月達成第一個里程碑。
+v implement|ˈɪmpləˌmɛnt|實施|We plan to {implement} it in March.|我們計畫三月實施。
+v stakeholder|ˈsteɪkˌhoʊldɚ|利害關係人|We interviewed twelve key {stakeholders}.|我們訪談了十二位關鍵利害關係人。
+v move on to|muv ɑn tu|接著進入|Let's {move on to} the budget.|我們接著談預算。
+v wrap up|ræp ʌp|收尾、結束|To {wrap up}, here are the next steps.|最後，這是接下來的步驟。
+g 路標語言|I'll cover three things（我會談三件事）、This brings me to…（這帶到……）、As I mentioned earlier（如前所述），讓聽眾知道講到哪裡。
+g 解說圖表|As you can see, … / This chart shows … / Sales peaked in May and then levelled off（五月達到高峰後持平）。先說結論，再指數據。
+g 回答不出來時|That's a great question. I don't have the figure with me, but I'll follow up by email。承認不知道，並說明何時補上。
+d A|Before we move on, are there any questions so far?||繼續之前，目前有問題嗎？
+d B|Yes. Is a March launch really feasible?||有。三月上線真的可行嗎？
+d A|It's tight, but yes, provided we hire by January.||很趕，但可行，前提是一月前補到人。
+d B|Could you walk us through the staffing plan?||可以帶我們看人力計畫嗎？
+q "Sales levelled off." 描述的趨勢是？|趨於平穩|急速下滑|創新高|大幅波動|level off 是變平。
+q "walk us through" 是什麼意思？|一步步說明|帶我們散步|穿過房間|跳過不談|逐步解說。
+q "provided we hire by January" 的 provided 是？|前提是|提供|已經給了|預測|等於 as long as，語氣較正式。
+# en42|5|理財與經濟|談預算、投資觀念和經濟新聞
+v afford|əˈfɔrd|負擔得起|We can't {afford} a new car.|我們買不起新車。
+v budget|ˈbʌdʒɪt|預算|I'm trying to stick to my {budget}.|我努力不超出預算。
+v debt|dɛt|債務|It took years to pay off the {debt}.|花了好幾年才還清債務。
+v interest|ˈɪntrɪst|利息；興趣|The loan charges five percent {interest}.|這筆貸款利率是百分之五。
+v inflation|ɪnˈfleɪʃən|通貨膨脹|{Inflation} has pushed up food prices.|通膨推高了食品價格。
+v mortgage|ˈmɔrɡɪdʒ|房貸|We pay the {mortgage} every month.|我們每個月付房貸。
+v invest|ɪnˈvɛst|投資|She {invests} part of her income.|她把部分收入拿來投資。
+v in the long run|ɪn ðə lɔŋ rʌn|長遠來看|It saves money {in the long run}.|長遠來看能省錢。
+g afford 的用法|通常和 can、could 連用，接名詞或 to V：can't afford to wait 也能表示「等不起」。
+g economic 和 economical|economic 是經濟方面的（economic growth）；economical 是節省的（an economical car）。
+g debt 的 b 不發音|讀 /dɛt/。類似的還有 doubt、subtle、receipt 的 p。
+g 描述變化的副詞|slightly（稍微）、steadily（穩定地）、sharply（急遽地）、significantly（顯著地），數據敘述少了它們會很平。
+d A|Prices have risen sharply. How do you manage?||物價漲很兇，你怎麼應付？
+d B|I track every expense and cook at home.||我記錄每筆花費，在家煮飯。
+d A|Isn't good cookware expensive, though?||不過好的鍋具不是很貴嗎？
+d B|At first, but it pays off in the long run.||一開始是，但長遠來看值得。
+q 「省油的車」是？|an economical car|an economic car|an economy's car|an economist car|economical 是節省的。
+q debt 裡哪個字母不發音？|b|d|t|e|讀 /dɛt/。
+q "It pays off." 是什麼意思？|有回報、值得|付清停車費|關掉付款|發薪水|也可用於努力得到回報。
+# en43|5|推測過去與現在|用 must have、might have、can't have
+v proof|pruf|證明、證據|Do you have any {proof} of that?|你有任何證明嗎？
+v suspect|səˈspɛkt|懷疑、覺得很可能|I {suspect} he already knows.|我懷疑他早就知道了。
+v apparently|əˈpærəntli|據說、看來|{Apparently}, the shop has closed down.|聽說那家店倒了。
+v likely|ˈlaɪkli|可能的|It's {likely} to snow tonight.|今晚很可能下雪。
+v obvious|ˈɑbviəs|明顯的|The answer seems {obvious} now.|答案現在看來很明顯。
+v conclude|kənˈklud|下結論|They {concluded} that it was an accident.|他們的結論是意外。
+v doubt|daʊt|懷疑|I {doubt} he'll come today.|我覺得他今天不會來。
+v turn out|tɝn aʊt|結果是|It {turned out} to be true.|結果是真的。
+g 把握程度|must have p.p.（一定是）> may / might / could have p.p.（可能）> can't have p.p.（不可能）。
+g must have 不是「必須」|You must have left it at home 是「你一定忘在家裡了」。「當時必須」要用 had to。
+g doubt 和 suspect|I doubt he did it 是「我不認為是他做的」。I suspect he did it 是「我懷疑就是他做的」。中文都說懷疑，方向相反。
+d A|The lights are off. They must have gone out.||燈關著，他們一定出門了。
+d B|They can't have. Their car is still here.||不可能，車還在。
+d A|Then they might have gone to bed early.||那可能是早睡了。
+d B|Look, a note! Turns out they took the train.||你看，有字條！原來他們搭火車。
+q "You must have been tired." 是什麼意思？|你當時一定很累|你必須很累|你不得不休息|你累了嗎|對過去的肯定推測。
+q "I doubt he stole it." 表示說話者認為？|他應該沒偷|他很可能偷了|他偷了兩次|他被偷了|doubt 是不太相信。
+q 「他不可能看到我」（過去）是？|He can't have seen me.|He mustn't have saw me.|He can't saw me.|He doesn't must see me.|對過去的否定推測。
+# en44|5|健康、心理與生活平衡|談壓力、習慣和界線
+v burnout|ˈbɝnˌaʊt|過勞倦怠|Constant overtime often leads to {burnout}.|長期加班常導致過勞倦怠。
+v overwhelmed|ˌoʊvɚˈwɛlmd|不堪負荷的|I feel {overwhelmed} by all these emails.|這些信件讓我喘不過氣。
+v boundary|ˈbaʊndri|界線|It's healthy to set clear {boundaries}.|設定清楚的界線是健康的。
+v fatigue|fəˈtiɡ|疲勞|Poor sleep causes constant {fatigue}.|睡不好會造成持續疲勞。
+v recover|rɪˈkʌvɚ|康復、恢復|It took her weeks to {recover}.|她花了好幾週才康復。
+v moderate|ˈmɑdərɪt|適度的|Doctors recommend {moderate} exercise.|醫生建議適度運動。
+v cope with|koʊp wɪð|應付、處理|How do you {cope with} stress?|你如何應對壓力？
+v cut down on|kʌt daʊn ɑn|減少|I'm trying to {cut down on} sugar.|我在努力少吃糖。
+g cut down on 和 cut out|cut down on 是減量，cut out 是完全戒掉：I cut out soda completely.
+g 婉拒而不解釋太多|I'd love to help, but I don't have the capacity right now（我很想幫，但目前沒有餘力）。明確又保留關係。
+g lead to 和 result from|壓力 leads to 失眠（原因在前）；失眠 results from 壓力（結果在前）。
+d A|You've been working late all month. Are you okay?||你整個月都加班，還好嗎？
+d B|Honestly, I'm overwhelmed. I can't switch off.||老實說我喘不過氣，沒辦法放鬆。
+d A|Maybe cut down on evening emails?||也許晚上少收信？
+d B|You're right. I need to set some boundaries.||你說得對，我該設些界線。
+q "cut down on coffee" 是？|少喝咖啡|完全不喝咖啡|把咖啡倒掉|咖啡降價|減量用 cut down on。
+q 「失眠是壓力造成的」是？|Insomnia results from stress.|Insomnia leads to stress from.|Insomnia results in by stress.|Stress results from insomnia.|result from 後面接原因。
+q "I can't switch off." 在談工作時是？|無法放鬆、停止想工作|關不掉電燈|不能換工作|不能請假|像機器一樣關不掉。
+# en45|6|倒裝與強調句|用句型製造重點
+v seldom|ˈsɛldəm|很少|{Seldom} have I felt so proud.|我很少感到如此驕傲。
+v hardly|ˈhɑrdli|幾乎不|I could {hardly} believe my eyes.|我幾乎不敢相信自己的眼睛。
+v not until|nɑt ənˈtɪl|直到……才|{Not until} midnight did the rain stop.|直到午夜雨才停。
+v no sooner|noʊ ˈsunɚ|一……就|{No sooner} had I sat down than the phone rang.|我一坐下電話就響了。
+v under no circumstances|ˈʌndɚ noʊ ˈsɝkəmˌstænsɪz|無論如何都不|{Under no circumstances} should you open this door.|無論如何都不可以打開這扇門。
+v only then|ˈoʊnli ðɛn|直到那時才|{Only then} did she understand.|直到那時她才明白。
+v precisely|prɪˈsaɪsli|正是、精確地|That is {precisely} what I meant.|那正是我的意思。
+v indeed|ɪnˈdid|的確|It is {indeed} a rare opportunity.|這的確是難得的機會。
+g 否定詞放句首要倒裝|Never have I seen… / Rarely does he… 助動詞移到主詞前。語氣正式或戲劇化，日常對話少用。
+g 分裂句|It was Amy who called（打來的是 Amy）、What I need is sleep（我需要的是睡眠），把焦點放在一個成分上。
+g do 的強調|I do like it（我真的喜歡）、She did call（她確實打了），do 要重讀。
+g no sooner … than|搭配 than；hardly、scarcely 則搭配 when：Hardly had I sat down when the phone rang.
+d 演說|Never before have we faced a challenge like this.||我們從未面對過這樣的挑戰。
+d 演說|What we need now is not more words, but action.||我們現在需要的不是更多話語，而是行動。
+d 演說|Only by working together can we succeed.||唯有同心協力，我們才能成功。
+d 演說|And succeed we will.||而我們必將成功。
+q "Never ＿ such a view." 填？|have I seen|I have seen|I saw have|did I have saw|否定詞在句首，助動詞提前。
+q "And succeed we will." 是什麼效果？|把動詞提前來強調|文法錯誤|疑問句|被動語態|等於 And we will succeed，語氣更有力。
+q No sooner 搭配哪個詞？|than|when|then|that|no sooner … than。
+# en46|6|文學與意象|讀懂比喻、氣氛和言外之意
+v linger|ˈlɪŋɡɚ|徘徊、留連|The smell of rain {lingered} in the air.|雨的氣味在空氣中久久不散。
+v fleeting|ˈflitɪŋ|短暫的|She caught a {fleeting} glimpse of him.|她匆匆瞥見了他一眼。
+v whisper|ˈwɪspɚ|低語|The wind {whispered} through the pines.|風在松林間低語。
+v solitude|ˈsɑləˌtud|獨處|He found comfort in {solitude}.|他在獨處中得到慰藉。
+v melancholy|ˈmɛlənˌkɑli|憂鬱、惆悵|A quiet {melancholy} filled the room.|靜靜的惆悵充滿整個房間。
+v vivid|ˈvɪvɪd|鮮明的|I still have {vivid} memories of that day.|那天的記憶依然鮮明。
+v evoke|ɪˈvoʊk|喚起|The song {evokes} memories of home.|這首歌喚起對家的回憶。
+v bittersweet|ˈbɪtɚˌswit|苦樂參半的|It was a {bittersweet} farewell.|那是一場苦樂參半的道別。
+g 三種常見修辭|simile 明喻（用 like、as）、metaphor 暗喻（直接說 A 是 B）、personification 擬人（The wind whispered）。
+g imply 和 infer|作者或說話者 imply（暗示），讀者或聽者 infer（推斷）。方向相反。
+g solitude 和 loneliness|solitude 是選擇獨處，中性或正面；loneliness 是感到寂寞，負面。選字就決定了氣氛。
+g show, don't tell|不寫 She was nervous，而寫 She folded the letter for the fifth time，讓讀者自己感受。
+d 小說|The house had been holding its breath since autumn.||那棟房子從秋天起就屏住了呼吸。
+d 小說|She set two cups on the table, then put one back.||她在桌上擺了兩個杯子，又收回一個。
+d 小說|Outside, the snow went on erasing the road.||屋外，雪繼續抹去那條路。
+q 「擺兩個杯子又收回一個」暗示什麼？|少了一個人，她還不習慣|杯子髒了|她口渴|客人要來|用動作而不直說失落。
+q "The house had been holding its breath" 是？|擬人|明喻|反諷|押韻|房子像人一樣屏息。
+q 讀者從文字中推斷，用哪個動詞？|infer|imply|evoke|linger|imply 是作者暗示。
+# en47|6|俚語、網路用語與語氣|聽懂年輕人和社群貼文
+v no offense|noʊ əˈfɛns|無意冒犯|{No offense}, but that hat is awful.|無意冒犯，但那頂帽子很醜。
+v fair enough|fɛr ɪˈnʌf|有道理、好吧|{Fair enough}. Let's do it your way.|有道理，就照你的方式做。
+v legit|ləˈdʒɪt|真的、正當的|Is this website {legit}?|這個網站是正派的嗎？
+v cringe|krɪndʒ|令人尷尬；尷尬得皺眉|My old posts make me {cringe}.|我以前的貼文讓我尷尬到不行。
+v ghost|ɡoʊst|搞失聯；鬼|He {ghosted} me after two dates.|約會兩次後他就搞失聯。
+v low-key|ˌloʊ ˈki|低調的；有點|I'm {low-key} excited about it.|我其實有點期待。
+v vibe|vaɪb|氛圍、感覺|This café has a great {vibe}.|這間咖啡廳氣氛很棒。
+v rip-off|ˈrɪp ɔf|敲竹槓、坑人|Twenty dollars for toast? What a {rip-off}!|吐司要二十美元？根本坑人！
+g 常見縮寫|IMO（依我看）、TBH（老實說）、FYI（供你參考）、IDK（不知道）、ICYMI（怕你錯過）。FYI 可用於工作信，其他限於非正式場合。
+g 句號的語氣|在訊息裡回 Okay. 加句號，年輕人常覺得冷淡或不高興。Okay! 或 Sounds good 較友善。
+g 俚語會過期|先求聽懂，不確定時用中性說法最安全。十年前的流行語現在說會顯得老派。
+d A|Is that ticket site legit?||那個售票網站正派嗎？
+d B|TBH, it looks kind of sketchy.||老實說，看起來有點可疑。
+d A|Yeah, and the fees are a total rip-off.||對，而且手續費根本坑人。
+d B|Fair enough. Let's buy them at the door.||有道理，我們現場買吧。
+q "He ghosted me." 是什麼意思？|他突然不聯絡了|他嚇我|他扮鬼|他跟蹤我|無預警中斷聯絡。
+q 正式工作信中可以用哪個縮寫？|FYI|IDK|TBH|LOL|FYI 在職場很常見。
+q "Fair enough." 表示？|接受對方說的有道理|要求公平|數量足夠|票價合理|認同或讓步。
+# en48|6|合約、規定與法律用語|看懂條款裡的關鍵字
+v shall|ʃæl|應（合約義務）|The tenant {shall} pay rent monthly.|承租人應按月支付租金。
+v party|ˈpɑrti|（合約）當事人；派對|Either {party} may end this agreement.|任一方得終止本協議。
+v liable|ˈlaɪəbəl|負法律責任的|The company is not {liable} for lost items.|公司對遺失物品不負責任。
+v terminate|ˈtɝməˌneɪt|終止|We may {terminate} your account without notice.|我們得不經通知終止您的帳戶。
+v breach|britʃ|違反|This is a clear {breach} of contract.|這明顯違反合約。
+v confidential|ˌkɑnfəˈdɛnʃəl|機密的|Please keep this information {confidential}.|請對此資訊保密。
+v hereby|ˌhɪrˈbaɪ|特此|I {hereby} confirm the information is correct.|本人特此確認資料正確。
+v notwithstanding|ˌnɑtwɪθˈstændɪŋ|儘管|{Notwithstanding} the delay, the fee remains payable.|儘管延誤，費用仍應支付。
+g shall、may、must|合約中 shall 和 must 是義務，may 是權利或許可，may not 是禁止。簽名前先圈出這些字。
+g 找出關鍵條款|automatic renewal（自動續約）、termination（終止）、liability（責任）、governing law（準據法），以及 notice period（通知期）。
+g subject to|「以……為條件、受……限制」：Prices are subject to change（價格可能變動）。
+g 學語言，不是法律意見|這個單元教的是讀懂英文。實際要簽重要合約時，請找律師確認。
+d 條款|This agreement shall renew automatically each year.||本協議每年自動續約。
+d 條款|Either party may terminate it with thirty days' written notice.||任一方得以三十日前書面通知終止。
+d 條款|Fees already paid are not refundable.||已付費用不予退還。
+q 條款中，想終止協議要怎麼做？|三十天前書面通知|打電話即可|等一年自動結束|支付雙倍費用|thirty days' written notice。
+q 合約裡的 "may not" 通常表示？|不得|也許不會|可以不|還沒有|在條款中是禁止。
+q "Prices are subject to change." 是什麼意思？|價格可能變動|價格已改|禁止改價|價格決定主題|subject to 表示受其影響。

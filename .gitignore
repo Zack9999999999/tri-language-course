@@ -1,0 +1,7 @@
+# one-off helpers and working notes
+tools/lookup[0-9].mjs
+tools/mk4.mjs
+tools/patch*.mjs
+tools/size.mjs
+tools/*.txt
+.claude/settings.local.json

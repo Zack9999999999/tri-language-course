@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>英日台語課</title>
+<meta name="claude:search" content="A language course in Traditional Chinese for learning English, Japanese and Taiwanese (Tâi-gí) from beginner to advanced: 144 units with vocabulary, grammar notes, dialogues, recorded Taiwanese audio, quizzes, a placement test, level exams and spaced-repetition review. Big speech bubbles on a full blue, red or yellow field switch the language. Similar to Duolingo or a flashcard app.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#161616,#f3f1ec);--dim:light-dark(#585858,#b5b2ab);--line:light-dark(#dcdcdc,#383838);--soft:light-dark(#f3f3f3,#212121);--ok:light-dark(#0a6b3d,#6fd6a0);--no:light-dark(#b3201a,#ff9a8f);--en:#1b3fc4;--ja:#d5331d;--tw:#f7b500}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body[data-l=en]{--c:var(--en);--on:#fff;--ct:light-dark(#1b3fc4,#9db2ff)}
+body[data-l=ja]{--c:var(--ja);--on:#fff;--ct:light-dark(#b92a17,#ff9c8b)}
+body[data-l=tw]{--c:var(--tw);--on:#161616;--ct:light-dark(#7a5600,#f7b500)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Huninn,"Noto Sans TC","PingFang TC","Microsoft JhengHei","MingLiU-ExtB","PMingLiU-ExtB",sans-serif;overflow-x:clip}
+[lang=ja]{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Yu Gothic",Meiryo,sans-serif;font-weight:500}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:400;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(26px,4vw,36px)}h3{font-size:20px;line-height:1.35}
+button,input,select{font:inherit;color:inherit}
+button,.btn{min-height:48px;padding:8px 20px;border:2px solid currentColor;border-radius:999px;background:none;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;color:inherit}
+button:hover{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--ct);outline-offset:3px}
+.fill{background:var(--c);color:var(--on);border-color:var(--c)}
+button:disabled{opacity:.45;cursor:default;text-decoration:none}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.dim{color:var(--dim)}small{font-size:14px;line-height:1.5}
+/* hero */
+.hero{background:var(--c);color:var(--on)}
+.hero :focus-visible{outline-color:var(--on)}
+.hero .in{display:grid;gap:clamp(20px,3vw,40px)}
+.hero h1{font-size:clamp(30px,4.4vw,46px)}
+.talk{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);grid-template-rows:1fr 1fr;gap:16px clamp(14px,2.5vw,32px);min-height:clamp(250px,34vw,380px);padding-bottom:26px}
+.talk button{position:relative;border:0;border-radius:34px;font-size:clamp(22px,3.6vw,42px);line-height:1.1;flex-direction:column;padding:16px;gap:6px}
+.talk button::after{content:"";position:absolute;bottom:-20px;inset-inline-end:34px;border:solid transparent;border-width:0 0 24px 30px;border-inline-start-color:var(--b);border-bottom-width:0;border-top:24px solid var(--b);border-inline-start:30px solid transparent;background:none}
+.talk button[aria-pressed=true]{grid-row:1/3;font-size:clamp(46px,11vw,142px);--b:#fff;background:#fff;color:#161616}
+.talk button[aria-pressed=true]::after{inset-inline:44px auto;border-inline:0 solid transparent;border-inline-end:38px solid transparent;border-top-width:26px;bottom:-24px}
+.talk button[aria-pressed=false]{background:var(--b);color:var(--f);box-shadow:0 0 0 3px var(--on)}
+.talk button[aria-pressed=false]::after{display:none}
+.talk span{font-size:16px;line-height:1.3}
+.acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero .fill{background:var(--on);color:var(--c);border-color:var(--on)}
+body[data-l=tw] .hero .fill{color:#fff}
+.dots{display:grid;grid-template-columns:repeat(24,1fr);gap:4px}
+.dots i{height:12px;border-radius:9px;background:color-mix(in srgb,var(--on) 28%,transparent)}.dots i.on{background:var(--on)}
+/* levels */
+.lv{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 32px;padding-block:28px;border-top:2px solid var(--ink)}
+.lv h2 b{display:block;font-weight:400;font-size:64px;line-height:1;color:var(--ct)}
+.us{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px}
+.us a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:14px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;align-items:baseline}
+.us a:hover b{text-decoration:underline;text-underline-offset:4px}.us b{font-weight:400;font-size:20px}.us small{grid-column:1;color:var(--dim)}
+.us em{font-style:normal;font-size:15px;color:var(--ct)}
+.lh{display:flex;flex-direction:column;align-items:flex-start;gap:10px}.lh small{color:var(--dim)}
+/* unit */
+.top{background:var(--c);color:var(--on)}.top h1{font-size:clamp(32px,5vw,52px);margin:14px 0 8px}.top a,.top button{color:inherit}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));gap:0 40px;margin-top:16px}
+.wd{align-content:start;padding:18px 0;border-top:1px solid var(--line);display:grid;gap:4px}
+.wd .t{font-size:28px;line-height:1.3}.wd .r{color:var(--ct)}.wd .x{margin-top:6px}
+.wd .row{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.say{min-height:44px;padding:4px 14px;font-size:15px;flex:none;border-width:1px}
+.x b,.p b{font-weight:400;color:var(--ct);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 40px;margin-top:20px}.notes p{margin-top:8px}
+.alt{background:var(--soft)}
+.dlg{display:grid;gap:14px;margin-top:20px;max-width:760px}
+.dlg div{padding:14px 20px;border-radius:24px;background:var(--bg);max-width:88%;justify-self:start}
+.dlg div.b{justify-self:end;background:var(--c);color:var(--on)}.dlg .o{font-size:19px;line-height:1.5}
+.dlg div.b .dim{color:inherit}
+/* quiz */
+.quiz{max-width:720px;margin:auto;display:grid;gap:20px}
+.bar{height:12px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--c)}
+.p{font-size:clamp(24px,4.4vw,34px);line-height:1.45;overflow-wrap:anywhere}
+.op{display:grid;gap:10px}.op button{justify-content:flex-start;text-align:start;border-radius:18px;padding:12px 18px;border-color:var(--line);font-size:18px}
+.op button.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}.op button.no{border-color:var(--no);background:color-mix(in srgb,var(--no) 14%,transparent)}
+.op button:disabled{opacity:1}
+.tok{display:flex;flex-wrap:wrap;gap:8px;min-height:56px;padding:4px 0}.tok button{border-radius:14px;padding:6px 14px}
+.slot{border-bottom:2px solid var(--ink)}
+.fb{padding:18px 20px;border-radius:20px;background:var(--soft);display:grid;gap:6px}.fb strong{font-weight:400;font-size:22px}.fb.ok strong{color:var(--ok)}.fb.no strong{color:var(--no)}
+input,select{min-height:48px;padding:8px 16px;border:2px solid var(--ink);border-radius:14px;background:var(--bg);font-size:18px;width:100%}
+/* tables */
+.scroll{overflow-x:auto;margin-top:16px}table{border-collapse:collapse;width:100%}td,th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:start;font-weight:400;vertical-align:top}th{color:var(--dim);font-size:15px}
+.kana{min-width:340px}.kana td{text-align:center;font-size:22px;line-height:1.3}.kana small{display:block;color:var(--dim)}
+.find{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;margin-top:16px;max-width:760px}
+.find a.hit{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1.5fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+footer a,.src a{color:inherit}
+@media(max-width:760px){.lv{grid-template-columns:1fr}.lv h2{display:flex;align-items:baseline;gap:12px}.lh{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 16px}.lv h2 b{font-size:48px}.us{grid-template-columns:1fr}.talk{grid-template-columns:1fr 1fr;grid-template-rows:auto auto}.talk button[aria-pressed=true]{grid-row:1;grid-column:1/3;min-height:170px;order:-1;margin-bottom:22px}.talk button{min-height:92px}.talk{padding-bottom:0}.dots{gap:2px}}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .3s}}
+</style>
+</head>
+<body data-l="tw">
+<main id="app"><section class="band hero"><div class="in"><h1>英日台語課</h1><p>課程載入中</p></div></section></main>
+<footer class="band"><div class="in dim"><small>
+<p id="save">進度會存在這個瀏覽器。</p>
+<p>台語詞目、音讀、錄音、例句與例句翻譯引自<a href="https://sutian.moe.edu.tw/">教育部《臺灣台語常用詞辭典》</a>，依<a href="https://creativecommons.org/licenses/by-nd/3.0/tw/">創用 CC 姓名標示-禁止改作 3.0 臺灣</a>授權使用；中文簡釋、對話、說明與測驗題為本課程自編。</p>
+<p>英文、日文內容與所有自編題目由 AI 撰寫，準備正式考試時請再對照教材。</p>
+</small></div></footer>
+<script src="data-en.js"></script>
+<script src="data-ja.js"></script>
+<script src="data-tw.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

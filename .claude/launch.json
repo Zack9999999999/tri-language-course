@@ -1,0 +1,13 @@
+{
+ "version": "0.0.1",
+ "configurations": [
+  {
+   "name": "course",
+   "runtimeExecutable": "node",
+   "runtimeArgs": [
+    "tools/serve.mjs"
+   ],
+   "port": 4173
+  }
+ ]
+}
