@@ -13,6 +13,10 @@ d A|這是啥物？|Tse sī siánn-mih?|這是什麼？
 d B|這是我的冊。|Tse sī guá ê tsheh.|這是我的書。
 d A|彼張椅仔是啥人的？|Hit tiunn í-á sī siánn-lâng ê?|那張椅子是誰的？
 d B|彼是阮阿公的。|He sī guán a-kong ê.|那是我爺爺的。
+d A|阿公的冊嘛囥佇遮？|A-kong ê tsheh mā khǹg tī tsia?|爺爺的書也放在這裡？
+d B|無，伊的冊囥佇遐。|Bô, i ê tsheh khǹg tī hia.|沒有，他的書放在那裡。
+d A|桌仔頂的物件是啥物？|Toh-á-tíng ê mi̍h-kiānn sī siánn-mih?|桌上的東西是什麼？
+d B|彼是我的手機仔。|He sī guá ê tshiú-ki-á.|那是我的手機。
 q 「這本冊」的「這」怎麼讀？|tsit|tse|tsia|tsiah|接量詞時讀 tsit。
 q 「遐」（hia）是什麼意思？|那裡|這裡|哪裡|裡面|遮是這裡，遐是那裡。
 q 「物件」對應華語的？|東西|事件|房屋物件|文件|物件（mi̍h-kiānn）泛指東西。
@@ -31,6 +35,10 @@ d A|你佮意啥物色水？|Lí kah-ì siánn-mih sik-tsuí?|你喜歡什麼顏
 d B|我上佮意藍色。|Guá siōng kah-ì nâ-sik.|我最喜歡藍色。
 d A|這領紅的好看無？|Tsit niá âng ê hó-khuànn--bô?|這件紅的好看嗎？
 d B|好看，毋過烏的較好穿。|Hó-khuànn, m̄-koh oo ê khah hó tshīng.|好看，不過黑的比較好穿。
+d A|烏的有較大領的無？|Oo--ê ū khah tuā niá--ê--bô?|黑的有大件一點的嗎？
+d B|有，毋過干焦賰一領。|Ū, m̄-koh kan-na tshun tsi̍t niá.|有，不過只剩一件。
+d A|按呢，彼領青的咧？|Án-ne, hit niá tshenn--ê--leh?|那麼，那件綠的呢？
+d B|青的真媠，你穿看覓。|Tshenn--ê tsin suí, lí tshīng khuànn-māi.|綠的很漂亮，你穿看看。
 q 「青菜」的「青」是什麼顏色？|綠色|藍色|黑色|白色|台語的青多指綠色。
 q 「茄仔色」是什麼顏色？|紫色|橘色|灰色|咖啡色|茄子的顏色。
 q 「色水」是什麼意思？|顏色|有顏色的水|水彩|化妝|色水（sik-tsuí）就是顏色。
@@ -49,6 +57,10 @@ d A|恁兜有飼狗無？|Lín tau ū tshī káu--bô?|你家有養狗嗎？
 d B|無，阮飼兩隻貓。|Bô, guán tshī nn̄g tsiah niau.|沒有，我們養兩隻貓。
 d A|有古錐無？|Ū kóo-tsui--bô?|可愛嗎？
 d B|足古錐的，一隻烏的，一隻白的。|Tsiok kóo-tsui--ê, tsi̍t tsiah oo ê, tsi̍t tsiah pe̍h ê.|很可愛，一隻黑的，一隻白的。
+d A|𪜶有愛食魚無？|In ū ài tsia̍h hî--bô?|牠們愛吃魚嗎？
+d B|真愛，逐工攏欲食。|Tsin ài, ta̍k-kang lóng beh tsia̍h.|很愛，每天都要吃。
+d A|阮阿公飼雞，閣有飼豬。|Guán a-kong tshī ke, koh ū tshī ti.|我爺爺養雞，還養豬。
+d B|我嘛想欲去看！|Guá mā siūnn-beh khì khuànn!|我也想去看！
 q 狗和貓的量詞是？|隻|个|粒|本|動物多用隻（tsiah）。
 q 「飼」在「飼貓」裡是什麼意思？|養|餵藥|買|抓|飼（tshī）是飼養。
 q 「鳥仔」的「仔」有什麼作用？|表示小巧或親切|表示複數|表示過去|表示否定|仔是常見的名詞後綴。
@@ -67,6 +79,10 @@ d A|囡仔咧哭，你去看覓。|Gín-á teh khàu, lí khì khuànn-māi.|小
 d B|伊講欲提彼本冊。|I kóng beh the̍h hit pún tsheh.|他說要拿那本書。
 d A|你提予伊，伊就會笑。|Lí the̍h hōo--i, i tō ē tshiò.|你拿給他，他就會笑。
 d B|有影，這馬咧笑矣。|Ū-iánn, tsit-má teh tshiò--ah.|真的，現在在笑了。
+d A|伊咧聽啥物？|I teh thiann siánn-mih?|他在聽什麼？
+d B|伊咧聽阿媽講話。|I teh thiann a-má kóng-uē.|他在聽奶奶說話。
+d A|伊哪會徛起來矣？|I ná ē khiā--khí-lâi--ah?|他怎麼站起來了？
+d B|伊欲走來遮揣你！|I beh tsáu lâi tsia tshuē--lí!|他要跑來這裡找你！
 q 「緊走！」是什麼意思？|快跑！|慢慢走！|不要走！|走開一點！|緊是快，走是跑。
 q 「伊咧聽歌」表示？|他正在聽歌|他聽過歌|他想聽歌|他不聽歌|咧表示正在進行。
 q 「徛」的意思是？|站|坐|騎|寄|徛（khiā）是站立，也可以指居住。
@@ -85,6 +101,10 @@ d A|頭家娘，西瓜有甜無？|Thâu-ke-niû, si-kue ū tinn--bô?|老闆娘
 d B|真甜！你食看覓。|Tsin tinn! Lí tsia̍h khuànn-māi.|很甜！你吃吃看。
 d A|按呢我買一粒，閣兩斤柑仔。|Án-ne guá bé tsi̍t lia̍p, koh nn̄g kin kam-á.|那我買一顆，再兩斤橘子。
 d B|好，攏總三百箍。|Hó, lóng-tsóng sann-pah khoo.|好，總共三百塊。
+d A|檨仔按怎賣？|Suāinn-á án-tsuánn bē?|芒果怎麼賣？
+d B|一斤六十箍，這馬上好食。|Tsi̍t kin la̍k-tsa̍p khoo, tsit-má siōng hó-tsia̍h.|一斤六十塊，現在最好吃。
+d A|好，我買三斤。有袋仔無？|Hó, guá bé sann kin. Ū tē-á--bô?|好，我買三斤。有袋子嗎？
+d B|有，閣送你兩條弓蕉。|Ū, koh sàng lí nn̄g tiâu king-tsio.|有，再送你兩根香蕉。
 q 為什麼開店常擺鳳梨？|發音像旺來|價錢便宜|可以驅蟲|顏色像紅包|王梨 ông-lâi 和旺來音近。
 q 「檨仔」是哪種水果？|芒果|芭樂|橘子|蓮霧|檨仔（suāinn-á）是芒果。
 q 「攏總」是什麼意思？|總共|都不要|統一|大概|攏總（lóng-tsóng）是合計。
@@ -103,6 +123,10 @@ d A|頭家，一碗滷肉飯，一碗貢丸湯。|Thâu-ke, tsi̍t uánn lóo-ba
 d B|好，佇遮食抑是包轉去？|Hó, tī tsia tsia̍h ia̍h-sī pau tńg--khì?|好，內用還是外帶？
 d A|佇遮食。閣欲一碗豆花。|Tī tsia tsia̍h. Koh beh tsi̍t uánn tāu-hue.|內用。還要一碗豆花。
 d B|好，請坐，小等一下。|Hó, tshiánn-tsē, sió-tán--tsi̍t-ē.|好，請坐，稍等一下。
+d A|蚵仔煎愛等偌久？|Ô-á-tsian ài tán guā-kú?|蚵仔煎要等多久？
+d B|十分鐘。臭豆腐較緊。|Tsa̍p hun-tsing. Tshàu-tāu-hū khah kín.|十分鐘。臭豆腐比較快。
+d A|按呢先來一份臭豆腐。|Án-ne sing lâi tsi̍t hūn tshàu-tāu-hū.|那先來一份臭豆腐。
+d B|好，愛薟無？|Hó, ài hiam--bô?|好，要辣嗎？
 q 「包轉去」是什麼意思？|外帶|退貨|包起來送人|轉過去|轉去是回去，包起來帶回家。
 q 「小等一下」是什麼意思？|稍等一下|等一會兒再來|不用等|小份的|小（sió）表示稍微。
 q 端午節一定會吃哪一樣？|肉粽|豆花|貢丸|碗粿|辭典例句：五日節家家戶戶攏食肉粽。
@@ -121,6 +145,10 @@ d A|外口真寒，你愛穿較燒咧。|Guā-kháu tsin kuânn, lí ài tshīng
 d B|我有穿兩領衫，閣有掛手橐仔。|Guá ū tshīng nn̄g niá sann, koh ū kuà tshiú-lok-á.|我穿了兩件衣服，還戴了手套。
 d A|襪仔咧？|Bue̍h-á--leh?|襪子呢？
 d B|啊，我袂記得穿！|Ah, guá bē-kì-tit tshīng!|啊，我忘了穿！
+d A|緊去穿，閣愛戴帽仔。|Kín khì tshīng, koh ài tì bō-á.|快去穿，還要戴帽子。
+d B|我揣無帽仔。|Guá tshuē-bô bō-á.|我找不到帽子。
+d A|佇椅仔頂，你看無？|Tī í-á-tíng, lí khuànn-bô?|在椅子上，你沒看到？
+d B|有矣，有矣！按呢會使出門矣。|Ū--ah, ū--ah! Án-ne ē-sái tshut-mn̂g--ah.|有了有了！這樣可以出門了。
 q 一件衣服的量詞是？|領|雙|頂|張|衫、褲用領（niá）。
 q 「掛目鏡」是什麼意思？|戴眼鏡|掛窗簾|看鏡子|買眼鏡|眼鏡搭配動詞掛。
 q 「穿較燒咧」是要你？|穿暖一點|穿時髦一點|把衣服燒掉|少穿一點|燒（sio）在這裡是溫暖。
@@ -139,6 +167,10 @@ d A|你逐工幾點起床？|Lí ta̍k-kang kuí tiám khí-tshn̂g?|你每天�
 d B|六點半。洗喙、洗面了後食早頓。|La̍k tiám puànn. Sé-tshuì, sé-bīn liáu-āu tsia̍h tsá-tǹg.|六點半。刷牙、洗臉之後吃早餐。
 d A|中晝有歇睏無？|Tiong-tàu ū hioh-khùn--bô?|中午有休息嗎？
 d B|有，睏半點鐘。|Ū, khùn puànn tiám-tsing.|有，睡半小時。
+d A|你幾點下班？|Lí kuí tiám hā-pan?|你幾點下班？
+d B|六點。轉去了後煮暗頓。|La̍k tiám. Tńg--khì liáu-āu tsú àm-tǹg.|六點。回家之後煮晚餐。
+d A|暗時咧？|Àm-sî--leh?|晚上呢？
+d B|看電視，十一點睏。|Khuànn tiān-sī, tsa̍p-it tiám khùn.|看電視，十一點睡。
 q 「洗喙」是做什麼？|刷牙|洗臉|漱口水|洗碗|喙（tshuì）是嘴巴，洗喙是刷牙。
 q 「半點鐘」是多久？|半小時|半夜|一點半|半分鐘|點鐘是小時。
 q 「暗頓」是哪一餐？|晚餐|宵夜|早餐|午餐|暗是晚上，頓是餐。
@@ -157,6 +189,10 @@ d A|你欲去佗位？|Lí beh khì tó-uī?|你要去哪裡？
 d B|我先去銀行，才去菜市仔買菜。|Guá sing khì gîn-hâng, tsiah khì tshài-tshī-á bé tshài.|我先去銀行，再去菜市場買菜。
 d A|暗時咱做伙去踅夜市，好無？|Àm-sî lán tsò-hué khì se̍h iā-tshī, hó--bô?|晚上我們一起去逛夜市，好嗎？
 d B|好啊，佇廟口等。|Hó--ah, tī biō-kháu tán.|好啊，在廟口等。
+d A|你敢知影郵局佇佗位？|Lí kám tsai-iánn iû-kio̍k tī tó-uī?|你知道郵局在哪裡嗎？
+d B|佇學校對面，行過去就到。|Tī ha̍k-hāu tuì-bīn, kiânn--kuè-khì tō kàu.|在學校對面，走過去就到。
+d A|多謝，我欲去寄批。|To-siā, guá beh khì kià-phue.|謝謝，我要去寄信。
+d B|緊去，郵局五點就關門矣。|Kín khì, iû-kio̍k gōo tiám tō kuainn-mn̂g--ah.|快去，郵局五點就關門了。
 q 「踅夜市」的「踅」是什麼意思？|逛|買|吃|擺攤|踅（se̍h）有繞、逛的意思。
 q 「病院」對應華語的？|醫院|病房|診所|藥局|台語病院就是醫院。
 q 想寄信該去哪裡？|郵局|銀行|廟|公園|郵局 iû-kio̍k 辦理郵務。
@@ -175,6 +211,10 @@ d A|你按怎去臺北？|Lí án-tsuánn khì Tâi-pak?|你怎麼去台北？
 d B|駛車驚窒車，我欲坐火車。|Sái-tshia kiann that-tshia, guá beh tsē hué-tshia.|開車怕塞車，我要搭火車。
 d A|到位了後，閣坐捷運？|Kàu-uī liáu-āu, koh tsē tsia̍t-ūn?|到了之後，再搭捷運？
 d B|著，按呢上緊。|Tio̍h, án-ne siōng kín.|對，這樣最快。
+d A|火車票買矣未？|Hué-tshia-phiò bé--ah--buē?|火車票買了沒？
+d B|買矣，明仔載早起八點的。|Bé--ah, bîn-á-tsài tsá-khí peh tiám--ê.|買了，明天早上八點的。
+d A|我騎跤踏車𤆬你去車頭。|Guá khiâ kha-ta̍h-tshia tshuā lí khì tshia-thâu.|我騎腳踏車帶你去車站。
+d B|毋免啦，我行路就好。|M̄-bián--lah, guá kiânn-lōo tō hó.|不用啦，我走路就好。
 q 腳踏車的動詞用哪個？|騎|駛|坐|行|跨坐的車用騎（khiâ）。
 q 「窒車」是什麼意思？|塞車|停車|修車|撞車|窒（that）是堵塞。
 q 台語的「飛行機」是什麼？|飛機|直升機|機車|機場|和日語用詞相同。
@@ -193,6 +233,10 @@ d A|你佇灶跤無閒啥物？|Lí tī tsàu-kha bô-îng siánn-mih?|你在廚
 d B|我咧炒菜，你共我提鹽。|Guá teh tshá-tshài, lí kā guá the̍h iâm.|我在炒菜，你幫我拿鹽。
 d A|豆油欲無？|Tāu-iû beh--bô?|要醬油嗎？
 d B|毋免，去提碗箸，欲食飯矣。|M̄-bián, khì the̍h uánn-tī, beh tsia̍h-pn̄g--ah.|不用，去拿碗筷，要吃飯了。
+d A|湯煮好矣未？|Thng tsú hó--ah--buē?|湯煮好了沒？
+d B|猶未，閣等五分鐘。|Iáu-buē, koh tán gōo hun-tsing.|還沒，再等五分鐘。
+d A|我共你洗鼎。|Guá kā lí sé tiánn.|我幫你洗鍋子。
+d B|你真乖！等咧予你加食一塊肉。|Lí tsin kuai! Tán--leh hōo lí ke tsia̍h tsi̍t tè bah.|你真乖！等一下讓你多吃一塊肉。
 q 「灶跤」是哪裡？|廚房|廁所|灶神|地下室|灶跤（tsàu-kha）是廚房。
 q 「箸」是什麼？|筷子|湯匙|盤子|刀子|箸 tī，古漢語也用這個字。
 q 「你共我提鹽」是什麼意思？|你幫我拿鹽|我幫你拿鹽|你和我都拿鹽|你不要拿鹽|共我是「替我、幫我」。
@@ -211,6 +255,10 @@ d A|過年恁有轉去圍爐無？|Kuè-nî lín ū tńg--khì uî-lôo--bô?|�
 d B|有，阿媽有炊甜粿。|Ū, a-má ū tshue tinn-kué.|有，奶奶有蒸年糕。
 d A|囡仔上歡喜提紅包。|Gín-á siōng huann-hí the̍h âng-pau.|小孩最高興拿紅包。
 d B|著啊！恭喜發財，平安健康！|Tio̍h--ah! Kiong-hí huat-tsâi, pîng-an kiān-khong!|對啊！恭喜發財，平安健康！
+d A|五日節恁有食粽無？|Gōo-ji̍t-tseh lín ū tsia̍h tsàng--bô?|端午節你們有吃粽子嗎？
+d B|有，阮阿母包的上好食。|Ū, guán a-bú pau--ê siōng hó-tsia̍h.|有，我媽包的最好吃。
+d A|中秋恁攏做啥物？|Tiong-tshiu lín lóng tsò siánn-mih?|中秋你們都做什麼？
+d B|規家伙仔做伙食月餅、看月娘。|Kui-ke-hué-á tsò-hué tsia̍h gue̍h-piánn, khuànn gue̍h-niû.|全家一起吃月餅、看月亮。
 q 「圍爐」是在做什麼？|除夕全家吃團圓飯|圍著爐子取暖|烤肉|拜灶神|除夕夜全家圍坐吃飯。
 q 「五日節」是哪個節日？|端午節|勞動節|中秋節|清明節|農曆五月初五。
 q 「甜粿」對應華語的？|年糕|湯圓|月餅|發糕|甜粿就是甜年糕。
@@ -229,6 +277,10 @@ d A|這碗湯有合你的喙無？|Tsit uánn thng ū ha̍h lí ê tshuì--bô?|
 d B|真芳，毋過有淡薄仔傷鹹。|Tsin phang, m̄-koh ū tām-po̍h-á siunn kiâm.|很香，不過有點太鹹。
 d A|會薟袂？|Ē hiam--bē?|會辣嗎？
 d B|袂薟，拄拄好。|Bē hiam, tú-tú-hó.|不會辣，剛剛好。
+d A|這盤菜是苦的。|Tsit puânn tshài sī khóo--ê.|這盤菜是苦的。
+d B|苦瓜本來就苦，對身體真好。|Khóo-kue pún-lâi tō khóo, tuì sin-thé tsin hó.|苦瓜本來就苦，對身體很好。
+d A|檨仔咧？有酸無？|Suāinn-á--leh? Ū sng--bô?|芒果呢？酸嗎？
+d B|袂酸，甜閣芳。|Bē sng, tinn koh phang.|不酸，又甜又香。
 q 「伊做人真鹹」是什麼意思？|他很小氣|他愛吃鹹|他很熱情|他很勤勞|鹹可以比喻吝嗇。
 q 湯很燙可以說？|真燒|真熱（jua̍h）|真寒|真薟|東西溫度高用燒。
 q 「淡薄仔」表示什麼？|一點點|非常|清淡無味|剛好|淡薄仔（tām-po̍h-á）是少許、有一點。
@@ -247,6 +299,10 @@ d A|你哪會攏無接電話？|Lí ná ē lóng bô tsiap tiān-uē?|你怎麼�
 d B|歹勢，手機仔無電矣。|Pháinn-sè, tshiú-ki-á bô-tiān--ah.|不好意思，手機沒電了。
 d A|緊去充電，阿母咧揣你。|Kín khì tshiong-tiān, a-bú teh tshuē--lí.|快去充電，媽媽在找你。
 d B|好，我隨敲予伊。|Hó, guá suî khà hōo--i.|好，我馬上打給他。
+d A|阿母講你昨昏翕的相真媠。|A-bú kóng lí tsa-hng hip ê siòng tsin suí.|媽媽說你昨天拍的照片很漂亮。
+d B|我用網路傳予伊矣。|Guá iōng bāng-lōo thuân hōo--i--ah.|我用網路傳給她了。
+d A|伊袂曉用電腦，你教伊。|I bē-hiáu iōng tiān-náu, lí kà--i.|她不會用電腦，你教她。
+d B|好，這禮拜我轉去教。|Hó, tsit lé-pài guá tńg--khì kà.|好，這星期我回去教。
 q 「翕相」是做什麼？|拍照|照鏡子|畫圖|看相算命|翕相 hip-siòng 是攝影。
 q 打電話的動詞用哪個字？|敲|拍|摃|按|敲電話 khà tiān-uē。
 q 「寄批」是什麼意思？|寄信|寄包裹|批發|批改|批（phue）是書信。
@@ -265,6 +321,10 @@ d A|救命喔！有人跋倒矣！|Kiù-miā--ooh! Ū lâng pua̍h-tó--ah!|救�
 d B|有著傷無？|Ū tio̍h-siong--bô?|有受傷嗎？
 d A|跤咧流血，袂當行。|Kha teh lâu-hueh, bē-tàng kiânn.|腳在流血，不能走。
 d B|莫振動，我敲電話叫救護車。|Mài tín-tāng, guá khà tiān-uē kiò kiù-hōo-tshia.|別動，我打電話叫救護車。
+d A|有一台車共伊挵著，就走矣。|Ū tsi̍t tâi tshia kā i lòng--tio̍h, tō tsáu--ah.|有一台車撞到他就跑了。
+d B|你有看著車號無？|Lí ū khuànn-tio̍h tshia-hō--bô?|你有看到車號嗎？
+d A|有，我有共伊翕起來。|Ū, guá ū kā i hip--khí-lâi.|有，我拍下來了。
+d B|真好，我隨報警。|Tsin hó, guá suî pò-kíng.|太好了，我馬上報警。
 q 台灣叫救護車要打？|119|110|104|165|119 是火警和救護，110 是報警。
 q 「予警察掠著」是什麼意思？|被警察抓到|幫警察抓人|警察來了|給警察看|予表示被動。
 q 「火燒厝」是什麼情況？|房子失火|在家煮飯|天氣很熱|發脾氣|厝是房子。
@@ -283,6 +343,10 @@ d A|你買幾領衫？|Lí bé kuí niá sann?|你買幾件衣服？
 d B|兩領衫，閣一雙鞋。|Nn̄g niá sann, koh tsi̍t siang ê.|兩件衣服，還有一雙鞋。
 d A|欲啉一杯茶無？|Beh lim tsi̍t pue tê--bô?|要喝杯茶嗎？
 d B|好，歇睏一下閣去踅。|Hó, hioh-khùn--tsi̍t-ē koh khì se̍h.|好，休息一下再去逛。
+d A|遐有一欉大樹，咱去坐。|Hia ū tsi̍t tsâng tuā tshiū, lán khì tsē.|那裡有一棵大樹，我們去坐。
+d B|樹跤有三隻狗！|Tshiū-kha ū sann tsiah káu!|樹下有三隻狗！
+d A|毋免驚。你欲食一塊餅無？|M̄-bián kiann. Lí beh tsia̍h tsi̍t tè piánn--bô?|不用怕。你要吃一塊餅嗎？
+d B|好，食了我欲看這本冊。|Hó, tsia̍h-liáu guá beh khuànn tsit pún tsheh.|好，吃完我要看這本書。
 q 「一＿樹仔」填哪個量詞？|欉|粒|張|領|植物用欉（tsâng）。
 q 「一首歌」台語可以說？|一塊歌|一張歌|一領歌|一粒歌|也可以說一條歌。
 q 「一蕊花」的「蕊」相當於？|朵|棵|片|束|一朵花是一蕊花（luí）。
@@ -301,6 +365,10 @@ d A|彼个人客是啥人？|Hit ê lâng-kheh sī siánn-lâng?|那位客人是
 d B|是阮厝邊，嘛是阮小弟的同學。|Sī guán tshù-pinn, mā sī guán sió-tī ê tông-ha̍k.|是我們鄰居，也是我弟弟的同學。
 d A|伊敢是欲做恁兜的囝婿？|I kám sī beh tsò lín tau ê kiánn-sài?|他是要當你們家的女婿嗎？
 d B|你莫烏白講啦！|Lí mài oo-pe̍h kóng--lah!|你不要亂講啦！
+d A|歹勢啦！伊是做啥物頭路的？|Pháinn-sè--lah! I sī tsò siánn-mih thâu-lōo--ê?|不好意思啦！他是做什麼的？
+d B|伊佇病院上班，佮阮阿姊是同事。|I tī pēnn-īnn siōng-pan, kah guán a-tsí sī tông-sū.|他在醫院上班，跟我姊姊是同事。
+d A|原來是按呢，逐家攏是熟似人。|Guân-lâi sī án-ne, ta̍k-ke lóng sī si̍k-sāi-lâng.|原來是這樣，大家都是熟人。
+d B|著啊，序大人嘛真佮意伊。|Tio̍h--ah, sī-tuā-lâng mā tsin kah-ì--i.|對啊，長輩也很喜歡他。
 q 「親情」讀 tshin-tsiânn 時是什麼意思？|親戚|親人間的感情|愛情|媒人|和華語的親情意思不同。
 q 「新婦」是誰？|媳婦|新娘|嫂嫂|女兒|兒子的妻子。
 q 「序大人」指誰？|父母、長輩|高個子|大人物|老闆|對父母尊長的稱呼。
@@ -319,6 +387,10 @@ d A|你看起來真鬱卒。|Lí khuànn khí-lâi tsin ut-tsut.|你看起來很
 d B|考無好，心內真艱苦。|Khó bô hó, sim-lāi tsin kan-khóo.|沒考好，心裡很難受。
 d A|你有拍拚就好，爸母袂受氣。|Lí ū phah-piànn tō hó, pē-bú bē siū-khì.|你有努力就好，爸媽不會生氣。
 d B|聽你按呢講，我誠感動。|Thiann lí án-ne kóng, guá tsiânn kám-tōng.|聽你這樣說，我很感動。
+d A|莫傷心，閣拍拚就有機會。|Mài siong-sim, koh phah-piànn tō ū ki-huē.|別傷心，再努力就有機會。
+d B|我感覺真見笑，毋敢共同學講。|Guá kám-kak tsin kiàn-siàu, m̄-kánn kā tông-ha̍k kóng.|我覺得很丟臉，不敢跟同學說。
+d A|這無啥物好見笑的。|Tse bô siánn-mih hó kiàn-siàu--ê.|這沒什麼好丟臉的。
+d B|多謝你，我心情較好矣。|To-siā--lí, guá sim-tsîng khah hó--ah.|謝謝你，我心情好多了。
 q 「我人艱苦」最可能是說？|我身體不舒服|我很窮|我很忙|我很勇敢|人艱苦常指身體不適。
 q 「見笑轉受氣」是什麼意思？|惱羞成怒|看到就笑|轉怒為喜|開玩笑|羞愧轉為生氣。
 q 哪個詞表示「鬱悶」？|鬱卒|滿意|驚惶|感動|鬱卒 ut-tsut，華語也借用了。
@@ -337,6 +409,10 @@ d A|領薪水矣，你欲開佇佗位？|Niá sin-suí--ah, lí beh khai tī tó
 d B|先還錢，賰的儉起來。|Sing hîng tsînn, tshun--ê khiām khí-lâi.|先還錢，剩下的存起來。
 d A|你欠人偌濟？|Lí khiàm lâng guā-tsē?|你欠人家多少？
 d B|無濟，後個月就還了矣。|Bô tsē, āu kò gue̍h tō hîng liáu--ah.|不多，下個月就還完了。
+d A|敢有算利息？|Kám ū sǹg lī-sik?|有算利息嗎？
+d B|無，是阮兄哥借我的。|Bô, sī guán hiann-ko tsioh--guá--ê.|沒有，是我哥哥借我的。
+d A|你真𠢕儉錢，我攏開了了。|Lí tsin gâu khiām-tsînn, guá lóng khai-liáu-liáu.|你真會存錢，我都花光光。
+d B|愛先儉才開，較袂煩惱。|Ài sing khiām tsiah khai, khah bē huân-ló.|要先存再花，比較不會煩惱。
 q 「我共伊借錢」是誰出錢？|他|我|兩人一起|銀行|共引出對象，是我向他借。
 q 「儉錢」是什麼意思？|存錢|撿到錢|欠錢|借錢|儉 khiām 是節省、儲蓄；欠是 khiàm。
 q 「開錢若開水」形容？|花錢很兇|開水很貴|水費很高|很會賺錢|若（ná）是好像。
@@ -355,6 +431,10 @@ d A|醫生講我的血壓傷懸。|I-sing kóng guá ê hueh-ap siunn kuân.|醫
 d B|按呢愛較捷運動，莫食傷鹹。|Án-ne ài khah tsia̍p ūn-tōng, mài tsia̍h siunn kiâm.|那要多運動，別吃太鹹。
 d A|我這馬逐工行路半點鐘。|Guá tsit-má ta̍k-kang kiânn-lōo puànn tiám-tsing.|我現在每天走路半小時。
 d B|有流汗就著矣，身體上要緊。|Ū lâu-kuānn tō tio̍h--ah, sin-thé siōng iàu-kín.|有流汗就對了，身體最重要。
+d A|醫生閣叫我莫食傷肥的肉。|I-sing koh kiò guá mài tsia̍h siunn puî ê bah.|醫生還叫我別吃太肥的肉。
+d B|你會使一禮拜食菜兩工。|Lí ē-sái tsi̍t lé-pài tsia̍h-tshài nn̄g kang.|你可以一個星期吃素兩天。
+d A|好，我試看覓。按呢敢就毋免食藥仔？|Hó, guá tshì khuànn-māi. Án-ne kám tō m̄-bián tsia̍h io̍h-á?|好，我試試看。這樣就不用吃藥了嗎？
+d B|彼愛問醫生，莫家己決定。|He ài mn̄g i-sing, mài ka-kī kuat-tīng.|那要問醫生，不要自己決定。
 q 「較捷運動」的「捷」是什麼意思？|經常|快速|捷運|短暫|捷 tsia̍p 是頻繁。
 q 「注射」在台語日常指？|打針|噴水|注意|射箭|來自日語。
 q 「較袂破病」是什麼意思？|比較不會生病|比較常生病|不能生病|生病比較久|袂是不會。
@@ -369,6 +449,14 @@ v 27169:0|事情剛開始最難
 v 26934:0|大器晚成
 g 公媽是誰|「公媽」（kong-má）是祖先，也指祖先牌位。「公媽隨人祀」是各自祭拜各自的祖先。
 g 有燒香有保庇|很多人只說前半句，半開玩笑地表示「有做有保佑」，例如考前去拜拜。
+d A|我開店三個月矣，人客猶真少。|Guá khui-tiàm sann kò gue̍h--ah, lâng-kheh iáu tsin tsió.|我開店三個月了，客人還是很少。
+d B|萬事起頭難，莫煩惱。|Bān-sū khí-thâu lân, mài huân-ló.|萬事起頭難，別煩惱。
+d A|阮朋友攏趁大錢矣。|Guán pîng-iú lóng thàn tuā-tsînn--ah.|我朋友都賺大錢了。
+d B|家己栽一欉，較贏看別人。|Ka-kī tsai tsi̍t tsâng, khah iânn khuànn pa̍t-lâng.|自己種一棵，勝過看別人的。
+d A|毋過我已經四十歲矣。|M̄-koh guá í-king sì-tsa̍p huè--ah.|可是我已經四十歲了。
+d B|大格雞慢啼，好酒沉甕底！|Tuā-keh ke bān thî, hó-tsiú tîm àng-té!|大器晚成，好的總在後頭！
+d A|有人客閣嫌我的麵傷鹹。|Ū lâng-kheh koh hiâm guá ê mī siunn kiâm.|有客人還嫌我的麵太鹹。
+d B|一樣米飼百樣人，你聽聽咧就好。|Tsi̍t iūnn bí tshī pah-iūnn lâng, lí thiann-thiann--leh tō hó.|一樣米養百樣人，你聽聽就好。
 q 有人愛管別家閒事，可以用哪句提醒？|一人一家代，公媽隨人祀。|好酒沉甕底。|大格雞慢啼。|有燒香有保庇，有食藥有行氣。|各人管好自家的事。
 q 鼓勵還沒成功的年輕人，哪句最適合？|大格雞慢啼。|一樣米飼百樣人。|一人一家代，公媽隨人祀。|好酒沉甕底。|大隻的雞比較晚啼，比喻大器晚成。
 q 晚會主持人說精彩的留在最後，會用？|好酒沉甕底。|萬事起頭難。|一樣米飼百樣人。|家己栽一欉，較贏看別人。|好酒沉在甕底。
@@ -383,6 +471,14 @@ v 26922:0|喧賓奪主
 v 27002:0|難以兩全其美
 g 影和囝押韻|「講一个影，生一个囝」的影（iánn）和囝（kiánn）押韻，所以特別順口。
 g 使用時的分寸|「惡馬惡人騎」「乞食趕廟公」都帶批評，用在朋友玩笑或評論事情就好，不要當面說陌生人。
+d A|隔壁講阿明欲娶某矣！|Keh-piah kóng A-bîng beh tshuā-bóo--ah!|隔壁說阿明要結婚了！
+d B|敢有影？莫講一个影，生一个囝。|Kám ū-iánn? Mài kóng tsi̍t ê iánn, senn tsi̍t ê kiánn.|真的嗎？別捕風捉影。
+d A|是𪜶阿母講的啦。|Sī in a-bú kóng--ê--lah.|是他媽媽說的啦。
+d B|按呢咱愛送禮，隔壁親家，禮數原在。|Án-ne lán ài sàng-lé, keh-piah tshin-ke, lé-sòo guân-tsāi.|那我們要送禮，再熟也要顧禮數。
+d A|毋過伊的新頭路真遠。|M̄-koh i ê sin thâu-lōo tsin hn̄g.|不過他的新工作很遠。
+d B|有一好，無兩好，月給較濟啊。|Ū tsi̍t hó, bô nn̄g hó, gue̍h-kip khah tsē--ah.|有一好沒兩好，薪水比較多啊。
+d A|伊算好矣，過年後欲買厝。|I sǹg hó--ah, kuè-nî āu beh bé tshù.|他算好了，過完年要買房子。
+d B|千算萬算，毋值天一劃，沓沓仔來啦。|Tshian sǹg bān sǹg, m̄-ta̍t thinn tsi̍t ue̍h, ta̍uh-ta̍uh-á lâi--lah.|人算不如天算，慢慢來啦。
 q 謠言愈傳愈誇張，可以說？|講一个影，生一个囝。|惡馬惡人騎。|有一好，無兩好。|隔壁親家，禮數原在。|說個影子就變成生了孩子。
 q 兩家公司惡性競爭，害到小店，可用？|仙拚仙，害死猴齊天。|乞食趕廟公。|生食都無夠，哪有通曝乾。|隔壁親家，禮數原在。|仙人互鬥，孫悟空遭殃。
 q 高薪但很忙，朋友安慰你會說？|有一好，無兩好。|惡馬惡人騎。|乞食趕廟公。|講一个影，生一个囝。|事情很難兩全其美。
@@ -402,6 +498,9 @@ d B|凊彩，我攏好。|Tshìn-tshái, guá lóng hó.|隨便，我都好。
 d A|按呢食麵？|Án-ne tsia̍h mī?|那吃麵？
 d B|昨昏才食過，閣有，飯嘛傷濟。|Tsa-hng tsiah tsia̍h--kuè, koh-ū, pn̄g mā siunn tsē.|昨天才吃過，還有，飯也太多。
 d A|你實在有夠龜毛！|Lí si̍t-tsāi ū-kàu ku-moo!|你實在有夠龜毛！
+d B|我哪有？我是驚你開傷濟錢。|Guá ná ū? Guá sī kiann lí khai siunn tsē tsînn.|我哪有？我是怕你花太多錢。
+d A|莫假仙矣，緊講你欲食啥物。|Mài ké-sian--ah, kín kóng lí beh tsia̍h siánn-mih.|別裝了，快說你要吃什麼。
+d B|好啦，食蚵仔煎。|Hó--lah, tsia̍h ô-á-tsian.|好啦，吃蚵仔煎。
 q 「伊的人真凊彩」是？|批評他馬虎|稱讚他隨和|說他愛吃菜|說他有色彩|形容人凊彩多半是貶義。
 q 「膨風」形容人時是什麼意思？|吹牛|發胖|生氣|怕風|原意是脹氣，比喻誇大。
 q 「七早八早」是什麼時候？|一大清早|七八點|很晚|隨時|表示時間還很早。
@@ -420,6 +519,10 @@ d A|昨暗的地動，你有感覺無？|Tsa-àm ê tē-tāng, lí ū kám-kak--
 d B|有，我驚甲睏袂去。|Ū, guá kiann kah khùn bē khì.|有，我怕到睡不著。
 d A|阮阿公作穡一世人，上驚風颱佮做大水。|Guán a-kong tsoh-sit tsi̍t-sì-lâng, siōng kiann hong-thai kah tsò-tuā-tsuí.|我爺爺種田一輩子，最怕颱風和淹水。
 d B|土地愛顧，囝孫才有好環境。|Thóo-tē ài kòo, kiánn-sun tsiah ū hó khuân-kíng.|土地要照顧，子孫才有好環境。
+d A|後禮拜我欲轉去鬥相共。|Āu lé-pài guá beh tńg--khì tàu-sann-kāng.|下星期我要回去幫忙。
+d B|敢會使𤆬我去？我毋捌看過作穡。|Kám ē-sái tshuā guá khì? Guá m̄-bat khuànn-kuè tsoh-sit.|可以帶我去嗎？我沒看過種田。
+d A|會使啊！溪邊樹仔真濟，暗時月娘真光。|Ē-sái--ah! Khe-pinn tshiū-á tsin tsē, àm-sî gue̍h-niû tsin kng.|可以啊！溪邊樹很多，晚上月亮很亮。
+d B|按呢比去看海湧較心適。|Án-ne pí khì khuànn hái-íng khah sim-sik.|這樣比去看海浪更有趣。
 q 「看天食飯」比喻什麼？|收入受天氣或外在條件影響|在戶外吃飯|信仰虔誠|懶得煮飯|農漁業靠天氣。
 q 「作穡」是什麼工作？|務農|做衣服|木工|做生意|作穡 tsoh-sit 是耕種。
 q 「驚甲睏袂去」是什麼意思？|怕到睡不著|怕睡過頭|嚇醒|睡得很沉|甲表示程度，袂去是不成。

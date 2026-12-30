@@ -14,6 +14,10 @@ d A|Can I have your name, please?||請問您貴姓大名？
 d B|It's Mei Chen. C-H-E-N.||我是陳玫，C-H-E-N。
 d A|Sorry, was that T or C?||不好意思，是 T 還是 C？
 d B|C, as in cat.||C，cat 的 C。
+d A|Thank you. What's your email address?||謝謝。您的電子郵件地址是？
+d B|It's mei.chen@example.com.||是 mei.chen@example.com。
+d A|Could you say that again slowly, please?||可以請您再慢慢說一次嗎？
+d B|Sure. M-E-I, dot, C-H-E-N, at example dot com.||好的。M-E-I，點，C-H-E-N，小老鼠，example 點 com。
 q 表格上的 last name 要填？|姓|名|暱稱|上一個名字|last name 是姓。
 q 電子郵件裡的「.」怎麼讀？|dot|point|period|spot|網址和信箱用 dot，小數點才用 point。
 q 沒聽清楚字母，對方說 "B as in boy" 是什麼意思？|是 boy 的那個 B|他是男孩|他叫 Boy|不是 B|用常見單字確認字母。
@@ -33,6 +37,10 @@ d A|What's the date today?||今天幾號？
 d B|It's December 25th.||十二月二十五日。
 d A|Oh, it's Christmas! What day is it?||喔，聖誕節！今天星期幾？
 d B|It's Friday.||星期五。
+d A|Do you have to work tomorrow?||你明天要上班嗎？
+d B|No, tomorrow is Saturday. I'm on holiday next week, too.||不用，明天是星期六。我下週也放假。
+d A|Lucky you! When is your birthday?||真好！你生日是什麼時候？
+d B|It's on May 3rd.||五月三日。
 q 「在星期一」是？|on Monday|in Monday|at Monday|by the Monday|星期和日期用 on。
 q "What day is it?" 通常在問？|星期幾|幾號|幾點|什麼節日|問日期用 What's the date?
 q 「22 日」的序數寫法是？|22nd|22th|22st|22rd|twenty-second。
@@ -52,6 +60,10 @@ d A|I lost my bag.||我的包包不見了。
 d B|What does it look like?||長什麼樣子？
 d A|It's small and black, with a long strap.||小小的、黑色，有長背帶。
 d B|Is it this one?||是這個嗎？
+d A|No, that one is too large.||不是，那個太大了。
+d B|How about this one? It's small, but it's blue.||這個呢？很小，但是藍色的。
+d A|No, it's not the same color. Mine has a round button.||不是，顏色不一樣。我的有個圓形釦子。
+d B|Oh, here it is! It's heavy. What's inside?||喔，在這裡！好重，裡面是什麼？
 q 哪個順序自然？|a small blue bag|a blue small bag|small a blue bag|a bag small blue|大小在顏色之前。
 q "What does it look like?" 在問什麼？|外觀如何|喜歡什麼|像不像你|在看什麼|問人或物的外觀。
 q 「兩輛紅色的車」是？|two red cars|two reds cars|two cars red|two red car|形容詞不加 s，名詞要用複數。
@@ -71,6 +83,10 @@ d A|Where are my glasses?||我的眼鏡在哪裡？
 d B|Are they on the table?||在桌上嗎？
 d A|No, there's only a cup.||沒有，只有一個杯子。
 d B|Look! They're on your head.||你看！在你頭上。
+d A|Oh! Thanks. Now, where's my phone?||喔！謝謝。那我的手機呢？
+d B|It's in the kitchen, between the cups and the rice cooker.||在廚房，杯子和電鍋中間。
+d A|And my keys? Are they behind the door?||那鑰匙呢？在門後面嗎？
+d B|No, they're upstairs, next to your bed.||不是，在樓上，你的床旁邊。
 q 「牆上的畫」用哪個介系詞？|on the wall|in the wall|at the wall|above of the wall|貼附在表面用 on。
 q 「桌上有兩本書」是？|There are two books on the desk.|The desk has on two books.|There is two books on the desk.|It has two books in the desk.|複數用 There are。
 q 哪一句正確？|I'm going home.|I'm going to home.|I'm going at home.|I'm go home.|home 在此是副詞，不加 to。
@@ -90,6 +106,10 @@ d A|It's so humid today!||今天好潮濕！
 d B|I know. They say it's going to rain.||對啊，聽說會下雨。
 d A|Should I bring an umbrella?||我該帶傘嗎？
 d B|Yes, you should. It rains a lot in June.||該帶。六月常下雨。
+d A|When does typhoon season start?||颱風季什麼時候開始？
+d B|Usually in July. Last year we had three big ones.||通常七月。去年來了三個大颱風。
+d A|Which season do you like best?||你最喜歡哪個季節？
+d B|Fall. It's sunny, but it's not too hot.||秋天。有太陽，但不會太熱。
 q 「現在正在下雨」是？|It's raining.|It's rain.|Is raining.|It rains now yesterday.|現在進行式，而且要有 it。
 q 美國人說 86 degrees，大約是攝氏幾度？|30 度|86 度|46 度|10 度|86°F 等於 30°C。
 q 哪個是形容詞？|cloudy|rain|umbrella|typhoon|cloud 加 y 變成形容詞。
@@ -110,6 +130,10 @@ d A|How does it fit?||合身嗎？
 d B|It's a bit tight. Do you have a medium?||有點緊，有中號嗎？
 d A|Sure. That color looks great on you.||有的。那個顏色很適合你。
 d B|Thanks. I'll take it.||謝謝，我要買這件。
+d A|Would you like to try these pants, too? They're on sale.||這條褲子也要試試嗎？有特價。
+d B|Sure. Where's the fitting room?||好啊，試衣間在哪裡？
+d A|It's over there, next to the cashier.||在那邊，收銀台旁邊。
+d B|Thanks. Can I return them if they're too loose?||謝謝。如果太鬆可以退嗎？
 q "30% off" 是打幾折？|七折|三折|三三折|九七折|減去三成。
 q 「我買了」在店裡最自然的說法？|I'll take it.|I bring it.|I will catch it.|I'm buying you.|決定購買時常說 I'll take it.
 q 褲子合不合身，用哪個動詞？|fit|suit up|match to|agree|fit 指尺寸。
@@ -129,6 +153,10 @@ d A|What do you do in your free time?||你有空都做什麼？
 d B|I usually play badminton. How about you?||我通常打羽球，你呢？
 d A|I enjoy cooking, but I never clean up!||我喜歡做菜，但從不收拾！
 d B|Ha! You need a roommate like me.||哈！你需要像我這樣的室友。
+d A|How often do you play badminton?||你多久打一次羽球？
+d B|Twice a week. I sometimes go jogging, too.||一週兩次。我有時候也去慢跑。
+d A|I never exercise, but I play the guitar regularly.||我從不運動，但固定會彈吉他。
+d B|Really? Play me your favorite song!||真的嗎？彈你最喜歡的歌給我聽！
 q 哪一句正確？|I enjoy cooking.|I enjoy to cook.|I enjoy cook.|I am enjoy cooking.|enjoy 後接 V-ing。
 q 「她常常遲到」是？|She is often late.|She often is lates.|She late often.|Often she late is.|頻率副詞放 be 動詞後。
 q 「去游泳」是？|go swimming|play swimming|do swim|go to swimming play|V-ing 活動搭配 go。
@@ -148,6 +176,10 @@ d A|Hello, may I speak to Anna?||你好，請問 Anna 在嗎？
 d B|She's not here. Who's calling, please?||她不在，請問哪裡找？
 d A|This is Tom. Can you ask her to call me back?||我是 Tom，可以請她回電嗎？
 d B|Sure. I'll give her the message.||好的，我會轉告她。
+d A|Thanks. My battery is low, so she can just text me.||謝謝。我手機快沒電了，她傳訊息給我就好。
+d B|OK. Oh, hold on, please. She just walked in.||好的。喔，請稍等，她剛好進來了。
+d A|Great! Is she busy right now?||太好了！她現在忙嗎？
+d B|No, she can speak to you now. One moment.||不忙，她現在可以跟您說話。請等一下。
 q 電話中問對方是誰，禮貌的說法？|Who's calling, please?|Who are you?|What's your body?|You are who?|直接問 Who are you? 顯得不客氣。
 q "You're breaking up." 在電話裡是？|你的聲音斷斷續續|你們分手了|你遲到了|你該掛電話了|談感情時才是分手。
 q "Hold on" 是什麼意思？|請稍等|掛斷|握手|繼續努力|電話中請對方等一下。
@@ -167,6 +199,10 @@ d A|What's your new boss like?||你的新主管人怎麼樣？
 d B|She's strict, but fair and really patient.||她很嚴格，但公正又很有耐心。
 d A|What does she look like?||她長什麼樣子？
 d B|Tall, with short curly hair and glasses.||高個子，短捲髮，戴眼鏡。
+d A|Do you get along with her?||你跟她處得來嗎？
+d B|Yes. I was shy at first, but she's very friendly.||可以。我一開始很害羞，但她很友善。
+d A|My boss is honest, but he can be stubborn.||我主管很誠實，但有時候很固執。
+d B|At least he's reliable. That's important, too.||至少他很可靠，這也很重要。
 q "What is he like?" 問的是？|他的個性如何|他喜歡什麼|他像誰|他長多高|問外表則用 look like。
 q 「我和同事處得很好」是？|I get along with my coworkers.|I get along my coworkers.|I get on along coworkers.|I along with coworkers get.|get along with 加人。
 q 哪個是形容詞？|friendly|slowly|quickly|honestly|friendly 雖以 ly 結尾，卻是形容詞。
@@ -186,6 +222,10 @@ d A|Hi, I'm calling about the apartment on Oak Street.||您好，我打來詢問
 d B|Sure. It's nine hundred a month, utilities included.||好的，每月九百，含水電。
 d A|Great. Is it furnished, and are pets allowed?||太好了。有附家具嗎？可以養寵物嗎？
 d B|It's partly furnished, but no pets, I'm afraid.||附部分家具，但恐怕不能養寵物。
+d A|I see. How long is the lease?||了解。租約多長？
+d B|One year. You can move in on the first of May.||一年。您可以五月一日入住。
+d A|Who do I call if something leaks?||如果漏水要打給誰？
+d B|Call me. I'm the landlord, and I live downstairs.||打給我。我是房東，就住樓下。
 q "The window won't open." 是什麼意思？|窗戶打不開|窗戶不會開口|窗戶不該開|窗戶將不開放|won't 表示東西不聽使喚。
 q utilities 指什麼？|水電瓦斯等費用|家具|工具箱|大眾運輸|租屋時常問是否包含。
 q 句尾的 "I'm afraid" 在這裡是？|委婉說明壞消息|表示害怕|表示威脅|表示道別|讓拒絕聽起來較客氣。
@@ -205,6 +245,10 @@ d A|Do I have to pay to get in?||進去要付費嗎？
 d B|No, you don't have to. It's free on Sundays.||不用，星期日免費。
 d A|Am I allowed to take photos?||可以拍照嗎？
 d B|Yes, but you mustn't use a flash.||可以，但不能用閃光燈。
+d A|Should I leave my bag here?||我該把包包放在這裡嗎？
+d B|It isn't necessary, but you should carry it in front of you.||不必，但您應該把它背在前面。
+d A|Can I bring my drink inside?||我可以帶飲料進去嗎？
+d B|Sorry, that's not allowed. It's one of our rules.||抱歉，不可以，這是我們的規定。
 q "You don't have to pay." 是什麼意思？|你不必付錢|你不可以付錢|你還沒付錢|你沒有錢付|don't have to 是不必。
 q 「避免犯錯」是？|avoid making mistakes|avoid to make mistakes|avoid make mistakes|avoid from make mistakes|avoid 接 V-ing。
 q 「我昨天必須加班」是？|I had to work late yesterday.|I must work late yesterday.|I have to worked late yesterday.|I musted work late yesterday.|must 沒有一般過去式，改用 had to。
@@ -224,6 +268,10 @@ d A|What happened to your phone?||你的手機怎麼了？
 d B|I was texting while I was walking, and I dropped it.||我邊走邊傳訊息，就掉了。
 d A|Oh no! Is it broken?||糟糕！壞了嗎？
 d B|Luckily, it still works. Only the screen cracked.||幸好還能用，只有螢幕裂了。
+d A|Didn't you notice the step?||你沒注意到那個台階嗎？
+d B|No, I didn't. I almost slipped, too.||沒有，我還差點滑倒。
+d A|You must have been scared.||你一定嚇到了。
+d B|I was. Then I realized everyone was looking at me!||對啊。然後我發現大家都在看我！
 q "I ＿ when the phone rang." 填？|was sleeping|slept on|am sleeping|have slept|電話響時動作正在進行。
 q too scared to move 是什麼意思？|嚇到動不了|太怕所以搬走|不怕移動|動得太快|too … to … 表示太……而不能。
 q "What happened to you?" 是什麼意思？|你怎麼了？|你碰巧在嗎？|你開心嗎？|你發現了什麼？|happen to 加人，表示某人發生了事。
@@ -244,6 +292,10 @@ d A|Hi, my package hasn't been delivered yet.||你好，我的包裹還沒送到
 d B|Let me check. It was sent on Monday.||我查一下。星期一寄出了。
 d A|Is it being held somewhere?||是卡在哪裡了嗎？
 d B|Yes, a signature is required. It'll be redelivered today.||對，需要簽收，今天會再送一次。
+d A|Thanks. What if it's damaged?||謝謝。如果東西壞了呢？
+d B|Then it will be repaired or replaced for free.||那會免費維修或更換。
+d A|Good. It's made of glass, so I'm worried.||那就好。那是玻璃做的，所以我很擔心。
+d B|Don't worry. It was packed very carefully.||別擔心，包裝得很仔細。
 q 「會議取消了」是？|The meeting was cancelled.|The meeting cancelled.|The meeting has cancel.|The meeting was cancelling.|會議是被取消的一方。
 q "My car is being repaired." 表示？|車正在修|車已經修好|車需要修|車會自己修|is being 加過去分詞是進行中的被動。
 q 「她被炒魷魚了」較口語的是？|She got fired.|She got firing.|She fired.|She was fire.|She fired 會變成她開除別人。
@@ -264,6 +316,10 @@ d A|Did you talk to Kate? What did she say?||你跟 Kate 談了嗎？她怎麼�
 d B|She said she was sorry and that she'd fix it.||她說很抱歉，會處理好。
 d A|Did you ask when it would be ready?||你有問什麼時候會好嗎？
 d B|I did. She told me it would be done by Friday.||有，她跟我說星期五前會完成。
+d A|Did she explain why it was late?||她有說明為什麼晚了嗎？
+d B|She admitted that she had forgotten about it.||她承認她忘了。
+d A|At least she didn't deny it.||至少她沒有否認。
+d B|True. She promised it wouldn't happen again.||對啊，她保證不會再發生。
 q 哪一句正確？|She told me she was busy.|She said me she was busy.|She told she was busy.|She said to busy.|tell 接人，say 不直接接人。
 q 「他問我住哪裡」是？|He asked me where I lived.|He asked me where did I live.|He asked me where I do live.|He asked to me where lived I.|間接問句用直述語序。
 q 「我建議你早點去」是？|I suggest that you go early.|I suggest you to go early.|I suggest to you going early you.|I suggest you going to early.|suggest 後用 that 子句加原形動詞。
@@ -284,6 +340,10 @@ d A|Tell me about a problem you solved.||請說一個你解決過的問題。
 d B|Our deliveries were often late, so I redesigned the schedule.||我們常延遲交貨，所以我重新設計了排程。
 d A|And what was the result?||結果如何？
 d B|Late orders dropped by thirty percent in three months.||三個月內延遲的訂單減少了三成。
+d A|Impressive. What would you say is your biggest strength?||很厲害。你認為自己最大的優點是什麼？
+d B|I stay calm under pressure, and I enjoy a challenge.||我在壓力下很冷靜，也喜歡挑戰。
+d A|Do you have any questions for us?||你有什麼問題想問我們嗎？
+d B|Yes. What would I be responsible for in the first three months?||有。前三個月我會負責什麼？
 q 「我負責預算」是？|I'm responsible for the budget.|I'm responsible the budget.|I'm responsible to the budget of.|I responsible for the budget.|be responsible for 加事物。
 q STAR 的 R 指什麼？|結果|原因|風險|角色|Result，最好能量化。
 q 「我有很多經驗」是？|I have a lot of experience.|I have many experience.|I have a lot of experiences job.|I am many experienced.|整體經驗不可數。
@@ -303,6 +363,10 @@ d A|You seem upset. Do you want to talk about it?||你看起來不開心，想�
 d B|I felt hurt when you forgot my birthday.||你忘了我的生日，我很受傷。
 d A|You're right. I'm really sorry. I should have remembered.||你說得對，真的很抱歉，我應該記得的。
 d B|Thanks for saying that. Let's just have cake now.||謝謝你這麼說。現在去吃蛋糕吧。
+d A|Deal. I was afraid you'd never forgive me.||好。我還怕你永遠不原諒我。
+d B|I was disappointed, but I trust you.||我很失望，但我信任你。
+d A|I won't let you down again.||我不會再讓你失望了。
+d B|I know. And thanks for supporting me this year.||我知道。也謝謝你今年一直支持我。
 q 「這堂課很無聊」是？|This class is boring.|This class is bored.|This class bores.|This class is bore.|事物的性質用 -ing。
 q "I should have remembered." 表示？|我當時應該記得卻沒記得|我必須記得|我記得很清楚|我以後會記得|should have 加過去分詞表示後悔。
 q 朋友難過時，哪句最適合先說？|That must be hard.|You should have known.|It's not a big deal.|Calm down.|先同理，再談解決。
@@ -322,6 +386,10 @@ d A|Before we move on, are there any questions so far?||繼續之前，目前有
 d B|Yes. Is a March launch really feasible?||有。三月上線真的可行嗎？
 d A|It's tight, but yes, provided we hire by January.||很趕，但可行，前提是一月前補到人。
 d B|Could you walk us through the staffing plan?||可以帶我們看人力計畫嗎？
+d A|Sure. Let's move on to the next slide, which outlines it.||好的。我們看下一張投影片，上面有大綱。
+d B|So the first milestone is in February?||所以第一個里程碑在二月？
+d A|Exactly. That's when we implement the new system.||沒錯，那時我們會導入新系統。
+d B|Thanks. That gives our stakeholders a clear overview.||謝謝，這讓利害關係人能清楚掌握全貌。
 q "Sales levelled off." 描述的趨勢是？|趨於平穩|急速下滑|創新高|大幅波動|level off 是變平。
 q "walk us through" 是什麼意思？|一步步說明|帶我們散步|穿過房間|跳過不談|逐步解說。
 q "provided we hire by January" 的 provided 是？|前提是|提供|已經給了|預測|等於 as long as，語氣較正式。
@@ -342,6 +410,10 @@ d A|Prices have risen sharply. How do you manage?||物價漲很兇，你怎麼�
 d B|I track every expense and cook at home.||我記錄每筆花費，在家煮飯。
 d A|Isn't good cookware expensive, though?||不過好的鍋具不是很貴嗎？
 d B|At first, but it pays off in the long run.||一開始是，但長遠來看值得。
+d A|Good point. We can't afford to eat out every day.||有道理，我們負擔不起天天外食。
+d B|Do you still have a mortgage?||你還有房貸嗎？
+d A|Yes, and the interest went up again. I want to pay off that debt first.||有，而且利息又漲了。我想先還清那筆債。
+d B|That makes sense. Set a budget before you invest.||有道理。投資前先訂好預算。
 q 「省油的車」是？|an economical car|an economic car|an economy's car|an economist car|economical 是節省的。
 q debt 裡哪個字母不發音？|b|d|t|e|讀 /dɛt/。
 q "It pays off." 是什麼意思？|有回報、值得|付清停車費|關掉付款|發薪水|也可用於努力得到回報。
@@ -361,6 +433,10 @@ d A|The lights are off. They must have gone out.||燈關著，他們一定出門
 d B|They can't have. Their car is still here.||不可能，車還在。
 d A|Then they might have gone to bed early.||那可能是早睡了。
 d B|Look, a note! Turns out they took the train.||你看，有字條！原來他們搭火車。
+d A|So that's why the car is here. It's obvious now.||難怪車在這裡，現在很明顯了。
+d B|Apparently, they left an hour ago.||看來他們一小時前就走了。
+d A|Then they're likely still on the train. Should we call them?||那他們很可能還在車上。要打給他們嗎？
+d B|I doubt they'll answer. They might be asleep.||我不覺得他們會接，可能睡著了。
 q "You must have been tired." 是什麼意思？|你當時一定很累|你必須很累|你不得不休息|你累了嗎|對過去的肯定推測。
 q "I doubt he stole it." 表示說話者認為？|他應該沒偷|他很可能偷了|他偷了兩次|他被偷了|doubt 是不太相信。
 q 「他不可能看到我」（過去）是？|He can't have seen me.|He mustn't have saw me.|He can't saw me.|He doesn't must see me.|對過去的否定推測。
@@ -380,6 +456,10 @@ d A|You've been working late all month. Are you okay?||你整個月都加班，�
 d B|Honestly, I'm overwhelmed. I can't switch off.||老實說我喘不過氣，沒辦法放鬆。
 d A|Maybe cut down on evening emails?||也許晚上少收信？
 d B|You're right. I need to set some boundaries.||你說得對，我該設些界線。
+d A|How have you been sleeping?||你最近睡得如何？
+d B|Badly. The fatigue doesn't go away, even on weekends.||很差。就連週末，疲勞也消不掉。
+d A|That could be a sign of burnout. Have you talked to a doctor?||那可能是過勞的徵兆。你跟醫生談過嗎？
+d B|Not yet, but I'll make an appointment this week.||還沒，不過我這週會預約。
 q "cut down on coffee" 是？|少喝咖啡|完全不喝咖啡|把咖啡倒掉|咖啡降價|減量用 cut down on。
 q 「失眠是壓力造成的」是？|Insomnia results from stress.|Insomnia leads to stress from.|Insomnia results in by stress.|Stress results from insomnia.|result from 後面接原因。
 q "I can't switch off." 在談工作時是？|無法放鬆、停止想工作|關不掉電燈|不能換工作|不能請假|像機器一樣關不掉。
@@ -397,6 +477,9 @@ g 分裂句|It was Amy who called（打來的是 Amy）、What I need is sleep�
 g do 的強調|I do like it（我真的喜歡）、She did call（她確實打了），do 要重讀。
 g no sooner … than|搭配 than；hardly、scarcely 則搭配 when：Hardly had I sat down when the phone rang.
 d 演說|Never before have we faced a challenge like this.||我們從未面對過這樣的挑戰。
+d 演說|Not until the storm had passed did we see how much we had lost.||直到暴風過去，我們才看清失去了多少。
+d 演說|It was our neighbors who opened their doors that night.||那一晚，正是我們的鄰居敞開了大門。
+d 演說|Seldom has a small town shown such courage.||一個小鎮很少展現出這樣的勇氣。
 d 演說|What we need now is not more words, but action.||我們現在需要的不是更多話語，而是行動。
 d 演說|Only by working together can we succeed.||唯有同心協力，我們才能成功。
 d 演說|And succeed we will.||而我們必將成功。
@@ -418,6 +501,9 @@ g solitude 和 loneliness|solitude 是選擇獨處，中性或正面；lonelines
 g show, don't tell|不寫 She was nervous，而寫 She folded the letter for the fifth time，讓讀者自己感受。
 d 小說|The house had been holding its breath since autumn.||那棟房子從秋天起就屏住了呼吸。
 d 小說|She set two cups on the table, then put one back.||她在桌上擺了兩個杯子，又收回一個。
+d 小說|The clock whispered in the hall, as if afraid to wake someone.||走廊的時鐘低語著，彷彿怕吵醒誰。
+d 小說|His coat still hung by the door, keeping the shape of his shoulders.||他的外套仍掛在門邊，保留著他肩膀的形狀。
+d 小說|A faint smell of oranges lingered in the room, bittersweet and fleeting.||屋裡還殘留淡淡的橘子香，苦中帶甜，轉瞬即逝。
 d 小說|Outside, the snow went on erasing the road.||屋外，雪繼續抹去那條路。
 q 「擺兩個杯子又收回一個」暗示什麼？|少了一個人，她還不習慣|杯子髒了|她口渴|客人要來|用動作而不直說失落。
 q "The house had been holding its breath" 是？|擬人|明喻|反諷|押韻|房子像人一樣屏息。
@@ -438,6 +524,10 @@ d A|Is that ticket site legit?||那個售票網站正派嗎？
 d B|TBH, it looks kind of sketchy.||老實說，看起來有點可疑。
 d A|Yeah, and the fees are a total rip-off.||對，而且手續費根本坑人。
 d B|Fair enough. Let's buy them at the door.||有道理，我們現場買吧。
+d A|Is Jake coming? He ghosted me last week.||Jake 會來嗎？他上週突然都不回我。
+d B|No offense, but he does that to everyone.||無意冒犯，不過他對誰都這樣。
+d A|LOL, true. I'm low-key relieved, then.||哈哈，真的。那我其實暗自鬆了口氣。
+d B|Same. This band has a great vibe, so let's just enjoy it.||我也是。這個樂團氛圍很棒，好好享受就好。
 q "He ghosted me." 是什麼意思？|他突然不聯絡了|他嚇我|他扮鬼|他跟蹤我|無預警中斷聯絡。
 q 正式工作信中可以用哪個縮寫？|FYI|IDK|TBH|LOL|FYI 在職場很常見。
 q "Fair enough." 表示？|接受對方說的有道理|要求公平|數量足夠|票價合理|認同或讓步。
@@ -457,6 +547,10 @@ g 學語言，不是法律意見|這個單元教的是讀懂英文。實際要�
 d 條款|This agreement shall renew automatically each year.||本協議每年自動續約。
 d 條款|Either party may terminate it with thirty days' written notice.||任一方得以三十日前書面通知終止。
 d 條款|Fees already paid are not refundable.||已付費用不予退還。
+d 條款|Each party shall keep the other party's information confidential.||各方應對他方之資訊保密。
+d 條款|If either party is in breach of this agreement, the other may end it immediately.||任一方違反本協議時，他方得立即終止。
+d 條款|Neither party shall be liable for delays caused by natural disasters.||任一方對天災造成之延誤均不負責任。
+d 條款|Notwithstanding the above, all payments shall be made within thirty days.||儘管有上述規定，所有款項仍應於三十日內支付。
 q 條款中，想終止協議要怎麼做？|三十天前書面通知|打電話即可|等一年自動結束|支付雙倍費用|thirty days' written notice。
 q 合約裡的 "may not" 通常表示？|不得|也許不會|可以不|還沒有|在條款中是禁止。
 q "Prices are subject to change." 是什麼意思？|價格可能變動|價格已改|禁止改價|價格決定主題|subject to 表示受其影響。
