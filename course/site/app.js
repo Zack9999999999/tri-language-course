@@ -108,7 +108,8 @@ const canSay = l => l === 'tw' || !!(voice(l) || tts);
 const player = new Audio();
 /* audio/<unit>.mp3 holds a unit's recordings back to back; "unit:start:length" is one of them */
 const packs = {};
-const load = u => packs[u] ??= { wait: fetch('audio/' + u + '.mp3').then(r => r.ok ? r.arrayBuffer() : Promise.reject(r.status)).then(b => packs[u].buf = b).catch(e => { delete packs[u]; throw e; }) };
+const size = u => Math.max(...UNIT[u].v.flatMap(v => [v.a, v.xa]).filter(Boolean).map(f => { const [, s, n] = f.split(':'); return +s + +n; }));   // changes when recordings are added
+const load = u => packs[u] ??= { wait: fetch('audio/' + u + '.mp3?n=' + size(u)).then(r => r.ok ? r.arrayBuffer() : Promise.reject(r.status)).then(b => packs[u].buf = b).catch(e => { delete packs[u]; throw e; }) };
 let turn = 0;
 const clip = f => {
   const [u, s, n] = f.split(':'), me = ++turn;

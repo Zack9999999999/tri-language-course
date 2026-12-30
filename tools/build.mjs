@@ -1,4 +1,5 @@
 import fs from 'fs';
+import {createHash} from 'crypto';
 const rd=f=>JSON.parse(fs.readFileSync('course/data/'+f));
 const moe={};for(const f of ['moe-fix.json','moe-new.json','moe-extra2.json','moe-extra.json','moe-raw.json','moe-more.json'])for(const x of rd(f))for(const e of x.e)moe[e.id]=e;
 const nh=s=>[...s].filter(c=>/\p{Script=Han}/u.test(c)).length,ns=s=>s.split(/[^\p{L}\p{M}]+/u).filter(Boolean).length;
@@ -38,4 +39,7 @@ for(const L of ['en','ja','tw']){
   fs.writeFileSync(`course/site/data-${L}.js`,`(window.COURSE??={}).${L}=[\n`+U.map(x=>JSON.stringify(x)).join(',\n')+'\n];\n');
   console.log(L,'units',U.length,'vocab',U.reduce((a,x)=>a+x.v.length,0),'q',U.reduce((a,x)=>a+x.q.length,0),'dialogue lines',U.reduce((a,x)=>a+x.d.length,0));
 }
+// stamp the scripts with a hash of their content, so a browser never mixes an old file with a new one
+const page='course/site/index.html';
+fs.writeFileSync(page,fs.readFileSync(page,'utf8').replace(/src="((?:data-\w+|app)\.js)(?:\?v=\w+)?"/g,(_,f)=>`src="${f}?v=${createHash('sha256').update(fs.readFileSync('course/site/'+f)).digest('hex').slice(0,10)}"`));
 console.log('Taiwanese recordings missing',mute);console.log('errors',err);process.exitCode=err?1:0;

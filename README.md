@@ -39,7 +39,7 @@ node tools/build.mjs
 node tools/verify-tw.mjs
 ```
 
-- `build.mjs` 檢查格式、選項、日文假名和重複詞，再寫出 `course/site/data-*.js` 和台語錄音檔
+- `build.mjs` 檢查格式、選項、日文假名和重複詞，再寫出 `course/site/data-*.js` 和台語錄音檔，並更新 `index.html` 裡的檔案版本號（改了 `app.js` 也要重跑一次）
 - `verify-tw.mjs` 檢查台語對話的每個字音，在辭典資料裡是否查得到
 - `lookup.mjs` 從教育部辭典查詞，`audio.mjs` 下載課程用到、但本機還沒有的錄音
 
