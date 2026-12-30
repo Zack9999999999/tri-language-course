@@ -63,10 +63,41 @@ async function connect() {
 }
 const GAP = [0, 1, 3, 7, 14, 30, 60];
 const grade = (key, ok) => {
-  const l = CARD[key].l, c = S[l].cards[key], b = ok ? Math.min((c ? c[0] : 0) + 1, 6) : 0;
+  const l = CARD[key].l, c = S[l].cards[key];
+  if (ok && c && c[1] > dayNo()) return;                                  // right before it is due: the schedule stands, one step per interval
+  const b = ok ? Math.min((c ? c[0] : 0) + 1, 6) : 0;
   S[l].cards[key] = [b, dayNo() + (ok ? GAP[b] : 0), Date.now()];
 };
 const due = l => Object.keys(S[l].cards).filter(k => CARD[k] && S[l].cards[k][1] <= dayNo());
+/* backup file: numbers only, and only for units and words this course has */
+const num = (v, hi) => Number.isFinite(v) ? Math.min(Math.max(v, 0), hi) : 0;
+const clean = o => {
+  if (!o || typeof o !== 'object' || !LS.some(l => o[l] && typeof o[l] === 'object')) return null;
+  const now = Date.now(), nums = (m, ok, hi) => Object.fromEntries(Object.entries(m || {}).filter(([k, v]) => ok(k) && Number.isFinite(v)).map(([k, v]) => [k, num(v, hi)]));
+  const out = { days: nums(o.days, k => /^\d+$/.test(k) && +k <= dayNo() + 1, 1e6) };
+  for (const l of LS) {
+    const b = o[l] || {};
+    out[l] = { done: nums(b.done, k => UNIT[k]?.l === l, 100), ex: nums(b.ex, k => /^[1-6]$/.test(k), 100), start: Math.round(num(b.start, 6)), st: num(b.st, now),
+      cards: Object.fromEntries(Object.entries(b.cards || {}).filter(([k, c]) => CARD[k]?.l === l && Array.isArray(c) && c.length === 3 && c.every(Number.isFinite)).map(([k, c]) => { const b = Math.round(num(c[0], 6)); return [k, [b, Math.round(num(c[1], dayNo() + GAP[b] + 1)), num(c[2], now)]]; })) };
+  }
+  return out;
+};
+const tell = t => { const e = document.getElementById('bk'); if (e) e.textContent = t; };
+async function exportAll() {
+  const d = new Date(), day = [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(n => String(n).padStart(2, '0')).join('-');
+  const f = new File([JSON.stringify({ app: KEY, ...S })], `tri-course-${day}.txt`, { type: 'text/plain' });
+  if (matchMedia('(pointer:coarse)').matches && navigator.canShare?.({ files: [f] })) {
+    try { await navigator.share({ files: [f] }); return tell('已匯出。'); } catch (e) { if (e.name === 'AbortError') return; }
+  }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1e4); tell(`已匯出成 ${f.name}。`);
+}
+async function importAll(f) {
+  let o = null; try { o = clean(JSON.parse(await f.text())); } catch {}
+  if (!o) return tell('這個檔案不是本課程的進度備份，沒有匯入。');
+  LS.forEach(l => merge(S[l], o[l])); mergeDays(o.days); LS.forEach(save); render();
+  tell(`已匯入。目前完成：${LS.map(l => `${INFO[l].n} ${Object.keys(S[l].done).length} 單元`).join('、')}。`);
+}
 const streak = () => { let d = dayNo(), n = 0; if (!S.days[d]) d--; while (S.days[d]) { n++; d--; } return n; };
 
 /* ---------- speech: Taiwanese plays the dictionary recordings, English and Japanese are synthesised ---------- */
@@ -161,7 +192,8 @@ function home() {
   </div></section>
   <section class="band"><div class="in">${[1, 2, 3, 4, 5, 6].map(v => `<div class="lv"><div class="lh"><h2><b>${v}</b>${LV[v]}</h2><button class="say" id="exam-${v}" data-act="exam" data-lv="${v}" aria-label="${LV[v]}級測">級測</button>${v in s.ex ? `<small>${s.ex[v] >= PASS ? '已通過' : '尚未通過'}，最佳 ${s.ex[v]}%</small>` : ''}</div><div class="us">${C[L].filter(u => u.lv === v).map(u => `<a href="#${u.id}"><b>${esc(u.t)}</b><em>${u.id in s.done ? '最佳 ' + s.done[u.id] + '%' : ''}</em><small>${esc(u.goal)}</small></a>`).join('')}</div></div>`).join('')}</div></section>
   <section class="band alt"><div class="in">${table()}</div></section>
-  <section class="band"><div class="in"><h2>查詞</h2><p class="dim" style="margin:8px 0 14px">可用中文、原文或拼音搜尋${INFO[L].n}課程裡的 ${C[L].reduce((a, u) => a + u.v.length, 0)} 個詞條。</p><label for="find">搜尋</label><input id="find" type="search" autocomplete="off" style="max-width:760px;display:block"><div class="find" id="hits"></div></div></section>`;
+  <section class="band"><div class="in"><h2>查詞</h2><p class="dim" style="margin:8px 0 14px">可用中文、原文或拼音搜尋${INFO[L].n}課程裡的 ${C[L].reduce((a, u) => a + u.v.length, 0)} 個詞條。</p><label for="find">搜尋</label><input id="find" type="search" autocomplete="off" style="max-width:760px;display:block"><div class="find" id="hits"></div></div></section>
+  <section class="band alt"><div class="in"><h2>備份進度</h2><p class="dim" style="margin:8px 0 14px">換裝置或清除瀏覽資料前，先匯出一份。匯入時會和現有進度合併，三種語言一起備份。</p><div class="acts"><button id="exp" data-act="export">匯出進度</button><button id="imp" data-act="import">匯入進度</button><input id="impf" type="file" accept=".txt,.json,text/plain,application/json" hidden></div><p id="bk" role="status" style="margin-top:12px"></p></div></section>`;
 }
 function table() {
   if (L === 'ja') {
@@ -258,6 +290,8 @@ app.addEventListener('click', e => {
   if (d.act === 'check') { const q = Q.list[Q.i]; return answer(Q.used.map(x => q.tk[x]).join(' ') === q.ans); }
   if (d.act === 'next') return next();
   if (d.act === 'quit') { Q = null; return route(); }
+  if (d.act === 'export') return exportAll();
+  if (d.act === 'import') return document.getElementById('impf').click();
   if (d.act === 'practice') return begin({ mode: 'unit', unit: view.id, title: UNIT[view.id].t, list: quizUnit(view.id) });
   if (d.act === 'review') return begin({ mode: 'review', title: '複習', list: shuffle(due(L)).slice(0, 20).map(k => make(CARD[k], rnd(kinds(CARD[k])))) });
   if (d.act === 'exam') return begin({ mode: 'exam', title: LV[d.lv] + '級測', lv: +d.lv, miss: [], list: examSet(L, +d.lv) });
@@ -272,6 +306,7 @@ app.addEventListener('input', e => {
   const r = k ? Object.values(CARD).filter(c => c.l === L && [c.w, c.r, c.m].some(x => fold(x).includes(k))).slice(0, 30) : [];
   box.innerHTML = r.map(c => `<a class="hit" href="#${c.u}"><span>${tag(L, esc(c.w))} <span class="dim">${c.r === c.w ? '' : esc(c.r)}</span></span><span>${esc(c.m)}</span></a>`).join('') || (k ? '<p class="dim">沒有找到，換個說法試試。</p>' : '');
 });
+app.addEventListener('change', e => { if (e.target.id !== 'impf' || !e.target.files[0]) return; importAll(e.target.files[0]); e.target.value = ''; });
 addEventListener('hashchange', route);
 
 const hot = window.claude?.hot;
