@@ -584,7 +584,7 @@ d 短文|Some managers assume that people do less at home; nevertheless, the evi
 d 短文|Whereas focused tasks suit a quiet home, new ideas often need conversation.||專注的工作適合安靜的家，新點子則常需要交談。
 d 短文|Thus, a balanced approach may serve most companies best.||因此，折衷做法或許最適合多數公司。
 q 哪個標點正確？|It was late; however, we continued.|It was late, however, we continued.|It was late however we continued.|It was late, however we, continued.|兩個完整句子要用分號或句號隔開。
-q 短文作者的立場是？|支持折衷做法|完全支持遠端|完全反對遠端|沒有立場|最後一句 a balanced approach。
+q 作者寫 "Remote work saves time; however, a balanced approach may serve most companies best." 他的立場是？|支持折衷做法|完全支持遠端|完全反對遠端|沒有立場|a balanced approach 是兼顧兩邊的做法。
 q 讀者從資料得出結論，用哪個動詞？|infer|imply|assure|undermine|imply 是資料或說話者暗示。
 # en23|6|語感與搭配詞|選出母語人士會用的字
 v make a decision|ˌmeɪk ə dɪˈsɪʒn|做決定|We need to {make a decision} today.|我們今天必須做決定。
@@ -638,5 +638,5 @@ d B|That's a big concession, but we can accept it if you sign today.||這讓步�
 d A|Rarely do we sign so quickly, but you've persuaded me.||我們很少這麼快簽約，但您說服我了。
 d B|Excellent. I'm sure this deal will be mutually beneficial.||太好了，我相信這筆交易對雙方都有利。
 q Never ＿ such a beautiful view.|have I seen|I have seen|I saw|seen I have|否定詞開頭，助動詞和主詞倒裝。
-q B 用什麼換取折扣？|兩年合約|免費支援|更多產品|提早交貨|If you signed for two years。
+q "If you signed for two years, we could offer ten percent." 拿到折扣的條件是？|簽兩年約|買十件|兩年後付款|提早交貨|if 子句說的是條件：簽約兩年。
 q provided that 最接近？|只要（條件）|因為|雖然|提供了|表示附帶條件。

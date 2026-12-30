@@ -268,7 +268,7 @@ d A|Who do I call if something leaks?||如果漏水要打給誰？
 d B|Call me. I'm the landlord, and I live downstairs.||打給我。我是房東，就住樓下。
 q "The window won't open." 是什麼意思？|窗戶打不開|窗戶不會開口|窗戶不該開|窗戶將不開放|won't 表示東西不聽使喚。
 q utilities 指什麼？|水電瓦斯等費用|家具|工具箱|大眾運輸|租屋時常問是否包含。
-q 句尾的 "I'm afraid" 在這裡是？|委婉說明壞消息|表示害怕|表示威脅|表示道別|讓拒絕聽起來較客氣。
+q "No pets, I'm afraid." 句尾的 I'm afraid 是？|委婉說明壞消息|表示害怕|表示威脅|表示道別|讓拒絕聽起來較客氣。
 # en35|3|規則、義務與建議|分清 must、have to、should、can't
 v rule|rul|規則|Every game has its own {rules}.|每種遊戲都有自己的規則。
 v allow|əˈlaʊ|允許|Smoking is not {allowed} here.|這裡禁止吸菸。
@@ -476,7 +476,7 @@ v tax|tæks|稅|The price includes {tax}.|價格含稅。
 v expense|ɪkˈspɛns|支出|Rent is my biggest {expense}.|房租是我最大的支出。
 g afford 的用法|通常和 can、could 連用，接名詞或 to V：can't afford to wait 也能表示「等不起」。
 g economic 和 economical|economic 是經濟方面的（economic growth）；economical 是節省的（an economical car）。
-g debt 的 b 不發音|讀 /dɛt/。類似的還有 doubt、subtle、receipt 的 p。
+g debt 的 b 不發音|讀 /dɛt/。類似的還有 doubt、subtle 的 b，以及 receipt 的 p。
 g 描述變化的副詞|slightly（稍微）、steadily（穩定地）、sharply（急遽地）、significantly（顯著地），數據敘述少了它們會很平。
 d A|Prices have risen sharply. How do you manage?||物價漲很兇，你怎麼應付？
 d B|I track every expense and cook at home.||我記錄每筆花費，在家煮飯。
@@ -553,9 +553,9 @@ v only then|ˈoʊnli ðɛn|直到那時才|{Only then} did she understand.|直�
 v precisely|prɪˈsaɪsli|正是、精確地|That is {precisely} what I meant.|那正是我的意思。
 v indeed|ɪnˈdid|的確|It is {indeed} a rare opportunity.|這的確是難得的機會。
 v never before|ˌnɛvɚ bɪˈfɔr|從未|{Never before} have we seen such snow.|我們從未見過這樣的雪。
-v not only|ˌnɑt ˈoʊnli|不僅|{Not only} did he call, but he came.|他不僅打了電話，人還來了。
+v not only|ˌnɑt ˈoʊnli|不僅|{Not only} did he call, but he also came.|他不僅打了電話，人還來了。
 v at no time|ət ˌnoʊ ˈtaɪm|在任何時候都沒有|{At no time} was anyone in danger.|自始至終都沒有人陷入危險。
-v scarcely|ˈskɛrsli|幾乎不；才剛|{Scarcely} had we sat down when it rang.|我們才剛坐下，它就響了。
+v scarcely|ˈskɛrsli|幾乎不；才剛|{Scarcely} had we left when the rain began.|我們才剛離開，就下起雨來了。
 g 否定詞放句首要倒裝|Never have I seen… / Rarely does he… 助動詞移到主詞前。語氣正式或戲劇化，日常對話少用。
 g 分裂句|It was Amy who called（打來的是 Amy）、What I need is sleep（我需要的是睡眠），把焦點放在一個成分上。
 g do 的強調|I do like it（我真的喜歡）、She did call（她確實打了），do 要重讀。
@@ -580,7 +580,7 @@ v vivid|ˈvɪvɪd|鮮明的|I still have {vivid} memories of that day.|那天的
 v evoke|ɪˈvoʊk|喚起|The song {evokes} memories of home.|這首歌喚起對家的回憶。
 v bittersweet|ˈbɪtɚˌswit|苦樂參半的|It was a {bittersweet} farewell.|那是一場苦樂參半的道別。
 v shimmer|ˈʃɪmɚ|閃爍、發微光|The lake {shimmered} in the moonlight.|湖面在月光下閃爍。
-v metaphor|ˈmɛtəˌfɔr|隱喻|The storm is a {metaphor} for anger.|暴風雨是憤怒的隱喻。
+v metaphor|ˈmɛtəˌfɔr|隱喻、暗喻|The storm is a {metaphor} for anger.|暴風雨是憤怒的隱喻。
 v yearn|jɝn|渴望|He {yearned} for a quieter life.|他渴望更平靜的生活。
 v desolate|ˈdɛsələt|荒涼的|A {desolate} road led to the farm.|一條荒涼的路通往農場。
 g 三種常見修辭|simile 明喻（用 like、as）、metaphor 暗喻（直接說 A 是 B）、personification 擬人（The wind whispered）。
@@ -593,7 +593,7 @@ d 小說|The clock whispered in the hall, as if afraid to wake someone.||走廊�
 d 小說|His coat still hung by the door, keeping the shape of his shoulders.||他的外套仍掛在門邊，保留著他肩膀的形狀。
 d 小說|A faint smell of oranges lingered in the room, bittersweet and fleeting.||屋裡還殘留淡淡的橘子香，苦中帶甜，轉瞬即逝。
 d 小說|Outside, the snow went on erasing the road.||屋外，雪繼續抹去那條路。
-q 「擺兩個杯子又收回一個」暗示什麼？|少了一個人，她還不習慣|杯子髒了|她口渴|客人要來|用動作而不直說失落。
+q "She set two cups on the table, then put one back." 暗示什麼？|少了一個人，她還不習慣|杯子髒了|她口渴|客人要來|用動作而不直說失落。
 q "The house had been holding its breath" 是？|擬人|明喻|反諷|押韻|房子像人一樣屏息。
 q 讀者從文字中推斷，用哪個動詞？|infer|imply|evoke|linger|imply 是作者暗示。
 # en47|6|俚語、網路用語與語氣|聽懂年輕人和社群貼文
@@ -647,6 +647,6 @@ d 條款|Each party shall keep the other party's information confidential.||各�
 d 條款|If either party is in breach of this agreement, the other may end it immediately.||任一方違反本協議時，他方得立即終止。
 d 條款|Neither party shall be liable for delays caused by natural disasters.||任一方對天災造成之延誤均不負責任。
 d 條款|Notwithstanding the above, all payments shall be made within thirty days.||儘管有上述規定，所有款項仍應於三十日內支付。
-q 條款中，想終止協議要怎麼做？|三十天前書面通知|打電話即可|等一年自動結束|支付雙倍費用|thirty days' written notice。
+q "Either party may terminate it with thirty days' written notice." 想終止協議要怎麼做？|三十天前書面通知|打電話即可|等三十天自動結束|支付三十天費用|written notice 是書面通知。
 q 合約裡的 "may not" 通常表示？|不得|也許不會|可以不|還沒有|在條款中是禁止。
 q "Prices are subject to change." 是什麼意思？|價格可能變動|價格已改|禁止改價|價格決定主題|subject to 表示受其影響。
