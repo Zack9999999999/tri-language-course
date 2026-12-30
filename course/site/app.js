@@ -106,15 +106,23 @@ const synth = window.speechSynthesis;
 const voice = l => synth?.getVoices().find(v => v.lang.replace('_', '-').startsWith(INFO[l].code)) || synth?.getVoices().find(v => v.lang.startsWith(l));
 const canSay = l => l === 'tw' || !!(voice(l) || tts);
 const player = new Audio();
-/* audio/<unit>.mp3 holds a unit's recordings back to back; "unit:start:length" is one of them */
+/* audio/<unit>.mp3 holds the recordings of a unit's words, audio/<unit>x.mp3 those of its extra listening sentences; "pack:start:length" is one of them */
 const packs = {};
-const size = u => Math.max(...UNIT[u].v.flatMap(v => [v.a, v.xa]).filter(Boolean).map(f => { const [, s, n] = f.split(':'); return +s + +n; }));   // changes when recordings are added
-const load = u => packs[u] ??= { wait: fetch('audio/' + u + '.mp3?n=' + size(u)).then(r => r.ok ? r.arrayBuffer() : Promise.reject(r.status)).then(b => packs[u].buf = b).catch(e => { delete packs[u]; throw e; }) };
+const size = p => Math.max(...(p.endsWith('x') ? UNIT[p.slice(0, -1)].s : UNIT[p].v).flatMap(v => [v.a, v.xa]).filter(Boolean).map(f => { const [, s, n] = f.split(':'); return +s + +n; }));   // changes when recordings are added
+const url = u => 'audio/' + u + '.mp3?n=' + size(u);
+const load = u => packs[u] ??= { wait: fetch(url(u)).then(r => r.ok ? r.arrayBuffer() : Promise.reject(r.status)).then(b => packs[u].buf = b).catch(e => { delete packs[u]; throw e; }) };
+/* one recording: cut from its pack when that is here, else fetched alone, because a mixed round needs a few seconds from each of many packs */
+const clips = {};
+const part = f => {
+  const [u, s, n] = f.split(':'), a = +s, z = a + +n, cut = b => b.byteLength === z - a ? b : b.byteLength >= z ? b.slice(a, z) : Promise.reject(new Error('short'));
+  if (packs[u]?.buf) return { buf: packs[u].buf.slice(a, z) };
+  return clips[f] ??= { wait: (packs[u] ? packs[u].wait : fetch(url(u), { headers: { Range: `bytes=${a}-${z - 1}` } }).then(r => r.ok ? r.arrayBuffer() : Promise.reject(r.status))).then(cut).then(b => clips[f].buf = b).catch(e => { delete clips[f]; throw e; }) };
+};
 let turn = 0;
 const clip = (f, rate) => {
-  const [u, s, n] = f.split(':'), me = ++turn;
-  const run = b => { if (me !== turn) return; if (player.src) URL.revokeObjectURL(player.src); player.src = URL.createObjectURL(new Blob([b.slice(+s, +s + +n)], { type: 'audio/mpeg' })); player.defaultPlaybackRate = player.playbackRate = rate; return player.play(); };
-  const k = load(u); return k.buf ? run(k.buf) : k.wait.then(run);
+  const me = ++turn;
+  const run = b => { if (me !== turn) return; if (player.src) URL.revokeObjectURL(player.src); player.src = URL.createObjectURL(new Blob([b], { type: 'audio/mpeg' })); player.defaultPlaybackRate = player.playbackRate = rate; return player.play(); };
+  const k = part(f); return k.buf ? run(k.buf) : k.wait.then(run);
 };
 const YOMI = (window.YOMI || []).map(([a, b]) => [new RegExp(a, 'g'), b]);
 const voiced = (s, l) => { s = show(plain(s), l).replace(/〜/g, ''); return l === 'ja' ? YOMI.reduce((t, [a, b]) => t.replace(a, b), s) : s; };   // kana where a voice would misread the kanji
@@ -176,7 +184,7 @@ const chars = s => new Set(s.replace(/[^\p{L}\p{N}]/gu, ''));
 const same = (a, b) => { const x = chars(a), y = chars(b); return [...x].filter(k => y.has(k)).length / Math.min(x.size, y.size); };
 const wrongSentences = c => {
   const us = C[c.l], i = us.findIndex(u => u.id === c.u), n = c.xm.length;
-  const pool = us.flatMap((u, j) => u.v.filter(v => (c.l !== 'tw' || v.xa) && v.w !== c.w).map(v => [Math.abs(v.xm.length - n) / n * 12 + Math.abs(i - j) / 6 + Math.random() * 3, v.xm])).sort((a, b) => a[0] - b[0]);
+  const pool = us.flatMap((u, j) => [...u.v.filter(v => (c.l !== 'tw' || v.xa) && v.w !== c.w), ...(u.s || [])].map(v => [Math.abs(v.xm.length - n) / n * 12 + Math.abs(i - j) / 6 + Math.random() * 3, v.xm])).sort((a, b) => a[0] - b[0]);
   const out = []; for (const [, m] of pool) if ([c.xm, ...out].every(o => same(o, m) < .6)) { out.push(m); if (out.length === 3) break; }
   return out;
 };
@@ -190,16 +198,23 @@ const listen = (c, whole) => {
 const TWOWAY = new Set(['live', 'resume', 'suspect', 'moderate', 'estimate', 'refund', 'increase']);   // on its own a voice may say the other word
 const hearWord = c => c.l === 'tw' ? !!c.a : c.w[0] !== '〜' && !(c.l === 'en' && TWOWAY.has(c.w));
 const hearLine = c => c.l === 'tw' ? !!c.xa : !!c.x;
-const heardCards = id => shuffle(UNIT[id].v.map((_, i) => CARD[id + '.' + i]).filter(c => hearWord(c) || hearLine(c)));
-const listenTo = cs => shuffle(cs).map(c => listen(c, hearLine(c) && (!hearWord(c) || Math.random() < .6)));
-const listenUnit = id => listenTo(heardCards(id));
-const LISTEN = 15;
-const listenMix = l => {                                                  // finished units plus the next one, spread evenly
-  const ids = C[l].filter(u => u.id in S[l].done).map(u => u.id), n = nextUnit(l); if (n) ids.push(n.id);
-  const piles = shuffle(ids).map(heardCards), out = [];
-  while (out.length < LISTEN && piles.some(p => p.length)) for (const p of piles) if (p.length && out.length < LISTEN) out.push(p.pop());
-  return listenTo(out);
+/* a round: some words, more sentences, spread over the units, and first what this visit has not played yet */
+const ROUND = 15, WORDS = 5, played = {};
+const wordsOf = id => UNIT[id].v.map((_, i) => ({ c: CARD[id + '.' + i], id: 'w' + id + '.' + i })).filter(x => hearWord(x.c));
+const linesOf = id => [...UNIT[id].v.map((_, i) => ({ c: CARD[id + '.' + i], id: 's' + id + '.' + i, whole: true })).filter(x => hearLine(x.c)),
+  ...(UNIT[id].s || []).map((s, i) => ({ c: { l: UNIT[id].l, u: id, key: '', w: '', r: '', m: '', x: s.x, xr: s.xr, xm: s.xm, xa: s.a }, id: 'x' + id + '.' + i, whole: true }))];
+const deal = (piles, n) => {
+  const ps = shuffle(piles.map(p => shuffle(p).sort((a, b) => (played[a.id] || 0) - (played[b.id] || 0)))), out = [];
+  while (out.length < n && ps.some(p => p.length)) for (const p of ps) if (p.length && out.length < n) out.push(p.shift());
+  return out;
 };
+const listenRound = ids => {
+  const words = deal(ids.map(wordsOf), WORDS), taken = new Set(words.map(x => x.c.key));   // not the same word twice, alone and in its sentence
+  const out = [...words, ...deal(ids.map(id => linesOf(id).filter(x => !taken.has(x.c.key))), ROUND - words.length)];
+  for (const x of out) played[x.id] = (played[x.id] || 0) + 1;
+  return shuffle(out).map(x => listen(x.c, x.whole));
+};
+const listenMix = l => { const ids = C[l].filter(u => u.id in S[l].done).map(u => u.id), n = nextUnit(l); return listenRound(n ? [...ids, n.id] : ids); };   // finished units and the next one
 const quizUnit = id => {
   const u = UNIT[id], cs = u.v.map((_, i) => CARD[id + '.' + i]);
   const a = shuffle(cs).map(c => make(c, rnd(kinds(c))));
@@ -266,15 +281,15 @@ const replay = q => {                                                     // no 
   return b(q.l === 'tw' ? '播放錄音' : '播放') + b('慢速播放', ' data-rate=".7"');
 };
 function quiz() {
-  for (const x of Q.list.slice(Q.i, Q.i + 2)) if (x.full?.a || x.full?.xa) load(x.key.split('.')[0]).wait.catch(() => {});
+  for (const x of Q.list.slice(Q.i, Q.i + 3)) for (const f of [x.full?.a, x.full?.xa]) if (f) part(f).wait?.catch(() => {});
   const q = Q.list[Q.i], n = Q.list.length, res = Q.res;
   const opt = o => q.ol ? tag(q.l, esc(o)) : esc(o);
   let body;
   if (q.op) body = `<div class="op">${q.op.map((o, i) => `<button id="op${i}" data-op="${i}" class="${res ? (i === q.a ? 'ok' : i === res.v ? 'no' : '') : ''}" ${res ? 'disabled' : ''}>${opt(o)}</button>`).join('')}</div>`;
   else if (q.k === 'type') body = `<form id="tf" class="op"><label for="ty">你的答案</label><input id="ty" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(Q.typed || '')}" ${res ? 'disabled' : ''}>${res ? '' : '<div><button class="fill" type="submit">檢查</button></div>'}</form>`;
   else { const used = Q.used || []; body = `<div class="tok slot" aria-label="你排的句子">${used.map((x, j) => `<button data-un="${j}" ${res ? 'disabled' : ''}>${tag(q.l, esc(q.tk[x]))}</button>`).join('')}</div><div class="tok">${q.tk.map((t, x) => used.includes(x) ? '' : `<button data-tk="${x}" ${res ? 'disabled' : ''}>${tag(q.l, esc(t))}</button>`).join('')}</div>${res ? '' : `<div><button class="fill" id="chk" data-act="check" ${used.length === q.tk.length ? '' : 'disabled'}>檢查</button></div>`}`; }
-  const f = q.full, gloss = f ? `${tag(q.l, esc(f.w))}${f.r === f.w ? '' : ' ' + esc(f.r)}：${esc(f.m)}` : '';
-  const more = !res ? '' : `<div class="fb ${res.ok ? 'ok' : 'no'}" role="status"><strong>${res.ok ? '答對了' : '再記一次'}</strong>${f ? `${q.k === 'hs' ? '' : `<p>${gloss}</p>`}${f.x ? `<p>${tag(q.l, q.l === 'tw' ? esc(f.x) : mark(f.x, q.l), 'x')}</p>${f.xr ? `<p class="dim">${esc(f.xr)}</p>` : ''}<p class="dim">${esc(f.xm)}</p>` : ''}${q.k === 'hs' ? `<p>${gloss}</p>` : ''}<div class="acts">${sayBtn(q.l, f.w, f.a)}${f.x ? sayBtn(q.l, f.x, f.xa, '聽例句') : ''}</div>` : `${res.ok ? '' : `<p>正確答案：${esc(q.op[q.a])}</p>`}<p>${esc(q.e)}</p>`}<div style="margin-top:8px"><button class="fill" id="nxt" data-act="next">${Q.i + 1 < n ? '下一題' : '看結果'}</button></div></div>`;
+  const f = q.full, gloss = f?.w ? `${tag(q.l, esc(f.w))}${f.r === f.w ? '' : ' ' + esc(f.r)}：${esc(f.m)}` : '';
+  const more = !res ? '' : `<div class="fb ${res.ok ? 'ok' : 'no'}" role="status"><strong>${res.ok ? '答對了' : '再記一次'}</strong>${f ? `${q.k === 'hs' ? '' : `<p>${gloss}</p>`}${f.x ? `<p>${tag(q.l, q.l === 'tw' ? esc(f.x) : mark(f.x, q.l), 'x')}</p>${f.xr ? `<p class="dim">${esc(f.xr)}</p>` : ''}<p class="dim">${esc(f.xm)}</p>` : ''}${q.k === 'hs' && gloss ? `<p>${gloss}</p>` : ''}<div class="acts">${sayBtn(q.l, f.w, f.a)}${f.x ? sayBtn(q.l, f.x, f.xa, f.w ? '聽例句' : '聽句子') : ''}</div>` : `${res.ok ? '' : `<p>正確答案：${esc(q.op[q.a])}</p>`}<p>${esc(q.e)}</p>`}<div style="margin-top:8px"><button class="fill" id="nxt" data-act="next">${Q.i + 1 < n ? '下一題' : '看結果'}</button></div></div>`;
   app.innerHTML = `<section class="band"><div class="quiz"><div class="acts" style="justify-content:space-between"><span>${esc(Q.title)}，第 ${Q.i + 1} / ${n} 題</span><button class="say" id="quit" data-act="quit">離開</button></div><div class="bar"><i style="width:${(Q.i + (res ? 1 : 0)) / n * 100}%"></i></div><p class="dim">${esc(q.h)}</p>${q.say ? `<div class="acts">${replay(q)}</div>` : ''}${q.p ? `<p class="p">${q.pl ? tag(q.l, esc(q.p)) : esc(q.p)}</p>` : ''}${q.s ? `<p class="dim">${esc(q.s)}</p>` : ''}${body}${more}</div></section>`;
   const t = document.getElementById(res ? 'nxt' : q.k === 'type' ? 'ty' : '');
   t?.focus({ preventScroll: !res });
@@ -340,7 +355,7 @@ app.addEventListener('click', e => {
   if (d.act === 'export') return exportAll();
   if (d.act === 'import') return document.getElementById('impf').click();
   if (d.act === 'practice') return begin({ mode: 'unit', unit: view.id, title: UNIT[view.id].t, list: quizUnit(view.id) });
-  if (d.act === 'listen') return begin({ mode: 'listen', unit: d.u || '', title: d.u ? UNIT[d.u].t + '聽力' : '聽力練習', list: d.u ? listenUnit(d.u) : listenMix(L) });
+  if (d.act === 'listen') return begin({ mode: 'listen', unit: d.u || '', title: d.u ? UNIT[d.u].t + '聽力' : '聽力練習', list: d.u ? listenRound([d.u]) : listenMix(L) });
   if (d.act === 'review') return begin({ mode: 'review', title: '複習', list: shuffle(due(L)).slice(0, 20).map(k => make(CARD[k], rnd(kinds(CARD[k])))) });
   if (d.act === 'exam') return begin({ mode: 'exam', title: LV[d.lv] + '級測', lv: +d.lv, miss: [], list: examSet(L, +d.lv) });
   if (d.act === 'place') return begin({ mode: 'place', title: '分級測驗', lv: 1, list: placeSet(L, 1) });

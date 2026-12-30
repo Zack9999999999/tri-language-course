@@ -1,6 +1,6 @@
 import fs from 'fs';
 const rd=f=>JSON.parse(fs.readFileSync('course/data/'+f));
-const files=['moe-raw.json','moe-more.json','moe-cross.json','moe-extra.json','moe-extra2.json','moe-new.json','moe-fix.json'].filter(f=>fs.existsSync('course/data/'+f));
+const files=['moe-raw.json','moe-more.json','moe-cross.json','moe-listen.json','moe-extra.json','moe-extra2.json','moe-new.json','moe-fix.json'].filter(f=>fs.existsSync('course/data/'+f));
 const map={};
 const han=s=>[...s.normalize('NFC')].filter(c=>/\p{Script=Han}/u.test(c));
 const syl=s=>s.normalize('NFC').toLowerCase().split(/[^\p{L}\p{M}]+/u).filter(Boolean);

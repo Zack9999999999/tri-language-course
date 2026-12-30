@@ -1,7 +1,7 @@
 import fs from 'fs';
 import {createHash} from 'crypto';
 const rd=f=>JSON.parse(fs.readFileSync('course/data/'+f));
-const moe={};for(const f of ['moe-fix.json','moe-new.json','moe-extra2.json','moe-extra.json','moe-raw.json','moe-more.json','moe-cross.json'])for(const x of rd(f))for(const e of x.e)moe[e.id]=e;
+const moe={};for(const f of ['moe-fix.json','moe-new.json','moe-extra2.json','moe-extra.json','moe-raw.json','moe-more.json','moe-cross.json','moe-listen.json'])for(const x of rd(f))for(const e of x.e)moe[e.id]=e;
 const nh=s=>[...s].filter(c=>/\p{Script=Han}/u.test(c)).length,ns=s=>s.split(/[^\p{L}\p{M}]+/u).filter(Boolean).length;
 const alt=e=>{const p=e.pr.split(" ");return p.length===2&&ns(p[0])===nh(e.hw)&&ns(p[1])===nh(e.hw)?p.join(" / "):e.pr};
 let err=0,mute=0;const E=(...a)=>{err++;console.log('!',...a)};
@@ -38,13 +38,26 @@ for(const L of ['en','ja','tw']){
   U.sort((a,b)=>a.lv-b.lv); // stable: old units first, new ones after them in each level
   const seen={};for(const x of U){if(seen[x.id])E('dup id',x.id);seen[x.id]=1;for(const v of x.v){const k='w '+v.w+(L==='en'?'':' '+v.r);if(seen[k])console.log('repeat',L,v.w,seen[k],x.id);seen[k]=x.id}}
   for(const x of U){if(x.v.length<12)E(x.id,'vocab',x.v.length);if(x.q.length!==3)E(x.id,'q',x.q.length)}
-  if(L==='tw')for(const x of U){ // one MP3 per unit: the recordings back to back, bytes unchanged; "unit:start:length" finds each
-    const parts=[];let at=0;
-    for(const v of x.v)for(const k of ['a','xa'])if(v[k]){const b=fs.readFileSync('course/data/audio/'+v[k]);v[k]=x.id+':'+at+':'+b.length;at+=b.length;parts.push(b)}
-    if(!parts.length)continue;
-    fs.mkdirSync('course/site/audio',{recursive:true});fs.writeFileSync('course/site/audio/'+x.id+'.mp3',Buffer.concat(parts))}
+  if(L==='tw'){ // extra sentences for the listening practice, kept apart from the unit's words
+    const own=new Set(U.flatMap(x=>x.v.map(v=>v.x)));let t;
+    fs.readFileSync('course/src/tw-listen.txt','utf8').split(/\r?\n/).forEach((l,n)=>{
+      if(!l.trim()||l[0]===';')return;const at='tw-listen:'+(n+1),p=l.slice(2).split('|');
+      if(l[0]==='#'){t=U.find(x=>x.id===p[0]);if(!t)E(at,'no unit',l);else t.s=[];return}
+      const [id,ix]=p[0].split(':'),e=moe[id],q=ix===undefined?e&&[e.hw,alt(e),p[2],e.au]:e?.ex[+ix];
+      if(l[0]!=='l'||!q||q[0]!==p[1]||!q[2]||(ix===undefined)!==(p.length===3))return E(at,'does not match the dictionary',l);
+      if(own.has(q[0]))return E(at,'used twice',q[0]);own.add(q[0]);
+      const a=(ix===undefined?'w':'x')+q[3].match(/([^/]+)\.mp3$/)[1].replace(/\W/g,'_')+'.mp3';
+      if(!fs.existsSync('course/data/audio/'+a)){mute++;return}
+      t.s.push({x:q[0],xr:q[1],xm:q[2].replace(/^\(|\)$/g,''),a})});
+    for(const x of U)if((x.s?.length||0)<10)console.log('few listening sentences',x.id,x.s?.length||0);
+    fs.mkdirSync('course/site/audio',{recursive:true});
+    const pack=(name,list,keys)=>{ // the recordings back to back, bytes unchanged; "pack:start:length" finds each
+      const parts=[];let at=0;
+      for(const v of list)for(const k of keys)if(v[k]){const b=fs.readFileSync('course/data/audio/'+v[k]);v[k]=name+':'+at+':'+b.length;at+=b.length;parts.push(b)}
+      if(parts.length)fs.writeFileSync('course/site/audio/'+name+'.mp3',Buffer.concat(parts))};
+    for(const x of U){pack(x.id,x.v,['a','xa']);pack(x.id+'x',x.s||[],['a'])}}
   fs.writeFileSync(`course/site/data-${L}.js`,`(window.COURSE??={}).${L}=[\n`+U.map(x=>JSON.stringify(x)).join(',\n')+'\n];\n'+(L==='ja'?`window.YOMI=${JSON.stringify(YOMI.map(y=>[y.a,y.b]))};\n`:''));
-  console.log(L,'units',U.length,'vocab',U.reduce((a,x)=>a+x.v.length,0),'q',U.reduce((a,x)=>a+x.q.length,0),'dialogue lines',U.reduce((a,x)=>a+x.d.length,0));
+  console.log(L,'units',U.length,'vocab',U.reduce((a,x)=>a+x.v.length,0),'q',U.reduce((a,x)=>a+x.q.length,0),'dialogue lines',U.reduce((a,x)=>a+x.d.length,0),...(L==='tw'?['listening',U.reduce((a,x)=>a+(x.s?.length||0),0)]:[]));
 }
 for(const y of YOMI)if(!y.n)E('yomi rule never used',y.a);
 // stamp the scripts with a hash of their content, so a browser never mixes an old file with a new one
