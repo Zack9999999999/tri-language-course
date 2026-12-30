@@ -1,6 +1,6 @@
 // Fetches the CC BY-ND recordings used by the course, unchanged, and records which file belongs to which entry.
 import fs from 'fs';
-const m={};for(const f of ['moe-fix.json','moe-new.json','moe-extra2.json','moe-extra.json','moe-raw.json'])for(const x of JSON.parse(fs.readFileSync('course/data/'+f)))for(const e of x.e)m[e.id]=e;
+const m={};for(const f of ['moe-fix.json','moe-new.json','moe-extra2.json','moe-extra.json','moe-raw.json','moe-more.json'])for(const x of JSON.parse(fs.readFileSync('course/data/'+f)))for(const e of x.e)m[e.id]=e;
 global.window={};(0,eval)(fs.readFileSync('course/site/data-tw.js','utf8'));
 const jobs=new Map();
 for(const u of window.COURSE.tw)for(const v of u.v){const e=m[v.id],q=e.ex.find(q=>q[0]===v.x);

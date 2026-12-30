@@ -1,6 +1,6 @@
 import fs from 'fs';
 const rd=f=>JSON.parse(fs.readFileSync('course/data/'+f));
-const moe={};for(const f of ['moe-fix.json','moe-new.json','moe-extra2.json','moe-extra.json','moe-raw.json'])for(const x of rd(f))for(const e of x.e)moe[e.id]=e;
+const moe={};for(const f of ['moe-fix.json','moe-new.json','moe-extra2.json','moe-extra.json','moe-raw.json','moe-more.json'])for(const x of rd(f))for(const e of x.e)moe[e.id]=e;
 const nh=s=>[...s].filter(c=>/\p{Script=Han}/u.test(c)).length,ns=s=>s.split(/[^\p{L}\p{M}]+/u).filter(Boolean).length;
 const alt=e=>{const p=e.pr.split(" ");return p.length===2&&ns(p[0])===nh(e.hw)&&ns(p[1])===nh(e.hw)?p.join(" / "):e.pr};
 let err=0,mute=0;const E=(...a)=>{err++;console.log('!',...a)};
@@ -29,7 +29,7 @@ for(const L of ['en','ja','tw']){
     else E(at,'unknown',l)});
   U.sort((a,b)=>a.lv-b.lv); // stable: old units first, new ones after them in each level
   const seen={};for(const x of U){if(seen[x.id])E('dup id',x.id);seen[x.id]=1;for(const v of x.v){const k='w '+v.w+(L==='en'?'':' '+v.r);if(seen[k])console.log('repeat',L,v.w,seen[k],x.id);seen[k]=x.id}}
-  for(const x of U){if(x.v.length<8)E(x.id,'vocab',x.v.length);if(x.q.length!==3)E(x.id,'q',x.q.length)}
+  for(const x of U){if(x.v.length<12)E(x.id,'vocab',x.v.length);if(x.q.length!==3)E(x.id,'q',x.q.length)}
   if(L==='tw')for(const x of U){ // one MP3 per unit: the recordings back to back, bytes unchanged; "unit:start:length" finds each
     const parts=[];let at=0;
     for(const v of x.v)for(const k of ['a','xa'])if(v[k]){const b=fs.readFileSync('course/data/audio/'+v[k]);v[k]=x.id+':'+at+':'+b.length;at+=b.length;parts.push(b)}

@@ -7,6 +7,10 @@ v thanks|θæŋks|謝謝|{Thanks} for your help.|謝謝你幫忙。
 v sorry|ˈsɑri|抱歉、難過|I'm {sorry} I'm late.|抱歉我遲到了。
 v please|pliz|請|One coffee, {please}.|請給我一杯咖啡。
 v goodbye|ˌɡʊdˈbaɪ|再見|She said {goodbye} and left.|她說了再見就離開了。
+v afternoon|ˌæftərˈnun|下午|Good {afternoon}, Mr. Lee.|李先生，午安。
+v evening|ˈivnɪŋ|傍晚；晚上|Good {evening}! Please come in.|晚上好！請進。
+v welcome|ˈwɛlkəm|歡迎|{Welcome} to our home!|歡迎來我們家！
+v meet|mit|見面；認識|Let's {meet} at the station.|我們在車站見面吧。
 g How are you? 怎麼回|多半只是打招呼，簡短回答再反問就好：Good, and you? 不必詳細報告近況，也不一定要說 I'm fine, thank you, and you?
 g Excuse me 和 Sorry|要引起注意、借過用 Excuse me；做錯事、撞到人用 Sorry。沒聽清楚時說 Sorry? 或 Pardon?，語調上揚。
 d A|Hi, I'm Leo. Nice to meet you.||嗨，我是 Leo，很高興認識你。
@@ -29,6 +33,10 @@ v name|neɪm|名字|What's your {name}?|你叫什麼名字？
 v friend|frɛnd|朋友|This is my {friend}, Ken.|這是我朋友 Ken。
 v job|dʒɑb|工作|I love my {job}.|我很喜歡我的工作。
 v married|ˈmærid|已婚的|They are {married} with two kids.|他們已婚，有兩個小孩。
+v doctor|ˈdɑktər|醫生|My mother is a {doctor}.|我媽媽是醫生。
+v country|ˈkʌntri|國家|What {country} are you from?|你來自哪個國家？
+v single|ˈsɪŋɡəl|單身的|My brother is still {single}.|我哥哥還單身。
+v company|ˈkʌmpəni|公司|I work for a small {company}.|我在一家小公司上班。
 g am、is、are|I am、you/we/they are、he/she/it is。否定加 not：I'm not、he isn't、they aren't。問句把 be 動詞移到前面：Are you a student?
 g 職業前要加 a 或 an|中文說「我是老師」，英文要說 I'm a teacher。母音發音開頭用 an：an engineer、an hour（h 不發音）。
 g 一句話只要一個主要動詞|不說 I am live in Taipei，說 I live in Taipei。有一般動詞就不加 be 動詞。
@@ -52,6 +60,10 @@ v change|tʃeɪndʒ|找零、零錢|Here's your {change}.|這是找您的零錢�
 v receipt|rɪˈsit|收據|Can I have a {receipt}, please?|可以給我收據嗎？
 v size|saɪz|尺寸|Do you have a smaller {size}?|有小一點的尺寸嗎？
 v try on|traɪ ɑn|試穿|Can I {try on} these shoes?|我可以試穿這雙鞋嗎？
+v dollar|ˈdɑlər|元（美元）|It's only one {dollar}.|只要一美元。
+v credit card|ˈkrɛdɪt ˌkɑrd|信用卡|Can I pay by {credit card}?|可以刷卡嗎？
+v shop|ʃɑp|商店|The {shop} opens at ten.|那間店十點開門。
+v buy|baɪ|買|I want to {buy} a hat.|我想買一頂帽子。
 g 十幾和幾十|thirteen 的重音在後，thirty 的重音在前，而且尾音沒有 n。聽不清楚就確認：One three or three zero?
 g 價錢的念法|$12.50 念 twelve fifty 或 twelve dollars and fifty cents。$300 是 three hundred dollars，hundred 不加 s。
 g this、that、these、those|近的單數 this、複數 these；遠的單數 that、複數 those。鞋子、褲子是複數：these shoes。
@@ -75,6 +87,10 @@ v wallet|ˈwɑlɪt|錢包、皮夾|Your {wallet} is on the table.|你的錢包�
 v under|ˈʌndər|在……下面|The cat is {under} the bed.|貓在床底下。
 v next to|ˈnɛkst tə|在……旁邊|The bank is {next to} the park.|銀行在公園旁邊。
 v there is|ðɛr ɪz|（某處）有|{There is} a dog in the yard.|院子裡有一隻狗。
+v brother|ˈbrʌðər|兄弟|I have one older {brother}.|我有一個哥哥。
+v baby|ˈbeɪbi|嬰兒|The {baby} is sleeping.|寶寶在睡覺。
+v house|haʊs|房子|Their {house} has a big garden.|他們的房子有個大花園。
+v bag|bæɡ|包包|My {bag} is on the chair.|我的包包在椅子上。
 g have 和 there is|某人擁有用 have/has：I have two sisters. 某處存在用 there is/are：There are two parks here. 不說 Here have two parks.
 g 複數的 s|兩個以上要加 s：two brothers。不規則：child→children、person→people、man→men。
 g 英文的親戚比較籠統|cousin 包括所有堂表兄弟姊妹，uncle 包括伯伯、叔叔、舅舅、姑丈、姨丈，不必硬翻出細節。
@@ -98,6 +114,10 @@ v laundry|ˈlɔndri|洗衣|He does the {laundry} on Sundays.|他星期天洗衣�
 v tired|ˈtaɪərd|疲倦的|I'm always {tired} after work.|我下班後總是很累。
 v exercise|ˈɛksərˌsaɪz|運動|My father {exercises} three times a week.|我爸爸一週運動三次。
 v go to bed|ˌɡoʊ tə ˈbɛd|上床睡覺|I {go to bed} around midnight.|我大約午夜睡覺。
+v wake up|ˌweɪk ˈʌp|醒來|I {wake up} at six every day.|我每天六點醒來。
+v shower|ˈʃaʊər|淋浴|I take a {shower} before bed.|我睡前會洗澡。
+v early|ˈɜrli|早|She always gets up {early}.|她總是早起。
+v late|leɪt|遲到的；晚|Don't be {late} for work.|上班別遲到。
 g 第三人稱單數加 s|I work → she works；go→goes；study→studies；have→has。否定和問句用 does，動詞回到原形：She doesn't work here.
 g 頻率副詞的位置|放在一般動詞前、be 動詞後：I often cook. He is always late. 由多到少：always、usually、often、sometimes、rarely、never。
 g 時間介系詞|at 接時刻（at seven），on 接星期和日期（on Monday），in 接月份、年份和上下午（in May、in the morning）。
@@ -121,6 +141,10 @@ v spicy|ˈspaɪsi|辣的|Is this soup {spicy}?|這湯會辣嗎？
 v check|tʃɛk|帳單（美式）|Can we get the {check}, please?|麻煩結帳。
 v leftovers|ˈlɛftˌoʊvərz|剩菜|Can I take the {leftovers} home?|剩菜可以帶回家嗎？
 v reservation|ˌrɛzərˈveɪʃn|訂位|I have a {reservation} for two.|我有訂兩位。
+v dessert|dɪˈzɜrt|甜點|Would you like some {dessert}?|要來點甜點嗎？
+v drink|drɪŋk|喝；飲料|What would you like to {drink}?|您想喝什麼？
+v delicious|dɪˈlɪʃəs|美味的|The soup is {delicious}.|這湯很好喝。
+v waiter|ˈweɪtər|服務生|Ask the {waiter} for some water.|跟服務生要點水。
 g 點餐的客氣說法|I'd like the salmon, please. 或 Can I get the salmon? 比 I want 或 Give me 有禮貌。
 g for here or to go|內用或外帶：For here or to go? 英式說 Eat in or take away? 外帶 take out 也常見。
 g 小費|美國餐廳內用一般會給小費，常見約 15% 到 20%。帳單上已列 service charge 或 gratuity 時，先確認是否還要另外給。
@@ -144,6 +168,10 @@ v transfer|trænsˈfɜr|轉乘|You need to {transfer} at Central Station.|你要
 v get off|ɡɛt ˈɔf|下車（公車、火車）|{Get off} at the next stop.|下一站下車。
 v miss|mɪs|錯過；想念|Hurry, or we'll {miss} the bus!|快點，不然會錯過公車！
 v lost|lɔst|迷路的|I think we're {lost}.|我想我們迷路了。
+v turn|tɜrn|轉彎|{Turn} right at the bank.|在銀行右轉。
+v bus stop|ˈbʌs ˌstɑp|公車站|Where's the nearest {bus stop}?|最近的公車站在哪裡？
+v map|mæp|地圖|Could you show me on the {map}?|可以在地圖上指給我看嗎？
+v block|blɑk|街區|It's two {blocks} from here.|離這裡兩個街口。
 g 間接問句的語序|Where is the station? 是直接問。Could you tell me where the station is? 比較禮貌，但後半是主詞在前，不倒裝。
 g get on 和 get in|公車、火車、飛機用 get on/off；汽車、計程車用 get in/out of。
 g 方位介系詞|on the left（在左邊）、at the corner（在轉角處）、between A and B（A 和 B 之間）、across from（對面）。
@@ -167,6 +195,10 @@ v join|dʒɔɪn|加入|Would you like to {join} us for dinner?|要不要和我�
 v reschedule|ˌriˈskɛdʒul|改期|Can we {reschedule} the meeting?|會議可以改期嗎？
 v pick up|ˌpɪk ˈʌp|接（人）；拿|I'll {pick} you {up} at six.|我六點去接你。
 v sounds good|ˌsaʊndz ˈɡʊd|聽起來不錯|Dinner at seven? {Sounds good}!|七點吃晚餐？聽起來不錯！
+v invite|ɪnˈvaɪt|邀請|She {invited} me to her wedding.|她邀請我參加她的婚禮。
+v cancel|ˈkænsəl|取消|We had to {cancel} the party.|我們不得不取消派對。
+v maybe|ˈmeɪbi|也許|{Maybe} we can go next week.|也許我們下週可以去。
+v meeting|ˈmitɪŋ|會議|I have a {meeting} at three.|我三點要開會。
 g be going to 和 will|事先決定的計畫用 be going to：I'm going to visit my aunt. 當下決定或承諾用 will：I'll help you.
 g 現在進行式說未來|已經安排好的事常用進行式：I'm meeting Tom tomorrow.
 g 婉拒的三步驟|感謝＋理由＋下次再約：Thanks for asking, but I have plans. Maybe next time? 只說 No 會顯得冷淡。
@@ -190,6 +222,10 @@ v finally|ˈfaɪnəli|終於|We {finally} found the hotel.|我們終於找到飯
 v used to|ˈjus tə|過去常常、以前是|I {used to} live in London.|我以前住在倫敦。
 v embarrassed|ɪmˈbærəst|尷尬的|I was so {embarrassed}!|我超尷尬的！
 v trip|trɪp|旅行|How was your {trip} to Korea?|你的韓國之旅怎麼樣？
+v arrive|əˈraɪv|抵達|We {arrived} two hours late.|我們晚了兩小時才到。
+v remember|rɪˈmɛmbər|記得|I don't {remember} his name.|我不記得他的名字。
+v surprise|sərˈpraɪz|驚喜|The party was a big {surprise}.|那場派對是個大驚喜。
+v break down|ˌbreɪk ˈdaʊn|故障、拋錨|Our car {broke down} on the way.|我們的車在半路拋錨了。
 g 過去式|規則動詞加 ed，不規則要記：go→went、buy→bought、see→saw、take→took。問句和否定用 did，動詞回原形：Did you go? I didn't go.
 g 過去進行式當背景|I was taking a shower when the phone rang. 背景用 was/were + ing，突然發生的用過去式。
 g ed 和 ing 形容詞|人的感受用 ed：I'm bored. 事物的特質用 ing：The movie is boring. 說 I'm boring 就變成「我很無趣」。
@@ -213,6 +249,10 @@ v customs|ˈkʌstəmz|海關|It took an hour to get through {customs}.|過海關
 v check in|ˌtʃɛk ˈɪn|報到、入住|What time can we {check in}?|我們幾點可以入住？
 v deposit|dɪˈpɑzɪt|押金、訂金|You need to pay a {deposit}.|您需要付押金。
 v towel|ˈtaʊəl|毛巾|Could we have two more {towels}?|可以再給我們兩條毛巾嗎？
+v passport|ˈpæsˌpɔrt|護照|Don't forget your {passport}.|別忘了你的護照。
+v gate|ɡeɪt|登機門|Please go to {gate} twelve.|請到十二號登機門。
+v suitcase|ˈsutˌkeɪs|行李箱|My {suitcase} is too heavy.|我的行李箱太重了。
+v front desk|ˌfrʌnt ˈdɛsk|櫃檯|Please ask at the {front desk}.|請到櫃檯詢問。
 g 入境常見問答|What's the purpose of your visit? 答 I'm here on vacation / on business. How long will you be staying? 答 Five days. 簡短誠實就好。
 g luggage 不可數|不說 two luggages，說 two pieces of luggage 或 two bags。advice、information、furniture 也不可數。
 g 有禮貌地反映問題|I'm afraid the air conditioner isn't working. Could someone take a look? 用 I'm afraid 緩和語氣。
@@ -236,6 +276,10 @@ v symptom|ˈsɪmptəm|症狀|When did your {symptoms} start?|你的症狀什麼�
 v dizzy|ˈdɪzi|頭暈的|I feel {dizzy} when I stand up.|我站起來時會頭暈。
 v hurt|hɜrt|疼痛；受傷|My back {hurts}.|我背痛。
 v insurance|ɪnˈʃʊrəns|保險|Do you have travel {insurance}?|你有旅遊保險嗎？
+v cough|kɔf|咳嗽|I've had a {cough} for a week.|我咳嗽一個星期了。
+v medicine|ˈmɛdəsən|藥|Take this {medicine} after meals.|這個藥飯後吃。
+v allergy|ˈælərdʒi|過敏|Do you have any {allergies}?|你對什麼過敏嗎？
+v rest|rɛst|休息|You need to get some {rest}.|你需要休息一下。
 g 說哪裡痛|固定名詞：headache、stomachache、toothache。其他用 My ... hurts：My knee hurts.
 g should 和 had better|You should see a doctor 是建議；You'd better see a doctor 帶有「不然會有麻煩」的警告，對長輩或客戶少用。
 g 吃藥用 take|take medicine、take a pill，不說 eat medicine。
@@ -259,6 +303,10 @@ v prefer|prɪˈfɜr|比較喜歡|I {prefer} tea to coffee.|比起咖啡我更喜
 v discount|ˈdɪsˌkaʊnt|折扣|Is there a student {discount}?|有學生折扣嗎？
 v broken|ˈbroʊkən|壞掉的|The zipper is {broken}.|拉鍊壞了。
 v worth|wɜrθ|值得|It's {worth} trying.|值得一試。
+v brand|brænd|品牌|Which {brand} do you like?|你喜歡哪個品牌？
+v compare|kəmˈpɛr|比較|Let's {compare} the prices first.|我們先比較價錢。
+v warranty|ˈwɔrənti|保固|It comes with a two-year {warranty}.|它有兩年保固。
+v useful|ˈjusfəl|有用的|This bag is really {useful}.|這個包包很實用。
 g 比較級和最高級|短字加 er/est：cheap→cheaper→cheapest；長字用 more/most：more expensive。不規則：good→better→best、bad→worse→worst。
 g 不要重複比較|不說 more cheaper。要加強用 much 或 a lot：much cheaper。
 g as...as|This one is as good as that one（一樣好）。否定 not as expensive as（沒有那麼貴）是客氣又好用的說法。
@@ -282,6 +330,10 @@ v recently|ˈrisntli|最近|Have you seen any good movies {recently}?|你最近�
 v improve|ɪmˈpruv|改善、進步|Your English has {improved} a lot.|你的英文進步很多。
 v experience|ɪkˈspɪriəns|經驗|She has five years of {experience}.|她有五年經驗。
 v so far|ˌsoʊ ˈfɑr|到目前為止|{So far}, everything has gone well.|到目前為止一切順利。
+v just|dʒʌst|剛剛|I've {just} finished dinner.|我剛吃完晚餐。
+v lately|ˈleɪtli|最近|Have you seen her {lately}?|你最近有見到她嗎？
+v before|bɪˈfɔr|以前|I've never been here {before}.|我以前沒來過這裡。
+v still|stɪl|仍然|She {still} hasn't replied.|她仍然沒有回覆。
 g 完成式和過去式|有明確過去時間用過去式：I saw it yesterday. 沒說時間、強調經驗或影響用完成式：I've seen it. 不說 I have seen it yesterday.
 g for 和 since|for 接一段時間（for three years），since 接起點（since 2020、since I was a child）。
 g been to 和 gone to|She has been to Paris 是去過、已經回來；She has gone to Paris 是去了、還沒回來。
@@ -305,6 +357,10 @@ v regarding|rɪˈɡɑrdɪŋ|關於|I have a question {regarding} the invoice.|�
 v appreciate|əˈpriʃiˌeɪt|感謝|I'd {appreciate} your quick reply.|若能盡快回覆，我會很感激。
 v convenience|kənˈviniəns|方便|Please reply at your earliest {convenience}.|請在您方便時儘早回覆。
 v apologize|əˈpɑləˌdʒaɪz|道歉|We {apologize} for the delay.|我們為延誤致歉。
+v schedule|ˈskɛdʒul|時程、行程|Here is the new {schedule}.|這是新的時程。
+v invoice|ˈɪnvɔɪs|請款單、發票|Please send me the {invoice}.|請把請款單寄給我。
+v forward|ˈfɔrwərd|轉寄|I'll {forward} you her email.|我會把她的信轉寄給你。
+v urgent|ˈɜrdʒənt|緊急的|This request is {urgent}.|這個請求很緊急。
 g 一封好信的結構|第一句說目的（I'm writing to...），中間給必要資訊，最後說清楚要對方做什麼和期限。
 g 讓請求更客氣|Send me the file → Could you send me the file? → Would you mind sending me the file? mind 後面接 ing。
 g 結尾用語|正式：Sincerely、Best regards。一般：Best、Thanks。看到 Please advise 表示請對方給指示。
@@ -327,6 +383,10 @@ v chance|tʃæns|機會；可能性|If I had the {chance}, I'd study abroad.|如
 v instead|ɪnˈstɛd|反而、改為|Let's take the train {instead}.|我們改搭火車吧。
 v otherwise|ˈʌðərˌwaɪz|否則|Leave now; {otherwise}, you'll be late.|現在就走，否則會遲到。
 v in case|ɪn ˈkeɪs|以防萬一|Take an umbrella {in case} it rains.|帶把傘以防下雨。
+v suppose|səˈpoʊz|假設|{Suppose} you won the lottery.|假設你中了樂透。
+v imagine|ɪˈmædʒən|想像|{Imagine} living by the sea.|想像一下住在海邊。
+v mistake|mɪˈsteɪk|錯誤|I made a big {mistake}.|我犯了個大錯。
+v advice|ədˈvaɪs|建議、忠告|I should have taken your {advice}.|我當初該聽你的建議。
 g 三種條件句|可能發生：If it rains, I'll stay. 與現在事實相反：If I were rich, I'd travel. 與過去事實相反：If I had known, I would have called.
 g if 子句不放 will|表示未來條件時用現在式：If you see him（不是 will see）, tell him.
 g wish 往過去退一步|對現在不滿用過去式：I wish I were taller. 對過去遺憾用過去完成式：I wish I had studied.
@@ -350,6 +410,10 @@ v look forward to|lʊk ˈfɔrwərd tə|期待|I {look forward to} seeing you.|�
 v get along with|ɡɛt əˈlɔŋ wɪð|與……相處|She {gets along with} everyone.|她和每個人都處得來。
 v turn down|tɜrn ˈdaʊn|拒絕；轉小聲|He {turned down} the job offer.|他拒絕了那份工作。
 v come up with|kʌm ˈʌp wɪð|想出（點子）|Who {came up with} this idea?|這點子是誰想出來的？
+v look after|ˌlʊk ˈæftər|照顧|Can you {look after} my cat?|你可以照顧我的貓嗎？
+v bring up|ˌbrɪŋ ˈʌp|提起（話題）；養育|Don't {bring up} work at dinner.|吃晚餐時別提工作。
+v call off|ˌkɔl ˈɔf|取消|They {called off} the game.|他們取消了比賽。
+v take over|ˌteɪk ˈoʊvər|接手|Who will {take over} the project?|誰會接手這個專案？
 g 受詞放哪裡|可分開的：turn down the offer 或 turn the offer down。受詞是代名詞一定要放中間：turn it down，不說 turn down it。
 g look forward to 接 ing|這裡的 to 是介系詞：looking forward to meeting you。be used to、object to 也一樣。
 g 用整句記|同一個片語常有多個意思，turn down 可以是拒絕，也可以是把音量調小。連例句一起記才不會混淆。
@@ -373,6 +437,10 @@ v clarify|ˈklɛrəˌfaɪ|澄清|Could you {clarify} what you mean?|可以說明
 v feasible|ˈfizəbl|可行的|Is this plan {feasible} in two weeks?|這個計畫兩週內可行嗎？
 v priority|praɪˈɔrəti|優先事項|Safety is our top {priority}.|安全是我們的首要考量。
 v consensus|kənˈsɛnsəs|共識|We finally reached a {consensus}.|我們終於達成共識。
+v proposal|prəˈpoʊzəl|提案|Everyone liked her {proposal}.|大家都喜歡她的提案。
+v oppose|əˈpoʊz|反對|Few people {oppose} the plan.|很少人反對這項計畫。
+v postpone|poʊstˈpoʊn|延後|Let's {postpone} the decision.|我們延後決定吧。
+v alternative|ɔlˈtɜrnətɪv|替代方案|Is there a cheaper {alternative}?|有更便宜的替代方案嗎？
 g suggest 的句型|suggest doing 或 suggest that we (should) do。不說 suggest me to do。
 g agree 本身就是動詞|I agree，不說 I am agree。同意人用 with，同意提案用 to，對議題意見一致用 on。
 g 有禮貌地打斷|Sorry to interrupt, but...；Can I jump in here?；If I could just add something...
@@ -396,6 +464,10 @@ v unfortunately|ʌnˈfɔrtʃənətli|很遺憾|{Unfortunately}, we can't offer a
 v reluctant|rɪˈlʌktənt|不情願的|He was {reluctant} to share the news.|他不太願意透露消息。
 v to be honest|tə bi ˈɑnɪst|老實說|{To be honest}, I didn't enjoy the film.|老實說，我不喜歡那部電影。
 v with all due respect|wɪð ɔl ˌdu rɪˈspɛkt|恕我直言|{With all due respect}, I disagree.|恕我直言，我不同意。
+v somewhat|ˈsʌmˌwʌt|有些、稍微|I was {somewhat} surprised.|我有些驚訝。
+v hesitate|ˈhɛzəˌteɪt|猶豫|Don't {hesitate} to ask.|儘管問，別猶豫。
+v awkward|ˈɔkwərd|尷尬的|There was an {awkward} silence.|現場一陣尷尬的沉默。
+v would you mind|ˌwʊd jə ˈmaɪnd|您介意……嗎|{Would you mind} closing the window?|您介意關上窗戶嗎？
 g 拉開距離就是禮貌|過去式和進行式會變客氣：I was wondering if you could help. 比 I want you to help 柔和得多。
 g 把「你錯了」變成「有個問題」|You made a mistake → There seems to be a mistake here. 主詞換成事情，減少指責感。
 g 聽懂英式含蓄|Quite good 可能只是「還可以」；That's an interesting idea 可能是保留。要配合語氣和情境判斷。
@@ -419,6 +491,10 @@ v crowded|ˈkraʊdɪd|擁擠的|The market gets {crowded} on weekends.|市場週
 v remind|rɪˈmaɪnd|使想起；提醒|This song {reminds} me of my childhood.|這首歌讓我想起童年。
 v consist of|kənˈsɪst əv|由……組成|The team {consists of} five members.|團隊由五個人組成。
 v stand out|ˌstænd ˈaʊt|突出|Her work really {stands out}.|她的作品非常突出。
+v landscape|ˈlændˌskeɪp|風景|The {landscape} took my breath away.|那風景令人屏息。
+v historic|hɪˈstɔrɪk|有歷史意義的|We stayed in a {historic} hotel.|我們住在一間有歷史的飯店。
+v surround|səˈraʊnd|環繞|The lake is {surrounded} by hills.|湖被山丘環繞。
+v specialty|ˈspɛʃəlti|招牌菜；專長|Beef noodles are their {specialty}.|牛肉麵是他們的招牌菜。
 g who、which、that|人用 who，事物用 which，限定用法中兩者都可換成 that。受格可省略：the book (that) I bought。
 g 逗號改變意思|My brother who lives in Osaka 暗示有好幾個兄弟；My brother, who lives in Osaka, 表示只有一個，逗號內只是補充，不能用 that。
 g remind 的搭配|remind A of B（使 A 想起 B）；remind A to do（提醒 A 去做）。
@@ -442,6 +518,10 @@ v significant|sɪɡˈnɪfɪkənt|顯著的、重要的|There was a {significant}
 v survey|ˈsɜrˌveɪ|調查|The {survey} covered 2,000 people.|這項調查涵蓋兩千人。
 v cause|kɔz|造成；原因|Heavy rain {caused} the delay.|大雨造成延誤。
 v estimate|ˈɛstəˌmeɪt|估計|Experts {estimate} that costs will double.|專家估計成本會加倍。
+v average|ˈævərɪdʒ|平均|The {average} rent is rising.|平均房租正在上漲。
+v source|sɔrs|來源|Always check the {source}.|一定要查證來源。
+v percentage|pərˈsɛntɪdʒ|百分比、比例|A small {percentage} said no.|只有一小部分的人說不。
+v trend|trɛnd|趨勢|This {trend} may not last.|這個趨勢可能不會持久。
 g by 和 to 差很多|increased by 10% 是增加了 10%；increased to 10% 是增加到 10%。
 g 百分點|從 20% 升到 25% 是上升五個百分點（five percentage points），但增幅是 25%。
 g 相關不等於因果|is linked to、is associated with 只說有關聯；causes、leads to 才主張因果。讀新聞時要分清楚。
@@ -464,6 +544,10 @@ v on the fence|ˌɑn ðə ˈfɛns|猶豫不決|I'm still {on the fence} about mo
 v bite the bullet|ˌbaɪt ðə ˈbʊlɪt|咬牙面對|I finally {bit the bullet} and saw the dentist.|我終於咬牙去看了牙醫。
 v once in a blue moon|ˌwʌns ɪn ə ˌblu ˈmun|極少、千載難逢|He calls {once in a blue moon}.|他難得才打一次電話。
 v get the ball rolling|ˌɡɛt ðə bɔl ˈroʊlɪŋ|開始進行|Let's {get the ball rolling}.|我們開始動起來吧。
+v break the ice|ˌbreɪk ði ˈaɪs|打破僵局|A joke can {break the ice}.|一個笑話能打破僵局。
+v cost an arm and a leg|ˌkɔst ən ˌɑrm ənd ə ˈlɛɡ|貴得離譜|That watch {cost an arm and a leg}.|那支錶貴得離譜。
+v under the weather|ˌʌndər ðə ˈwɛðər|身體不舒服|I'm feeling {under the weather}.|我覺得身體不太舒服。
+v call it a day|ˌkɔl ɪt ə ˈdeɪ|收工|It's late. Let's {call it a day}.|很晚了，收工吧。
 g 能不能改|多數慣用語用字固定，但動詞時態可以變：bite→bit the bullet。不要自行替換名詞。
 g 少用比用錯好|慣用語一段話用一個就夠。對非母語的聽眾，直接說 start 比 get the ball rolling 更清楚。
 d A|Have you decided about the new job?||新工作你決定了嗎？
@@ -486,6 +570,10 @@ v assume|əˈsum|假設、認定|We cannot {assume} that the trend will continue
 v imply|ɪmˈplaɪ|暗示、意味著|The results {imply} a need for change.|結果意味著需要改變。
 v thus|ðʌs|因此|The sample was small; {thus}, more research is needed.|樣本很小，因此需要更多研究。
 v undermine|ˌʌndərˈmaɪn|削弱、損害|Poor data can {undermine} a strong argument.|糟糕的數據會削弱有力的論點。
+v claim|kleɪm|主張、宣稱|The author {claims} that cities are safer.|作者主張城市比較安全。
+v contradict|ˌkɑntrəˈdɪkt|與……矛盾|The two reports {contradict} each other.|兩份報告互相矛盾。
+v hypothesis|haɪˈpɑθəsɪs|假說|The data support this {hypothesis}.|數據支持這個假說。
+v valid|ˈvælɪd|合理的、有效的|She raised a {valid} point.|她提出了合理的觀點。
 g 連接副詞的標點|however、therefore、nevertheless 是副詞，不能只用逗號連接兩個句子。用分號或句號：It rained; however, we went.
 g 先讓步再反駁|While it is true that..., ... 或 Admittedly, ... However, ... 先承認對方有理的部分，論證更可信。
 g imply 和 infer|說話者或資料暗示用 imply，聽者或讀者推論用 infer。
@@ -507,6 +595,10 @@ v subtle|ˈsʌtl|細微的、微妙的|There's a {subtle} difference between the
 v frugal|ˈfruɡl|節儉的（正面）|My grandmother was {frugal} but generous.|我奶奶節儉但慷慨。
 v nostalgic|nəˈstældʒɪk|懷舊的|Old photos make me feel {nostalgic}.|老照片讓我感到懷舊。
 v take for granted|ˌteɪk fər ˈɡræntɪd|視為理所當然|Don't {take} your health {for granted}.|別把健康視為理所當然。
+v catch a cold|ˌkætʃ ə ˈkoʊld|感冒|You'll {catch a cold} without a coat.|不穿外套會感冒。
+v do the dishes|ˌdu ðə ˈdɪʃɪz|洗碗|Who's going to {do the dishes}?|誰要洗碗？
+v keep in touch|ˌkip ɪn ˈtʌtʃ|保持聯絡|Please {keep in touch} with us.|請和我們保持聯絡。
+v stingy|ˈstɪndʒi|小氣的|He's rich, but he's {stingy}.|他很有錢，但很小氣。
 g make 和 do|make 偏產生結果：make a decision、make a mistake、make an effort。do 偏執行活動：do homework、do business、do the dishes。
 g 同義詞的褒貶|frugal（節儉，正面）、thrifty（精打細算，正面）、cheap 和 stingy（小氣，負面）。查字典時要看例句的語氣。
 g 強調詞也有搭配|highly successful、deeply sorry、strongly recommend、bitterly cold。都用 very 也對，但少了味道。
@@ -530,6 +622,10 @@ v concession|kənˈsɛʃn|讓步|They made a small {concession} on price.|他們
 v provided that|prəˈvaɪdɪd ðət|只要、以……為條件|We'll sign, {provided that} you deliver by June.|只要你們六月前交貨，我們就簽約。
 v rarely|ˈrɛrli|很少|{Rarely} do we see such commitment.|我們很少見到這樣的投入。
 v persuade|pərˈsweɪd|說服|She {persuaded} them to extend the deadline.|她說服他們延長期限。
+v negotiate|nɪˈɡoʊʃiˌeɪt|協商、談判|We {negotiated} a better price.|我們談到了更好的價錢。
+v deal|dil|交易、協議|Both sides signed the {deal}.|雙方簽下了協議。
+v counteroffer|ˈkaʊntərˌɔfər|還價、反提案|They made a {counteroffer}.|他們提出了反提案。
+v in return|ˌɪn rɪˈtɜrn|作為回報|What do you want {in return}?|你想要什麼作為回報？
 g 否定詞開頭要倒裝|Never have I seen...、Not only did he call, but he also visited. 用來強調，正式演講和寫作較常見。
 g 有條件地讓步|不要白白讓步，用 If you..., we could...：If you ordered 500 units, we could lower the price.
 g 三個一組與對比|三項並列最好記：clear, fair, and fast。對比句型 not X but Y 能凸顯重點：This is not a cost but an investment.
