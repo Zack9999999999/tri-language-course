@@ -1,7 +1,7 @@
 import fs from 'fs';
 import {createHash} from 'crypto';
 const rd=f=>JSON.parse(fs.readFileSync('course/data/'+f));
-const moe={};for(const f of ['moe-fix.json','moe-new.json','moe-extra2.json','moe-extra.json','moe-raw.json','moe-more.json'])for(const x of rd(f))for(const e of x.e)moe[e.id]=e;
+const moe={};for(const f of ['moe-fix.json','moe-new.json','moe-extra2.json','moe-extra.json','moe-raw.json','moe-more.json','moe-cross.json'])for(const x of rd(f))for(const e of x.e)moe[e.id]=e;
 const nh=s=>[...s].filter(c=>/\p{Script=Han}/u.test(c)).length,ns=s=>s.split(/[^\p{L}\p{M}]+/u).filter(Boolean).length;
 const alt=e=>{const p=e.pr.split(" ");return p.length===2&&ns(p[0])===nh(e.hw)&&ns(p[1])===nh(e.hw)?p.join(" / "):e.pr};
 let err=0,mute=0;const E=(...a)=>{err++;console.log('!',...a)};
@@ -17,11 +17,14 @@ for(const L of ['en','ja','tw']){
   for(const src of [L,L+'2'])fs.readFileSync(`course/src/${src}.txt`,'utf8').split(/\r?\n/).forEach((l,n)=>{
     if(!l.trim())return;const k=l[0],p=l.slice(2).split('|');const at=`${src}:${n+1}`;
     if(k==='#'){u={id:p[0],lv:+p[1],t:p[2],goal:p[3],v:[],g:[],d:[],q:[]};U.push(u)}
-    else if(k==='v'&&L==='tw'){const [id,ix]=p[0].split(':');const e=moe[id];if(!e)return E(at,'no id',id);
-      const x=ix!==undefined?e.ex[+ix]:null;if(ix!==undefined&&!x)return E(at,'no ex',id,ix);
+    else if(k==='v'&&L==='tw'){const [,id,from,ix]=/^(\d+)(?:@(\d+))?(?::(\d+))?$/.exec(p[0])||[];const e=moe[id];if(!e)return E(at,'no id',p[0]); // id:n is the entry's own example, id@other:n one from another entry
+      const x=ix!==undefined?moe[from||id]?.ex[+ix]:null;if(ix!==undefined&&!x)return E(at,'no ex',p[0]);
+      if(p.length!==2&&(p.length!==5||x))return E(at,'fields',p.length,l);
       const o={w:e.hw,r:alt(e),m:p[1],id};
       const af=(p,s)=>{const n=s&&p+s.match(/([^/]+)\.mp3$/)[1].replace(/\W/g,'_')+'.mp3';return n&&fs.existsSync('course/data/audio/'+n)?n:undefined};o.a=af('w',e.au);if(!o.a)mute++;
-      if(x){o.xa=af('x',x[3]);if(!o.xa)mute++;o.x=x[0];o.xr=x[1];o.xm=x[2].replace(/^\(|\)$/g,'')}
+      if(x){o.xa=af('x',x[3]);if(!o.xa)mute++;o.x=x[0];o.xr=x[1];o.xm=x[2].replace(/^\(|\)$/g,'');if(from)o.xi=from}
+      if(p.length===5){o.x=p[2];o.xr=p[3];o.xm=p[4];o.own=1} // written for this course, so there is no recording
+      if(o.x&&from!==undefined&&!o.x.includes(o.w))E(at,'word not in example',o.w,o.x);if(o.own&&!o.x.includes(o.w))E(at,'word not in example',o.w,o.x);
       u.v.push(o)}
     else if(k==='v'){if(p.length!==(L==='en'?5:6))E(at,'fields',p.length,l);
       const o=L==='en'?{w:p[0],r:p[1],m:p[2],x:p[3],xm:p[4]}:{w:p[0],r:p[1],m:p[2],x:p[3],xr:p[4],xm:p[5]};

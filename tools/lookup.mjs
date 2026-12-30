@@ -1,7 +1,7 @@
 // Reads public dictionary pages (text only, CC BY-ND 3.0 TW) and records headword, reading, gloss, examples.
 import fs from 'fs';
 const B='https://sutian.moe.edu.tw';
-const [file,...list]=process.argv.slice(2);if(!list.length){console.log('node tools/lookup.mjs <out.json> <word>... (P:fragment finds proverbs)');process.exit(1)}
+const [file,...list]=process.argv.slice(2);if(!list.length){console.log('node tools/lookup.mjs <out.json> <word>... (P:fragment finds proverbs, I:number reads one entry by its id)');process.exit(1)}
 const units=[list.join(' ')];
 const dec=s=>s.replace(/<button[\s\S]*?<\/button>/g,'').replace(/<[^>]+>/g,' ').replace(/&#x27;|&#39;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim();
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -10,10 +10,11 @@ const out=[];
 const jobs=units.flatMap((l,u)=>l.split(' ').map(raw=>({u,raw})));let ji=0;const slot=[];
 const work=async()=>{while(ji<jobs.length){const J=ji++,{u,raw}=jobs[J];
   const P=raw.startsWith('P:'),w=raw.replace('P:','');
-  const h=await get('/zh-hant/tshiau/?lui=tai_su&tsha='+encodeURIComponent(w));await sleep(60);
+  const one=/^I:(\d+)$/.exec(raw);
+  const h=one?'':await get('/zh-hant/tshiau/?lui=tai_su&tsha='+encodeURIComponent(w));await sleep(60);
   const tabs=h.match(/<table[\s\S]*?<\/table>/g)||[];
   const t=tabs.filter(x=>P||/完全符合/.test(x)).join('');
-  let ids=[...new Set([...t.matchAll(/\/zh-hant\/su\/(\d+)\//g)].map(m=>m[1]))].slice(0,P?6:4);
+  let ids=one?[one[1]]:[...new Set([...t.matchAll(/\/zh-hant\/su\/(\d+)\//g)].map(m=>m[1]))].slice(0,P?6:4);
   const e=[];
   for(const id of ids){
     const p=await get('/zh-hant/su/'+id+'/');await sleep(60);
