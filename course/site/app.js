@@ -111,14 +111,14 @@ const packs = {};
 const size = u => Math.max(...UNIT[u].v.flatMap(v => [v.a, v.xa]).filter(Boolean).map(f => { const [, s, n] = f.split(':'); return +s + +n; }));   // changes when recordings are added
 const load = u => packs[u] ??= { wait: fetch('audio/' + u + '.mp3?n=' + size(u)).then(r => r.ok ? r.arrayBuffer() : Promise.reject(r.status)).then(b => packs[u].buf = b).catch(e => { delete packs[u]; throw e; }) };
 let turn = 0;
-const clip = f => {
+const clip = (f, rate) => {
   const [u, s, n] = f.split(':'), me = ++turn;
-  const run = b => { if (me !== turn) return; if (player.src) URL.revokeObjectURL(player.src); player.src = URL.createObjectURL(new Blob([b.slice(+s, +s + +n)], { type: 'audio/mpeg' })); return player.play(); };
+  const run = b => { if (me !== turn) return; if (player.src) URL.revokeObjectURL(player.src); player.src = URL.createObjectURL(new Blob([b.slice(+s, +s + +n)], { type: 'audio/mpeg' })); player.defaultPlaybackRate = player.playbackRate = rate; return player.play(); };
   const k = load(u); return k.buf ? run(k.buf) : k.wait.then(run);
 };
-const say = (l, s, f, btn) => {
+const say = (l, s, f, btn, rate = 1) => {
   player.pause();
-  if (f) { synth?.cancel(); Promise.resolve(clip(f)).catch(e => { if (btn && e?.name !== 'AbortError') btn.textContent = '無法播放，再按一次'; }); return; }
+  if (f) { synth?.cancel(); Promise.resolve(clip(f, rate)).catch(e => { if (btn && e?.name !== 'AbortError') btn.textContent = '無法播放，再按一次'; }); return; }
   turn++;
   if (l === 'tw') return;
   s = show(plain(s), l).replace(/〜/g, '');
@@ -130,11 +130,12 @@ const sayBtn = (l, s, f, t = '聽發音') => (l === 'tw' ? !f : !canSay(l)) ? ''
 
 /* ---------- questions (plain data, so a quiz can be restored) ---------- */
 const bits = m => m.split(/[、；，／（）]|——/).map(s => s.trim()).filter(Boolean);
-const clash = (a, b) => a.w === b.w || a.r === b.r || bits(a.m).some(x => bits(b.m).includes(x));
-const others = c => {                                                    // near units first, never a synonym
+const reads = c => c.r.toLowerCase().split(' / ');                       // 買 bé / bué and 馬 bé sound the same
+const clash = (a, b) => a.w === b.w || reads(a).some(x => reads(b).includes(x)) || bits(a.m).some(x => bits(b.m).includes(x));
+const others = (c, out = []) => {                                                    // near units first, never a synonym
   const us = C[c.l], i = us.findIndex(u => u.id === c.u);
   const pool = us.map((u, j) => [Math.abs(i - j) + Math.random(), u]).sort((a, b) => a[0] - b[0]).flatMap(([, u]) => shuffle(u.v));
-  const out = []; for (const v of pool) if (!clash(v, c) && !out.some(o => clash(o, v))) { out.push(v); if (out.length === 3) break; }
+  for (const v of pool) if (!clash(v, c) && !out.some(o => clash(o, v))) { out.push(v); if (out.length === 3) break; }
   return out;
 };
 const pick = (o, right, wrong) => { const op = shuffle([right, ...wrong]); return { ...o, op, a: op.indexOf(right) }; };
@@ -159,6 +160,37 @@ const kinds = c => {
 const orderable = c => c.l !== 'tw' && c.x && (n => n >= 4 && n <= 10)(plain(c.x).split(' ').length);
 const hand = (u, q) => pick({ l: u.l, k: 'hand', u: u.id, h: u.t, p: q.q, e: q.e, lv: u.lv }, q.o[0], q.o.slice(1));
 const rnd = a => a[Math.floor(Math.random() * a.length)];
+/* Taiwanese listening: hear a recording, choose what it means. One wrong word sounds alike, wrong sentences look alike */
+const toneless = r => reads({ r })[0].normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]+/g, ' ').trim();
+const far = (a, b) => { let p = Array.from({ length: b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { const q = [i]; for (let j = 1; j <= b.length; j++) q[j] = Math.min(p[j] + 1, q[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); p = q; } return p[b.length]; };
+const alike = c => {
+  const t = toneless(c.r), n = t.split(' ').length;
+  const near = C.tw.flatMap(u => u.v).filter(v => !clash(v, c)).map(v => [v, toneless(v.r)]).filter(([, r]) => r.split(' ').length === n).map(([v, r]) => [far(t, r) / Math.max(t.length, r.length), v]).filter(x => x[0] <= .4).sort((a, b) => a[0] - b[0]);
+  return near.slice(0, 3).map(x => x[1]);
+};
+const chars = s => new Set(s.replace(/[^\p{L}\p{N}]/gu, ''));
+const same = (a, b) => { const x = chars(a), y = chars(b); return [...x].filter(k => y.has(k)).length / Math.min(x.size, y.size); };
+const wrongSentences = c => {
+  const us = C.tw, i = us.findIndex(u => u.id === c.u), n = c.xm.length;
+  const pool = us.flatMap((u, j) => u.v.filter(v => v.xa && v.w !== c.w).map(v => [Math.abs(v.xm.length - n) / n * 12 + Math.abs(i - j) / 6 + Math.random() * 3, v.xm])).sort((a, b) => a[0] - b[0]);
+  const out = []; for (const [, m] of pool) if ([c.xm, ...out].every(o => same(o, m) < .6)) { out.push(m); if (out.length === 3) break; }
+  return out;
+};
+const noTone = m => m.replace(/（[^）]*第 \d 調[^）]*）/, '');              // the tone number would give the answer away
+const listen = (c, whole) => {
+  const o = { l: c.l, key: c.key, full: full(c) };
+  if (whole) return pick({ ...o, k: 'hs', h: '聽句子，選出意思', p: '', say: c.x, f: c.xa, free: 1 }, c.xm, wrongSentences(c));
+  const s = rnd(alike(c)), w = others(c, s ? [s] : []);
+  return pick({ ...o, k: 'hw', h: '聽發音，選出意思', p: '', say: c.w, f: c.a }, noTone(c.m), w.map(v => noTone(v.m)));
+};
+const listenUnit = id => shuffle(UNIT[id].v.map((_, i) => CARD[id + '.' + i]).filter(c => c.a)).map(c => listen(c, c.xa && Math.random() < .6));
+const LISTEN = 15;
+const listenMix = () => {                                                 // finished units plus the next one, spread evenly
+  const ids = C.tw.filter(u => u.id in S.tw.done).map(u => u.id), n = nextUnit('tw'); if (n) ids.push(n.id);
+  const piles = shuffle(ids).map(id => shuffle(UNIT[id].v.map((_, i) => CARD[id + '.' + i]).filter(c => c.a))), out = [];
+  while (out.length < LISTEN && piles.some(p => p.length)) for (const p of piles) if (p.length && out.length < LISTEN) out.push(p.pop());
+  return shuffle(out).map(c => listen(c, c.xa && Math.random() < .6));
+};
 const quizUnit = id => {
   const u = UNIT[id], cs = u.v.map((_, i) => CARD[id + '.' + i]);
   const a = shuffle(cs).map(c => make(c, rnd(kinds(c))));
@@ -189,7 +221,7 @@ function home() {
   <div class="talk" role="group" aria-label="選擇語言">${LS.map(l => `<button id="lang-${l}" data-go="${l}" aria-pressed="${l === L}" style="${l === L ? '' : col[l]}"><b style="font-weight:inherit" lang="${INFO[l].lang}">${INFO[l].hi}</b><span>${INFO[l].n}</span></button>`).join('')}</div>
   <div><p>${INFO[L].n}已完成 ${k} / ${C[L].length} 單元。${start}${st ? `連續學習 ${st} 天。` : ''}</p><div class="dots" aria-hidden="true" style="margin-top:10px">${C[L].map(u => `<i class="${u.id in s.done ? 'on' : ''}"></i>`).join('')}</div></div>
   <div class="acts">${n ? `<button class="fill" id="next" data-go="${n.id}">${k ? '繼續' : '開始'}：${esc(n.t)}</button>` : ''}
-  <button id="rev" data-act="review" ${d ? '' : 'disabled'}>複習 ${d} 個詞</button><button id="place" data-act="place">分級測驗</button></div>
+  <button id="rev" data-act="review" ${d ? '' : 'disabled'}>複習 ${d} 個詞</button><button id="place" data-act="place">分級測驗</button>${L === 'tw' ? '<button id="listen" data-act="listen">聽力練習</button>' : ''}</div>
   </div></section>
   <section class="band"><div class="in">${[1, 2, 3, 4, 5, 6].map(v => `<div class="lv"><div class="lh"><h2><b>${v}</b>${LV[v]}</h2><button class="say" id="exam-${v}" data-act="exam" data-lv="${v}" aria-label="${LV[v]}級測">級測</button>${v in s.ex ? `<small>${s.ex[v] >= PASS ? '已通過' : '尚未通過'}，最佳 ${s.ex[v]}%</small>` : ''}</div><div class="us">${C[L].filter(u => u.lv === v).map(u => `<a href="#${u.id}"><b>${esc(u.t)}</b><em>${u.id in s.done ? '最佳 ' + s.done[u.id] + '%' : ''}</em><small>${esc(u.goal)}</small></a>`).join('')}</div></div>`).join('')}</div></section>
   <section class="band alt"><div class="in">${table()}</div></section>
@@ -218,8 +250,12 @@ function unit(id) {
   <section class="band"><div class="in"><h2>${u.t.startsWith('俗諺') ? '俗諺' : '詞彙'}</h2>${L === 'tw' && !rec ? '<p class="dim" style="margin-top:8px">這個單元還沒有收錄發音，可以按「辭典原頁」去聽。</p>' : ''}<div class="words">${u.v.map(word).join('')}</div></div></section>
   <section class="band alt"><div class="in"><h2>重點</h2><div class="notes">${u.g.map(g => `<div><h3>${esc(g[0])}</h3><p>${esc(g[1])}</p></div>`).join('')}</div>
   ${u.d.length ? `<h2 style="margin-top:44px">${who.length > 1 ? '對話' : '短文'}</h2><div class="dlg">${u.d.map(d => `<div class="${who.indexOf(d[0]) === 1 ? 'b' : ''}"><p class="o">${tag(L, esc(d[1]))}</p>${d[2] && d[2] !== d[1] ? `<p class="dim">${esc(d[2])}</p>` : ''}<p class="dim">${esc(d[3])}</p></div>`).join('')}</div>${L === 'tw' ? '' : `<p style="margin-top:18px" ${canSay(L) ? '' : 'hidden'}><button class="say" id="dlg-say" data-say="${esc(u.d.map(d => d[1]).join(' '))}" data-sl="${L}">聽整段</button></p>`}` : ''}</div></section>
-  <section class="band"><div class="in acts"><button class="fill" id="practice" data-act="practice">開始練習</button>${nx ? `<a class="btn" href="#${nx.id}">下一單元：${esc(nx.t)}</a>` : ''}</div></section>`;
+  <section class="band"><div class="in acts"><button class="fill" id="practice" data-act="practice">開始練習</button>${L === 'tw' && rec ? `<button id="listen" data-act="listen" data-u="${id}">聽力練習</button>` : ''}${nx ? `<a class="btn" href="#${nx.id}">下一單元：${esc(nx.t)}</a>` : ''}</div></section>`;
 }
+const replay = q => {                                                     // no label with the word in it: that is the answer
+  const b = (t, x = '') => sayBtn(q.l, q.say, q.f, t).replace(/ aria-label="[^"]*"/, x);
+  return q.l === 'tw' ? b('播放錄音') + b('慢速播放', ' data-rate=".7"') : b('再聽一次');
+};
 function quiz() {
   for (const x of Q.list.slice(Q.i, Q.i + 2)) if (x.full?.a || x.full?.xa) load(x.key.split('.')[0]).wait.catch(() => {});
   const q = Q.list[Q.i], n = Q.list.length, res = Q.res;
@@ -228,16 +264,16 @@ function quiz() {
   if (q.op) body = `<div class="op">${q.op.map((o, i) => `<button id="op${i}" data-op="${i}" class="${res ? (i === q.a ? 'ok' : i === res.v ? 'no' : '') : ''}" ${res ? 'disabled' : ''}>${opt(o)}</button>`).join('')}</div>`;
   else if (q.k === 'type') body = `<form id="tf" class="op"><label for="ty">你的答案</label><input id="ty" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(Q.typed || '')}" ${res ? 'disabled' : ''}>${res ? '' : '<div><button class="fill" type="submit">檢查</button></div>'}</form>`;
   else { const used = Q.used || []; body = `<div class="tok slot" aria-label="你排的句子">${used.map((x, j) => `<button data-un="${j}" ${res ? 'disabled' : ''}>${tag(q.l, esc(q.tk[x]))}</button>`).join('')}</div><div class="tok">${q.tk.map((t, x) => used.includes(x) ? '' : `<button data-tk="${x}" ${res ? 'disabled' : ''}>${tag(q.l, esc(t))}</button>`).join('')}</div>${res ? '' : `<div><button class="fill" id="chk" data-act="check" ${used.length === q.tk.length ? '' : 'disabled'}>檢查</button></div>`}`; }
-  const f = q.full;
-  const more = !res ? '' : `<div class="fb ${res.ok ? 'ok' : 'no'}" role="status"><strong>${res.ok ? '答對了' : '再記一次'}</strong>${f ? `<p>${tag(q.l, esc(f.w))}${f.r === f.w ? '' : ' ' + esc(f.r)}：${esc(f.m)}</p>${f.x ? `<p>${tag(q.l, q.l === 'tw' ? esc(f.x) : mark(f.x, q.l), 'x')}</p>${f.xr ? `<p class="dim">${esc(f.xr)}</p>` : ''}<p class="dim">${esc(f.xm)}</p>` : ''}<div class="acts">${sayBtn(q.l, f.w, f.a)}${f.x ? sayBtn(q.l, f.x, f.xa, '聽例句') : ''}</div>` : `${res.ok ? '' : `<p>正確答案：${esc(q.op[q.a])}</p>`}<p>${esc(q.e)}</p>`}<div style="margin-top:8px"><button class="fill" id="nxt" data-act="next">${Q.i + 1 < n ? '下一題' : '看結果'}</button></div></div>`;
-  app.innerHTML = `<section class="band"><div class="quiz"><div class="acts" style="justify-content:space-between"><span>${esc(Q.title)}，第 ${Q.i + 1} / ${n} 題</span><button class="say" id="quit" data-act="quit">離開</button></div><div class="bar"><i style="width:${(Q.i + (res ? 1 : 0)) / n * 100}%"></i></div><p class="dim">${esc(q.h)}</p>${q.say ? `<div>${sayBtn(q.l, q.say, q.f, '再聽一次').replace(/ aria-label="[^"]*"/, '')}</div>` : ''}${q.p ? `<p class="p">${q.pl ? tag(q.l, esc(q.p)) : esc(q.p)}</p>` : ''}${q.s ? `<p class="dim">${esc(q.s)}</p>` : ''}${body}${more}</div></section>`;
+  const f = q.full, gloss = f ? `${tag(q.l, esc(f.w))}${f.r === f.w ? '' : ' ' + esc(f.r)}：${esc(f.m)}` : '';
+  const more = !res ? '' : `<div class="fb ${res.ok ? 'ok' : 'no'}" role="status"><strong>${res.ok ? '答對了' : '再記一次'}</strong>${f ? `${q.k === 'hs' ? '' : `<p>${gloss}</p>`}${f.x ? `<p>${tag(q.l, q.l === 'tw' ? esc(f.x) : mark(f.x, q.l), 'x')}</p>${f.xr ? `<p class="dim">${esc(f.xr)}</p>` : ''}<p class="dim">${esc(f.xm)}</p>` : ''}${q.k === 'hs' ? `<p>${gloss}</p>` : ''}<div class="acts">${sayBtn(q.l, f.w, f.a)}${f.x ? sayBtn(q.l, f.x, f.xa, '聽例句') : ''}</div>` : `${res.ok ? '' : `<p>正確答案：${esc(q.op[q.a])}</p>`}<p>${esc(q.e)}</p>`}<div style="margin-top:8px"><button class="fill" id="nxt" data-act="next">${Q.i + 1 < n ? '下一題' : '看結果'}</button></div></div>`;
+  app.innerHTML = `<section class="band"><div class="quiz"><div class="acts" style="justify-content:space-between"><span>${esc(Q.title)}，第 ${Q.i + 1} / ${n} 題</span><button class="say" id="quit" data-act="quit">離開</button></div><div class="bar"><i style="width:${(Q.i + (res ? 1 : 0)) / n * 100}%"></i></div><p class="dim">${esc(q.h)}</p>${q.say ? `<div class="acts">${replay(q)}</div>` : ''}${q.p ? `<p class="p">${q.pl ? tag(q.l, esc(q.p)) : esc(q.p)}</p>` : ''}${q.s ? `<p class="dim">${esc(q.s)}</p>` : ''}${body}${more}</div></section>`;
   const t = document.getElementById(res ? 'nxt' : q.k === 'type' ? 'ty' : '');
   t?.focus({ preventScroll: !res });
 }
 function answer(ok, v) {
   const q = Q.list[Q.i]; Q.res = { ok, v };
   if (!q.again) { Q.n++; if (ok) Q.good++; }
-  if (q.key) grade(q.key, ok && !q.again);
+  if (q.key && !q.free) grade(q.key, ok && !q.again);                     // a whole sentence says little about one word
   if (!ok && Q.mode === 'exam') { const m = q.u || CARD[q.key].u; if (!Q.miss.includes(m)) Q.miss.push(m); }
   if (!ok && Q.mode !== 'place' && Q.mode !== 'exam') { const r = q.op ? pick({ ...q, op: 0 }, q.op[q.a], q.op.filter((_, i) => i !== q.a)) : { ...q }; r.again = 1; Q.list.push(r); }
   if (Q.mode === 'place') Q.lvGood = (Q.lvGood || 0) + (ok ? 1 : 0);
@@ -267,7 +303,8 @@ function result() {
   } else {
     const sc = Math.round(q.good / Math.max(q.n, 1) * 100);
     if (q.mode === 'unit') { S[L].done[q.unit] = Math.max(S[L].done[q.unit] || 0, sc); save(L); const n = C[L][C[L].findIndex(x => x.id === q.unit) + 1]; b = `${n ? `<button class="fill" data-go="${n.id}">下一單元：${esc(n.t)}</button>` : ''}<button data-go="${q.unit}">回到這個單元</button>`; }
-    h = `第一次作答答對 ${sc}%`; p = `${q.n} 題中答對 ${q.good} 題。答錯的詞今天會再出現在複習裡，答對的會隔幾天再考你。`;
+    if (q.mode === 'listen') b = `<button class="fill" id="again" data-act="listen" data-u="${q.unit || ''}">再聽一輪</button>${q.unit ? `<button data-go="${q.unit}">回到這個單元</button>` : ''}`;
+    h = `第一次作答答對 ${sc}%`; p = `${q.n} 題中答對 ${q.good} 題。答錯的詞今天會再出現在複習裡，答對的會隔幾天再考你。${q.mode === 'listen' ? '句子題只當練習，不排進複習。' : ''}`;
   }
   app.innerHTML = `<section class="band hero"><div class="in"><h1>${h}</h1><p>${p}</p><div class="acts">${b || ''}<button data-go="${L}">回${INFO[L].n}課程</button></div></div></section>`;
   scrollTo(0, 0);
@@ -283,7 +320,7 @@ function route() {
 
 app.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t || t.disabled) return; const d = t.dataset;
-  if (d.say) return say(d.sl, d.say, d.f, t);
+  if (d.say) return say(d.sl, d.say, d.f, t, +d.rate || 1);
   if (d.go) return go(d.go);
   if (d.op) return answer(+d.op === Q.list[Q.i].a, +d.op);
   if (d.tk) { Q.used.push(+d.tk); return quiz(); }
@@ -294,6 +331,7 @@ app.addEventListener('click', e => {
   if (d.act === 'export') return exportAll();
   if (d.act === 'import') return document.getElementById('impf').click();
   if (d.act === 'practice') return begin({ mode: 'unit', unit: view.id, title: UNIT[view.id].t, list: quizUnit(view.id) });
+  if (d.act === 'listen') return begin({ mode: 'listen', unit: d.u || '', title: d.u ? UNIT[d.u].t + '聽力' : '聽力練習', list: d.u ? listenUnit(d.u) : listenMix() });
   if (d.act === 'review') return begin({ mode: 'review', title: '複習', list: shuffle(due(L)).slice(0, 20).map(k => make(CARD[k], rnd(kinds(CARD[k])))) });
   if (d.act === 'exam') return begin({ mode: 'exam', title: LV[d.lv] + '級測', lv: +d.lv, miss: [], list: examSet(L, +d.lv) });
   if (d.act === 'place') return begin({ mode: 'place', title: '分級測驗', lv: 1, list: placeSet(L, 1) });
